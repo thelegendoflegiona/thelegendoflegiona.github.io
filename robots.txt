@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Admin-only / non-public
+Disallow: /gov/systems/dashboard/
+
+# Shared partials — HTML fragments, not standalone pages
+Disallow: /main/assets/partials/
+Disallow: /gov/assets/partials/
+
+Sitemap: https://thelegendoflegiona.github.io/sitemap.xml
