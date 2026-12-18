@@ -1,0 +1,194 @@
+# ─────────────────────────────────────────────────────────────
+#  National timeline — ONE source for both the homepage's
+#  interactive timeline and the full /about/ history page.
+#  Add a chapter here and both pages update (node count,
+#  "CHAPTER x / y" counters and the side indicator included).
+#
+#  tone:    green | gold | chaos   → homepage accent colour
+#  dot:     highlight | gold | red | plain → /about/ timeline dot
+#  badge_color: green | gold | white | red → /about/ badge
+#  summary: short text for the homepage panel (plain text)
+#  body:    full text for /about/ (HTML allowed)
+# ─────────────────────────────────────────────────────────────
+
+- id: founding
+  node: The Sus
+  node_date: 2021 EARLY
+  date: 2021 // EARLY
+  year_html: 2021<br>EARLY
+  title: The Founding
+  home_title: The Sus Founded
+  subtitle: "ORIGINAL NAME: THE SUS"
+  badge: ORIGIN
+  about_badge: ORIGIN ERA
+  badge_color: green
+  tone: green
+  dot: highlight
+  summary: >-
+    Faiz4224, ItzDynozz & Imii Kun form the original squad in Kawaiisho. Three founders,
+    one shared vision. EhekSquad joined during this era, though their exact status as
+    citizens, allies, or residents was never formally defined — The Sus had no governance
+    structure yet.
+  body: >-
+    The LoL was originally called <strong>"The Sus"</strong>, founded by <strong>Faiz4224</strong>,
+    alongside <strong>ItzDynozz</strong> and <strong>Imii Kun</strong>. During its inception, the
+    nation was small, but the collaboration between these three founders laid the groundwork for
+    future developments. EhekSquad — led by PhoenixAiman, PandaPutih, and Kagee — also joined during
+    this era, though their exact status was never formally defined as The Sus had no policy or
+    governance structure. They later departed and re-established EhekSquad independently.
+
+- id: renaming
+  node: Reborn
+  node_date: FEB 2023
+  date: FEB 22, 2023
+  year_html: FEB 22<br>2023
+  title: Renaming & Expansion
+  home_title: Renamed & Reborn
+  subtitle: THE LEGEND OF LEGIONA IS BORN
+  badge: GOLDEN ERA
+  about_badge: GOLDEN ERA
+  badge_color: gold
+  tone: green
+  dot: highlight
+  summary: >-
+    Renamed "The Legend of Legiona." The nation rapidly becomes the most modern and wealthiest
+    in all of Kawaiisho. Under President Faiz4224, The LoL thrives in economy, infrastructure,
+    and innovation.
+  body: >-
+    As the nation grew, the founders decided to rename it <strong>"The Legend of Legiona"</strong>,
+    abbreviated as The LoL. The LoL rapidly transformed into the most modern and wealthiest nation
+    in Kawaiisho — a region known for its diverse cultures and nations. Under President Faiz4224,
+    The LoL thrived in economy, infrastructure, and innovation.
+
+- id: election
+  node: Election
+  node_date: MAY 6, 2023
+  date: MAY 6, 2023
+  year_html: MAY 6<br>2023
+  title: The First Presidential Election
+  home_title: First Presidential Election
+  subtitle: ELECTION ANNOUNCEMENT
+  badge: DEMOCRACY
+  about_badge: DEMOCRATIC MILESTONE
+  badge_color: white
+  tone: green
+  dot: gold
+  summary: >-
+    The LoL holds its first democratic election. UltraX2020 and the Parti Harapan Rakyat The LoL
+    (PHRTL) win, becoming the 2nd President — a significant milestone and turning point in
+    national governance.
+  body: >-
+    On May 6, 2023, The LoL held its first democratic election — marking a significant turning
+    point in its governance. Despite Faiz4224's strong leadership, <strong>UltraX2020</strong> and
+    the <strong>PHRTL party</strong> won the election, making UltraX2020 the 2nd President of The LoL.
+
+- id: chaos
+  node: Chaos
+  node_date: 2023 CRISIS
+  date: 2023 // CRISIS
+  year_html: 2023<br>CRISIS
+  title: UltraX2020's Presidency
+  home_title: Chaos & Conflict
+  subtitle: DIVISION AND CHAOS
+  badge: CONFLICT
+  about_badge: CONFLICT ERA
+  badge_color: red
+  tone: chaos
+  dot: red
+  summary: >-
+    Internal strife erupts under UltraX2020. The LoL City sign is bombed. TLCC is attacked by
+    drones. Political chaos grips the nation — the darkest and most turbulent chapter in the
+    history of The LoL.
+  body: >-
+    Under UltraX2020's rule, internal strife and divisions surfaced. The iconic <strong>The LoL City
+    sign was bombed</strong>, <strong>TLCC was bombed by TNT</strong>, and political conflicts gripped
+    the city. The nation's stability was tested like never before — the darkest chapter in The
+    LoL's history.
+
+- id: resignation
+  node: Resignation
+  node_date: LATE 2023
+  date: 2023 // LATE
+  year_html: 2023<br>LATE
+  title: The Resignation of UltraX2020
+  home_title: Resignation & Restoration
+  subtitle: LEADERSHIP CRISIS AND RESIGNATION
+  badge: RESTORATION
+  about_badge: RESTORATION
+  badge_color: white
+  tone: green
+  dot: plain
+  summary: >-
+    UltraX2020 resigns from the presidency following the chaos and returns full power to
+    Faiz4224, restoring peace to The LoL.
+  body: >-
+    UltraX2020 resigned from the presidency following the chaos. He returned full power back to
+    <strong>Faiz4224</strong>, restoring peace to The LoL. Faiz4224 continued to lead with a renewed
+    vision of progress and unity.
+
+- id: recovery
+  node: Recovery
+  node_date: NOV 8, 2023
+  date: NOV 8, 2023
+  year_html: NOV 8<br>2023
+  title: Post-Chaos Recovery
+  home_title: Resistance & Recovery
+  subtitle: REBUILDING AND MOVING FORWARD
+  badge: REBIRTH
+  about_badge: REBIRTH
+  badge_color: green
+  tone: green
+  dot: highlight
+  summary: >-
+    Faiz4224's government launches infrastructure projects and reinforces security. The
+    intelligence body TLIO — predecessor to ISC — is established to defend The LoL from future
+    threats.
+  body: >-
+    After the political turmoil, The LoL began a rebuilding phase. Faiz4224's government initiated
+    several infrastructure projects, improved security with the founding of <strong>TLIO</strong>
+    (later reborn as ISC), and focused on uniting the nation under one banner once again. The Black
+    House — The LoL's presidential office — was established as the seat of executive governance.
+
+- id: modern
+  node: Modern
+  node_date: 2025–2026
+  date: 2025–2026
+  year_html: 2025–<br>2026
+  title: The Modern Era
+  home_title: The Modern Era
+  subtitle: REBUILDING AND REBRANDING
+  badge: REBUILDING
+  about_badge: 2025–2026
+  badge_color: gold
+  tone: gold
+  dot: gold
+  summary: >-
+    TLIO is reborn as the Internal Security Control (ISC) on 2 March 2026. The LoL continues to
+    operate with full sovereignty, the Landen Accord, and an active egalitarian governance model.
+  body: >-
+    TLIO is reborn as <strong>ISC (Internal Security Control)</strong> on 2 March 2026. The LoL
+    continues to operate with full sovereignty, the Landen Accord, and an active egalitarian
+    governance model — rebuilding into one of the most modern and successful nations of its time.
+
+- id: kawaiisho
+  node: Kawaiisho
+  node_date: 2026–NOW
+  date: 2026–PRESENT
+  year_html: 2026–<br>PRESENT
+  title: The Kawaiisho Era
+  home_title: The Kawaiisho Era
+  subtitle: A NEW HOME, THE SAME NATION
+  badge: CURRENT ERA
+  about_badge: CURRENT ERA
+  badge_color: gold
+  tone: gold
+  dot: gold
+  summary: >-
+    The server The LoL calls home rebrands to Kawaiisho, hosted at kawaiisho.com — formerly
+    Skyxion, and before that Neverland. The nation carries on unchanged; only the world around it
+    has a new name. The greatest chapter is still being written.
+  body: >-
+    The server The LoL calls home rebrands to <strong>Kawaiisho</strong>, hosted at kawaiisho.com —
+    formerly known as Skyxion, and before that Neverland. The nation, its governance, and its people
+    carry on unchanged; only the world around them has a new name. The LoL is poised to continue its
+    legacy as one of the most modern and successful nations in Kawaiisho.

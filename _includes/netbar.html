@@ -1,0 +1,8 @@
+<nav class="netbar" id="netbar" aria-label="Network">
+    <div class="netbar-inner">
+        {%- for l in site.data.navigation.netbar %}
+        {%- assign ext = l.url | slice: 0, 4 %}
+        <a href="{{ l.url }}"{% if l.url == "/" %} class="nb-active" aria-current="true"{% endif %}{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label }}</a>
+        {%- endfor %}
+    </div>
+</nav>

@@ -1,0 +1,109 @@
+---
+title: The LoL Pack
+description: "Official Minecraft resource pack for The Legend of Legiona — Kawaiisho: Altaër Era. Download the latest stable or alpha build."
+slug_class: pack
+styles: [pack]
+scripts: [pack]
+redirect_from:
+  - /main/pack/
+  - /main/pack/index.html
+---
+{%- assign releases = site.data.pack -%}
+{%- assign latest = releases.first -%}
+        <header class="page-header pack-header">
+            <div class="ph-inner">
+                <div class="ph-eyebrow pack-eyebrow"><span class="live-dot" aria-hidden="true"></span> OFFICIAL RESOURCE PACK</div>
+                <h1>The <span class="outline">LoL</span><br>Pack</h1>
+                <p class="ph-lead">The official resource pack for The Legend of Legiona — Kawaiisho: Altaër Era. Enhances your in-server visual experience with custom textures and assets.</p>
+
+                <div class="version-switcher" role="tablist" aria-label="Pack version">
+                    {%- for r in releases %}
+                    <button class="v-tab {{ r.tone }}{% if forloop.first %} active{% endif %}" type="button" role="tab" id="tab-{{ r.id }}" aria-controls="panel-{{ r.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"{% unless forloop.first %} tabindex="-1"{% endunless %} data-version="{{ r.id }}">
+                        <span>v{{ r.version }}</span><span class="v-badge">{{ r.channel }}</span>
+                    </button>
+                    {%- endfor %}
+                </div>
+            </div>
+        </header>
+
+        <div class="pack-wrap">
+            {%- for r in releases %}
+            {%- capture url %}{{ site.pack_repo }}/raw/main/{{ r.file | uri_escape | replace: "[", "%5B" | replace: "]", "%5D" }}{% endcapture %}
+            <section class="version-panel {{ r.tone }}" id="panel-{{ r.id }}" role="tabpanel" aria-labelledby="tab-{{ r.id }}"{% unless forloop.first %} hidden{% endunless %}>
+                <article class="pack-card">
+                    <div class="card-top">
+                        <div class="card-type">Resource Pack{% if r.channel != "Stable" %} · {{ r.channel }}{% endif %}</div>
+                        <h2 class="card-name">{{ r.title }}</h2>
+                        <p class="card-subtitle">{{ r.subtitle }}</p>
+                    </div>
+                    <dl class="meta-grid">
+                        <div class="meta-cell"><dt class="meta-k">Version</dt><dd class="meta-v accent">{{ r.version }}</dd></div>
+                        <div class="meta-cell"><dt class="meta-k">MC Version</dt><dd class="meta-v">{{ r.mc }}</dd></div>
+                        <div class="meta-cell"><dt class="meta-k">Format</dt><dd class="meta-v">.mcpack</dd></div>
+                        <div class="meta-cell"><dt class="meta-k">Status</dt><dd class="meta-v {% if r.channel == 'Stable' %}ok{% else %}accent{% endif %}">{{ r.channel }}</dd></div>
+                    </dl>
+                    <div class="changelog">
+                        <h3 class="section-label">{{ r.changelog_title }}</h3>
+                        <ul class="change-list">
+                            {%- for c in r.changes %}
+                            <li class="change-item"><span class="change-icon ci-{{ c[0] }}" aria-hidden="true">{% case c[0] %}{% when 'new' %}N{% when 'upd' %}U{% when 'fix' %}F{% when 'del' %}D{% else %}!{% endcase %}</span><span><span class="visually-hidden">{% case c[0] %}{% when 'new' %}New: {% when 'upd' %}Updated: {% when 'fix' %}Fixed: {% when 'del' %}Removed: {% else %}Note: {% endcase %}</span>{{ c[1] }}</span></li>
+                            {%- endfor %}
+                        </ul>
+                    </div>
+                    <div class="install-steps">
+                        <h3 class="section-label">Installation Guide</h3>
+                        <ol class="step-list">
+                            {%- for s in r.steps %}
+                            <li><label class="step-item"><input type="checkbox"><span class="step-check" aria-hidden="true"><svg viewBox="0 0 12 10"><polyline points="1,5 4,8 11,1"/></svg></span><span class="step-text">{{ s }}</span></label></li>
+                            {%- endfor %}
+                        </ol>
+                    </div>
+                </article>
+
+                <aside class="sidebar" aria-label="Download v{{ r.version }}">
+                    <div class="dl-card">
+                        <h3 class="dl-title">Download · v{{ r.version }} {{ r.channel }}</h3>
+                        <a href="{{ url }}" class="btn-dl" data-download="v{{ r.version }} {{ r.channel }}" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            Download {% if r.channel == "Stable" %}Pack{% else %}{{ r.channel }}{% endif %}
+                        </a>
+                        <hr class="dl-divider">
+                        <dl class="dl-file-info">
+                            <div class="dfi-row"><dt>Filename</dt><dd>{{ r.file }}</dd></div>
+                            <div class="dfi-row"><dt>Host</dt><dd>github.com</dd></div>
+                            {%- if r.superseded_by %}
+                            <div class="dfi-row"><dt>Superseded by</dt><dd class="gold">{{ r.superseded_by }}</dd></div>
+                            {%- else %}
+                            <div class="dfi-row"><dt>Repo</dt><dd><a href="{{ site.pack_repo }}" rel="noopener">faizzzlol/thelolpack</a></dd></div>
+                            {%- endif %}
+                        </dl>
+                    </div>
+
+                    <div class="status-card">
+                        <h3 class="status-title">Pack Status</h3>
+                        <dl class="status-rows">
+                            {%- for s in r.status %}
+                            <div class="status-row"><dt class="status-k">{{ s[0] }}</dt><dd class="status-v {{ s[2] }}">{% unless s[2] == 'dim' or s[2] == 'gold' %}<span class="dot dot-{{ s[2] }}" aria-hidden="true"></span>{% endunless %}{{ s[1] }}</dd></div>
+                            {%- endfor %}
+                        </dl>
+                    </div>
+
+                    {%- if r.compat.size > 0 %}
+                    <div class="compat-card">
+                        <h3 class="status-title">Compatibility</h3>
+                        <ul class="compat-rows">
+                            {%- for c in r.compat %}
+                            <li class="compat-row"><span class="compat-ver">{{ c[0] }}</span><span class="compat-badge cb-{{ c[1] }}">{% case c[1] %}{% when 'supported' %}✓ Compatible{% when 'partial' %}~ Partial{% else %}✗ Unsupported{% endcase %}</span></li>
+                            {%- endfor %}
+                        </ul>
+                    </div>
+                    {%- else %}
+                    <div class="compat-card recommend">
+                        <h3 class="status-title">💡 Recommendation</h3>
+                        <p>You're viewing an older {{ r.channel | downcase }} build. For the best experience, download <button type="button" class="link-btn" data-switch="{{ latest.id }}">v{{ latest.version }} {{ latest.channel }}</button> instead.</p>
+                    </div>
+                    {%- endif %}
+                </aside>
+            </section>
+            {%- endfor %}
+        </div>

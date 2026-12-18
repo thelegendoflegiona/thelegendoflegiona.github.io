@@ -1,0 +1,40 @@
+---
+title: Page Not Found
+description: This page doesn't exist in The LoL.
+slug_class: notfound
+noindex: true
+permalink: /404.html
+---
+        <section class="nf-wrap">
+            <div class="nf-code">ERROR 404 // TERRITORY UNCHARTED</div>
+            <h1 class="nf-title">This page doesn't<br>exist in <em>The LoL</em>.</h1>
+            <p class="nf-desc" id="nfDesc">The page you're looking for has moved, was renamed, or never existed. Try one of these instead:</p>
+            <nav class="nf-links" aria-label="Popular pages">
+                <a href="/" class="btn-primary">VISITOR HOME</a>
+                <a href="/explore/" class="btn-secondary">EXPLORE</a>
+                <a href="/visit/" class="btn-secondary">PLAN YOUR VISIT</a>
+                <a href="/gov/" class="btn-secondary">GOVERNMENT PORTAL</a>
+            </nav>
+        </section>
+        <style>
+            .nf-wrap { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: calc(var(--netbar-h) + var(--nav-h) + 40px) 6% 80px; }
+            .nf-code { font-family: var(--font-mono); letter-spacing: 6px; font-size: 0.7rem; color: var(--emerald); margin-bottom: 18px; }
+            .nf-title { font-family: var(--font-display); font-weight: 900; font-size: clamp(2.4rem, 8vw, 4.5rem); line-height: 1.05; margin-bottom: 20px; }
+            .nf-title em { color: var(--gold-light); }
+            .nf-desc { max-width: 480px; color: var(--text-dim); margin-bottom: 36px; }
+            .nf-links { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+        </style>
+        <script>
+            // Old hub links (/main/anything) → same page at the root, keeping #section.
+            (function () {
+                var p = location.pathname;
+                if (/^\/main(\/|$)/i.test(p)) {
+                    location.replace((p.replace(/^\/main/i, '') || '/') + location.search + location.hash);
+                    return;
+                }
+                // Case-mismatched address (e.g. /About/) → try the lowercase one.
+                var known = ['/', '/explore/', '/visit/', '/about/', '/pack/'];
+                var lower = p.toLowerCase().replace(/index\.html$/, '');
+                if (lower !== p && known.indexOf(lower) !== -1) location.replace(lower + location.search + location.hash);
+            })();
+        </script>

@@ -1,0 +1,23 @@
+# The three founders — used on the homepage and /about/.
+# `username` is the Minecraft name used to fetch the avatar head.
+- name: Faiz
+  username: Faiz4224
+  initial: F
+  role: FIRST PRESIDENT // FOUNDING LEADER
+  bio: >-
+    Whose unwavering resolve and ingenuity laid the foundation of this great nation. Led The LoL
+    through its golden era and rebuilt it stronger after the political crisis of 2023.
+- name: Imii
+  username: NOmoreIMII
+  initial: I
+  role: CO-FOUNDER // VISIONARY // BUILDER
+  bio: >-
+    The visionary who proposed renaming the nation to "The Legend of Legiona." A pillar of strength
+    whose dedication forged the bonds of unity that sustain Legiona to this day.
+- name: Dyno
+  username: Dynozauv
+  initial: D
+  role: CO-FOUNDER // STRATEGIST
+  bio: >-
+    Whose wisdom and determination illuminated the path toward the nation's glorious future from its
+    earliest days as The Sus. A strategist at heart.
