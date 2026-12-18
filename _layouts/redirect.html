@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<link rel="canonical" href="{{ page.redirect.to }}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ page.redirect.to }}">
+<script>
+  // Old /main/... address: keep any #section or ?query the visitor came with.
+  location.replace({{ page.redirect.to | jsonify }} + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>The LoL hub has moved. <a href="{{ page.redirect.to }}">Continue to {{ page.redirect.to }}</a>.</p>
+</body>
+</html>

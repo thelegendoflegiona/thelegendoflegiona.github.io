@@ -1,0 +1,134 @@
+# ─────────────────────────────────────────────────────────────
+#  Visitor destinations — shown on /explore/ (all) and the
+#  homepage (those with `featured: true`).
+#
+#  Photos are archive shots from the official gallery
+#  (/gallery/), hotlinked from i.ibb.co exactly like the gallery
+#  does. `photo_note` is printed under the photo so visitors
+#  know it is an archive shot and when it was taken.
+# ─────────────────────────────────────────────────────────────
+
+- id: tlcc
+  featured: true
+  name: TLCC Twin Towers
+  area: The LoL City
+  tag: LANDMARK // ARCHITECTURE
+  tone: gold
+  photo: https://i.ibb.co/5hTVcQGC/2023-03-03-BY-Faiz4224-THE-LOL-CITY-VIEW-FROM-TLCC.png
+  photo_alt: The LoL City seen from the top of the TLCC towers, with snowy mountains, the city and farms below
+  photo_note: The LoL City from the top of TLCC · Mar 3, 2023 · by Faiz4224
+  summary: >-
+    The LoL Convention Centre Twin Towers — the most iconic landmark in The LoL City and a symbol
+    of national resilience.
+  body: >-
+    The centrepiece of The LoL City skyline, built all the way up to Y=320 — the Minecraft height
+    limit. The towers were fully restored by Paiz Construction after the 2023 TNT attack. Ride the
+    lift and take in what citizens call the proudest view in the nation: snow mountains on one side,
+    the city and its farms below.
+  facts:
+    - [Height, "Y=320 (height limit)"]
+    - [Built, "2023"]
+    - [Status, "Completed & restored"]
+  link: { label: "MEGAPROJECT RECORD", url: "https://faizzzlol.github.io/paizcorp/paizconstruction/" }
+
+- id: tlsrl
+  featured: true
+  name: The LoL–Spawn Railway Link
+  area: East Start · Malacca · The LoL Valley · Spawn
+  tag: TRANSPORT // TLSRL
+  tone: green
+  photo: https://i.ibb.co/7tbWqfHQ/2024-01-13-1.png
+  photo_alt: Riding the TLSRL through an autumn forest valley, fenced track stretching into the distance
+  photo_note: Riding the line · Jan 13, 2024 · by Faiz4224
+  summary: >-
+    The crown jewel of The LoL's infrastructure — 4,800+ blocks of track through The LoL to Spawn,
+    about ten minutes end to end.
+  body: >-
+    The longest and most complex rail project in The LoL's history: 4,800+ blocks of enclosed track
+    with 11 bridges and 2 tunnels across 7 biomes, operated by TL Railways. Choose Regular (every
+    station), Express (main hubs only) or Cargo. It's the easiest way for a visitor to reach The LoL
+    Valley from Spawn.
+  facts:
+    - [Length, "4,800+ blocks"]
+    - [End to end, "~10 minutes"]
+    - [Services, "Regular · Express · Cargo"]
+  link: { label: "TLSRL ROUTE DOCUMENTATION", url: "https://faizzzlol.github.io/paizcorp/tlrailways/tlsrl" }
+
+- id: terminal
+  featured: true
+  name: Terminal Bersepadu Spawn
+  area: Spawn
+  tag: GATEWAY // INTEGRATED TERMINAL
+  tone: green
+  photo: https://i.ibb.co/wZjXP5xp/2024-04-05-1.png
+  photo_alt: The grand hall of Terminal Bersepadu Spawn with direction signs and artwork on the walls
+  photo_note: Grand hall · Apr 5, 2024 · by Faiz4224
+  summary: >-
+    Spawn Integrated Terminal — the grand gateway of the TLSRL, with platforms, a food court,
+    ender-chest storage and an information counter.
+  body: >-
+    Most visitors' first stop. The grand hall signposts the MRT station, Platforms 1–3, the HSB
+    platform, a food court, the hall, E-Chest storage and the information counter — full passenger
+    amenities before you board for The LoL.
+  facts:
+    - [Facilities, "Food court · E-Chest · Info"]
+    - [Connects, "TLSRL · MRT · HSB"]
+  link: null
+
+- id: station
+  featured: false
+  name: The LoL Railway Station
+  area: The LoL
+  tag: TRANSPORT // TERMINUS
+  tone: green
+  photo: https://i.ibb.co/v4SVbcPb/2024-01-24.png
+  photo_alt: The LoL Railway Station platform at night, lit by lanterns, with cherry blossom trees beyond the tracks
+  photo_note: Platform at night · Jan 24, 2024 · by Faiz4224
+  summary: >-
+    The first proper railway station in The LoL — lanterns, wooden beams and cherry blossoms beyond
+    the platform.
+  body: >-
+    The LoL end of the TLSRL. Arrive at night to see the platform lit up with lanterns, wooden beams
+    and signage, with cherry blossom trees just beyond the tracks.
+  facts:
+    - [Line, "TLSRL"]
+  link: null
+
+- id: farms
+  featured: false
+  name: National Farm Complex
+  area: The LoL
+  tag: ECONOMY // MEGAPROJECT
+  tone: green
+  photo: https://i.ibb.co/0VmLfrCV/2023-04-20-BY-Faiz4224-FIRST-IRON-FARM-BY-IKAN.png
+  photo_alt: Aerial view of The LoL's first iron farm, a water platform surrounded by bamboo and crops
+  photo_note: The first iron farm · Apr 20, 2023 · by Faiz4224
+  summary: >-
+    A trio of automated resource farms — Iron, Totem and Gold — powering The LoL's economy and
+    citizen welfare.
+  body: >-
+    Three automated farms, Iron, Totem and Gold, supply The LoL's resource economy and citizen
+    welfare. The very first iron farm, built by Ikan in 2023, is where it all started.
+  facts:
+    - [Farms, "Iron · Totem · Gold"]
+    - [Status, "Operational"]
+  link: null
+
+- id: blackhouse
+  featured: false
+  name: The Black House
+  area: The LoL
+  tag: GOVERNMENT // OFFICE OF THE PRESIDENT
+  tone: gold
+  photo: null
+  photo_alt: ""
+  photo_note: ""
+  summary: >-
+    The LoL's presidential office and the seat of executive governance.
+  body: >-
+    Established during the post-2023 rebuilding as the seat of executive governance. The Black House
+    is where the government runs the nation — visitors who decide to stay can start their
+    citizenship journey through the Government Portal.
+  facts:
+    - [Role, "Office of the President"]
+  link: { label: "GOVERNMENT PORTAL", url: "/gov/" }

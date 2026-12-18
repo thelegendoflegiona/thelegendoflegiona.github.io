@@ -1,0 +1,78 @@
+/* ═══════════════════════════════════════════════════════════════
+   PLAN YOUR VISIT — /assets/css/visit.css
+   ═══════════════════════════════════════════════════════════════ */
+.section-head p strong { color: #fff; font-weight: 500; }
+.fine-print { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 1px; color: rgba(255,255,255,0.35); margin-top: 1.2rem; }
+
+/* Join checklist (real checkboxes, progress saved in localStorage) */
+.checklist { list-style: none; display: flex; flex-direction: column; gap: 3px; counter-reset: step; }
+.checklist li { counter-increment: step; }
+.checklist label { display: flex; gap: 16px; align-items: flex-start; padding: 1.3rem 1.5rem; background: var(--charcoal3); border: 1px solid var(--border-dark); cursor: pointer; transition: border-color 0.2s, background 0.2s; }
+.checklist label:hover { border-color: var(--border-green); }
+.checklist input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.cl-box { flex-shrink: 0; width: 24px; height: 24px; margin-top: 1px; border: 1px solid var(--border-light); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 0.62rem; color: var(--text-muted); transition: all 0.2s; }
+.cl-box::before { content: counter(step, decimal-leading-zero); }
+.checklist input:checked + .cl-box { background: var(--emerald); border-color: var(--emerald); color: #0b0b0b; }
+.checklist input:checked + .cl-box::before { content: '✓'; font-size: 0.8rem; }
+.checklist input:focus-visible + .cl-box { outline: 2px solid var(--gold-light); outline-offset: 3px; }
+.cl-text { font-size: 0.95rem; color: var(--text-dim); font-weight: 300; line-height: 1.7; }
+.cl-text strong { color: #fff; font-weight: 500; }
+.cl-text code { font-family: var(--font-mono); font-size: 0.82rem; color: var(--gold-light); background: rgba(255,255,255,0.05); padding: 1px 6px; }
+.cl-text a { color: var(--emerald); }
+.checklist input:checked ~ .cl-text { color: var(--text-muted); }
+
+/* TLSRL route diagram */
+.route { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; margin-bottom: 3px; }
+.route::before { content: ''; position: absolute; z-index: 1; left: 12.5%; right: 12.5%; top: 34px; height: 3px; background: linear-gradient(90deg, var(--emerald), var(--gold)); opacity: 0.55; }
+.route-stop { position: relative; background: var(--charcoal3); padding: 26px 1rem 1.4rem; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; }
+.rs-dot { width: 18px; height: 18px; border-radius: 50%; background: var(--charcoal); border: 3px solid var(--emerald); position: relative; z-index: 2; margin-bottom: 10px; }
+.route-stop.terminus .rs-dot { width: 22px; height: 22px; background: var(--gold); border-color: var(--gold-light); margin-top: -2px; margin-bottom: 8px; }
+.route-stop.hub .rs-dot { background: #fff; }
+.rs-code { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 2px; color: var(--emerald); font-weight: 500; }
+.route-stop.terminus .rs-code { color: var(--gold-light); }
+.rs-name { font-family: var(--font-display); font-size: 1rem; color: #fff; line-height: 1.2; }
+.rs-kind { font-family: var(--font-mono); font-size: 0.5rem; letter-spacing: 2px; color: var(--text-muted); }
+.rs-gap { margin-top: 6px; font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.5px; color: rgba(255,255,255,0.4); }
+.services { margin-top: 3px; }
+.lines-label { margin-top: 2.4rem; }
+.line-stops { margin-top: auto; padding-top: 10px; font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 1px; color: var(--gold-light); opacity: 0.85; }
+.route-links { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 1.8rem; }
+
+/* Essentials */
+.essentials .hub-mini strong { color: rgba(255,255,255,0.85); font-weight: 500; }
+.essentials a.hm-arrow { text-decoration: none; }
+.essentials a.hm-arrow:hover { color: var(--gold-light); letter-spacing: 2.5px; }
+
+/* FAQ */
+.faq-wrap { display: grid; grid-template-columns: 1fr 2fr; gap: 60px; align-items: start; }
+.faq { display: flex; flex-direction: column; gap: 3px; }
+.faq details { background: var(--charcoal3); border: 1px solid var(--border-dark); }
+.faq details[open] { border-color: var(--border-green); }
+.faq summary { list-style: none; cursor: pointer; padding: 1.2rem 1.5rem; display: flex; justify-content: space-between; gap: 16px; font-family: var(--font-display); font-size: 1.08rem; color: #fff; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; font-family: var(--font-mono); color: var(--emerald); transition: transform 0.2s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding: 0 1.5rem 1.4rem; color: var(--text-dim); font-weight: 300; font-size: 0.93rem; }
+.faq details a { color: var(--emerald); }
+
+/* Stay banner */
+.stay-banner { display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; padding: 3rem; border: 1px solid var(--gold-border); background: linear-gradient(135deg, rgba(200,150,42,0.07), transparent 60%), var(--charcoal2); }
+.stay-banner p { color: var(--text-dim); font-weight: 300; margin-top: 0.8rem; }
+.stay-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+@media (max-width: 960px) {
+    .route { grid-template-columns: 1fr; }
+    .route::before { left: 25px; right: auto; top: 30px; bottom: 30px; width: 3px; height: auto; background: linear-gradient(180deg, var(--emerald), var(--gold)); }
+    .route-stop { flex-direction: row; flex-wrap: wrap; align-items: center; text-align: left; gap: 4px 12px; padding: 1rem 1.2rem 1rem 16px; }
+    .rs-dot { flex-shrink: 0; }
+    .route-stop.terminus .rs-dot { margin-left: -2px !important; }
+    .rs-dot, .route-stop.terminus .rs-dot { margin: 0 6px 0 0; }
+    .rs-gap { width: 100%; margin: 0 0 0 42px; }
+    .rs-kind { margin-left: auto; }
+    .faq-wrap { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 640px) {
+    .stay-banner { padding: 2rem 1.5rem; }
+    .stay-actions { flex-direction: column; width: 100%; }
+    .stay-actions > * { width: 100%; }
+}

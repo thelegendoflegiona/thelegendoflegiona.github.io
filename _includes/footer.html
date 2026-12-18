@@ -1,0 +1,27 @@
+<footer class="site-footer">
+    <div class="footer-main">
+        <div>
+            <div class="f-logo">The <em>LoL</em></div>
+            <p class="f-desc">The Legend of Legiona. A sovereign nation in Kawaiisho built on unity, freedom, innovation, and honour since 2021.</p>
+            <a href="{{ site.paizcorp }}" class="f-network-badge" rel="noopener"><span class="fbn-label">MADE WITH LOVE BY</span><span class="fbn-name">PAIZ® CORP</span></a>
+        </div>
+        {%- for col in site.data.navigation.footer %}
+        <div class="f-col{% if col.gold %} network{% endif %}">
+            <h2 class="f-title">{{ col.title }}</h2>
+            {%- for l in col.links %}
+            {%- assign ext = l.url | slice: 0, 4 %}
+            <a href="{{ l.url }}"{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label }}</a>
+            {%- endfor %}
+        </div>
+        {%- endfor %}
+    </div>
+    <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+            <p>© {{ site.time | date: "%Y" }} THE LEGEND OF LEGIONA — ALL RIGHTS RESERVED</p>
+            <p>MADE WITH LOVE BY <a href="{{ site.paizcorp }}" rel="noopener">PAIZ® CORP</a></p>
+        </div>
+    </div>
+    <div class="footer-legal">
+        <p>LEGAL DISCLAIMER — The Legend of Legiona (The LoL) is an independent community nation project operating on the Kawaiisho Minecraft server. The era designation "Altaër" is an internal project term and is not an official Kawaiisho designation. This project is NOT AN OFFICIAL MINECRAFT PRODUCT. Not approved by or associated with Mojang AB or Microsoft Corporation.</p>
+    </div>
+</footer>

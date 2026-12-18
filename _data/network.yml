@@ -1,0 +1,48 @@
+# ─────────────────────────────────────────────────────────────
+#  Full network directory (homepage, "Network directory").
+#  style: featured (big card) | mini
+#  accent: green | gold | community
+# ─────────────────────────────────────────────────────────────
+
+- label: THE LOL — GOVERNMENT PORTALS
+  layout: featured
+  items:
+    - tag: PORTAL-01 // OFFICIAL GOVERNANCE
+      name: The LoL Government Portal
+      desc: Legislation, departments, proclamation documents, citizenship, the national ID system and megaprojects. The official face of The LoL's governance.
+      cta: ACCESS GOVERNMENT →
+      url: /gov/
+      accent: green
+    - tag: PORTAL-02 // INTELLIGENCE AGENCY
+      name: ISC — Internal Security Control
+      desc: Sovereignty through oversight. The LoL's primary intelligence and security agency. Successor to TLIO.
+      cta: ENTER ISC →
+      url: /isc/
+      accent: gold
+
+- label: THE LOL — SUB-SITES & ARCHIVES
+  layout: grid-4
+  accent: green
+  items:
+    - { tag: "TRANSPORT // NATIONAL", name: TL Railways, desc: "National rail network. Routes, timetables, and 4,800+ blocks of track.", cta: "VIEW ROUTES →", url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
+    - { tag: "DOCUMENTS // LEGAL", name: Legal Archive, desc: "Proclamations, citizenship acts, decrees and sovereign legal records. Searchable.", cta: "BROWSE DOCS →", url: /gov/systems/archives/ }
+    - { tag: "ARCHIVE // PUBLIC ACCESS", name: ISC National Archive, desc: "Declassified ISC records and national transparency portal.", cta: "OPEN ARCHIVE →", url: /isc/national/ }
+    - { tag: "PHOTOS // 2020–2024", name: The LoL Gallery, desc: "The complete visual history of the nation, era by era.", cta: "VIEW GALLERY →", url: /gallery/ }
+
+- label: PAIZ® CORP — FULL NETWORK
+  layout: grid-5
+  accent: gold
+  gold_label: true
+  items:
+    - { tag: "HUB // PARENT COMPANY", name: "Paiz® Corp", desc: "The conglomerate homepage. Explore all subsidiaries, services, and projects under one roof.", cta: "VISIT HUB →", url: "https://faizzzlol.github.io/paizcorp/" }
+    - { tag: "STOREFRONT // CORP", name: Paiz Shop, desc: "Official in-game item shop. Browse and order resources in-world. Priced in diamonds.", cta: "SHOP NOW →", url: "https://faizzzlol.github.io/paizcorp/paizshop/" }
+    - { tag: "FOOD & BEVERAGE // CORP", name: Paiz Chicken, desc: "Online food ordering across Kawaiisho. Fast, hot, and priced in diamonds.", cta: "ORDER NOW →", url: "https://faizzzlol.github.io/paizcorp/paizchicken/" }
+    - { tag: "FILM & MEDIA // CORP", name: PaizProductions, desc: "Official Paiz® Corp film studio. Home of The LoL Movie, Chronicles, and ISC: Classified.", cta: "VIEW STUDIO →", url: "https://faizzzlol.github.io/paizcorp/paizproductions/" }
+    - { tag: "FILM // PAIZPRODUCTIONS", name: The LoL Movie, desc: "The upcoming cinematic feature. The story of The Legend of Legiona — on screen.", cta: "LEARN MORE →", url: "https://faizzzlol.github.io/paizcorp/paizproductions/thelolmovie" }
+
+- label: COMMUNITY & RESOURCES
+  layout: grid-3
+  accent: community
+  items:
+    - { tag: "COMMUNITY // DISCORD", name: The LoL Discord, desc: "The official server. Connect, apply for citizenship, and follow announcements.", cta: "JOIN SERVER →", url: "https://discord.gg/TB4T8qwN4R", external: true }
+    - { tag: "RESOURCES // THE LOL", name: The LoL Pack, desc: "Official Minecraft resource pack for the best in-server visual experience.", cta: "DOWNLOAD →", url: /pack/ }

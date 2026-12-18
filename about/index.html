@@ -1,0 +1,89 @@
+---
+title: Our Story
+description: The full history of The Legend of Legiona — from The Sus in 2021 to a sovereign nation in Kawaiisho, chapter by chapter.
+slug_class: about
+styles: [about]
+scripts: [about]
+redirect_from:
+  - /main/about/
+  - /main/about/index.html
+---
+{%- assign chapters = site.data.history -%}
+{%- capture total %}{% if chapters.size < 10 %}0{% endif %}{{ chapters.size }}{% endcapture -%}
+        <nav id="chapter-indicator" aria-label="Chapters">
+            {%- for c in chapters %}
+            {%- capture n %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture %}
+            <a class="ci-dot{% if forloop.first %} active{% endif %}" href="#ch-{{ forloop.index0 }}" data-type="{{ c.tone }}" data-label="CH.{{ n }} — {{ c.title | escape }}" aria-label="Chapter {{ forloop.index }}: {{ c.title | escape }}"></a>
+            {%- endfor %}
+        </nav>
+
+        <header class="page-header">
+            <div class="ph-inner">
+                <div class="ph-eyebrow">THE LEGEND OF LEGIONA // OFFICIAL HISTORY</div>
+                <h1>The History of<br><em>The LoL.</em></h1>
+                <p class="ph-lead">From a squad of three to the most sovereign nation in Kawaiisho — this is the full story of The Legend of Legiona.</p>
+                <div class="ph-chapter-track" aria-hidden="true">
+                    <span id="chapterLabel">CHAPTER 01 / {{ total }}</span>
+                    <span class="track-bar"><span class="track-fill" id="trackFill"></span></span>
+                    <span id="chapterName">{{ chapters.first.title | upcase | escape }}</span>
+                </div>
+                <div class="ph-actions">
+                    <a href="https://drive.google.com/file/d/1yzijC8JZ6EztSOtOHyiTrRJEo7obxBPH/view?usp=drive_link" class="btn-secondary" target="_blank" rel="noopener">↗ PROCLAMATION (EN)</a>
+                    <a href="/gov/systems/archives/" class="btn-secondary gold-outline">MORE DOCUMENTS →</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="content-wrap">
+            <div class="timeline-label reveal">
+                <h2>National <em>Timeline</em></h2>
+                <span>{{ chapters.size }} CHAPTERS</span>
+            </div>
+
+            <ol class="timeline" id="timeline">
+                <li class="timeline-live-line" id="timelineLiveLine" aria-hidden="true"></li>
+                {%- for c in chapters %}
+                {%- capture n %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture %}
+                <li class="event{% if c.tone == 'chaos' %} chaos-event{% elsif c.tone == 'gold' %} gold-event{% endif %}" id="ch-{{ forloop.index0 }}" data-chapter-name="{{ c.title | upcase | escape }}">
+                    <div class="event-year">{{ c.year_html }}</div>
+                    <div class="event-dot {{ c.dot }}" aria-hidden="true"></div>
+                    <div class="event-content">
+                        <div class="event-num">CHAPTER {{ n }}</div>
+                        <h2>{{ c.title | escape }}</h2>
+                        <h3>{{ c.subtitle }}</h3>
+                        <p>{{ c.body }}</p>
+                        <span class="event-badge {{ c.badge_color }}">{{ c.about_badge }}</span>
+                    </div>
+                </li>
+                {%- endfor %}
+            </ol>
+            <div class="section-divider"></div>
+        </div>
+
+        <section class="founders-strip reveal" aria-label="The founders">
+            <div class="fs-inner">
+                {%- for f in site.data.founders %}
+                <div class="founder-block">
+                    {% include founder-avatar.html f=f class="fb-init" %}
+                    <div>
+                        <div class="fb-name">{{ f.name }}</div>
+                        <div class="fb-role">{{ f.role }}</div>
+                    </div>
+                </div>
+                {%- endfor %}
+            </div>
+        </section>
+
+        <div class="content-wrap after-founders">
+            <div class="donate-block reveal">
+                <div>
+                    <h2>Support The LoL</h2>
+                    <p>If you'd like to support The LoL's continued development and growth, consider donating.</p>
+                </div>
+                <a href="https://sociabuzz.com/lyvwiz/donate" class="btn-primary" target="_blank" rel="noopener">DONATE NOW ↗</a>
+            </div>
+            <div class="about-next reveal">
+                <a href="/explore/" class="text-link">SEE WHERE IT HAPPENED: EXPLORE →</a>
+                <a href="/gallery/" class="text-link gold">THE PHOTO ARCHIVE →</a>
+            </div>
+        </div>
