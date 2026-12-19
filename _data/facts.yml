@@ -6,15 +6,25 @@
 # ─────────────────────────────────────────────────────────────
 name: The Legend of Legiona
 short_name: The LoL            # The only approved short form (Directive BH-2026-0002)
-former_name: The Sus
-motto: Unity. Legacy. Glory.
+former_name: The Sus                 # the Neverland-era squad before the founding
+motto: Unity. Legacy. Glory.         # Proclamation of Sovereignty
+slogan: "THE LOL : GO BEYOND"        # the national group description
 founded:
   date: 2021-12-24
   display: 24 December 2021
-  note: Founded as "The Sus" by Faiz4224, Imii Kun and Dyno.
-renamed:
+  note: Faiz4224 opened the group "The Legend Of Legiona" with Imii Kun and Dyno, succeeding the squad "The Sus".
+renamed:                             # relaunched as "The Legend of Legiona Reborn" on Skyxion
   date: 2023-02-22
   display: 22 February 2023
+first_election:
+  dates: 6–7 May 2023
+  result_announced: 2023-05-07
+  winner: UltraX2020
+  party: Parti Pakatan Harapan Rakyat The LoL (PHRTL)
+government_dissolved: 2023-05-15       # UltraX2020 returned power to the people
+republic_adopted: 2024-06-09
+top_management: [Faiz4224, Imii, Dyno, ikanuwu]
+community: The LoL Universe
 first_president: Faiz4224
 founders: [Faiz4224, Imii Kun, Dyno]   # full profiles: /data/founders.json
 server:

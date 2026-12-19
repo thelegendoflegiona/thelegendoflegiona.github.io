@@ -9,84 +9,112 @@
 #  badge_color: green | gold | white | red → /about/ badge
 #  summary: short text for the homepage panel (plain text)
 #  body:    full text for /about/ (HTML allowed)
+#
+#  Dates checked against the founding WhatsApp group's own log
+#  (exported 20 Dec 2026). Keep members' phone numbers, real names
+#  and coordinates out of this file.
 # ─────────────────────────────────────────────────────────────
 
 - id: founding
-  node: The Sus
+  node: Founding
   node_date: DEC 24, 2021
   date: DEC 24, 2021
   year_html: DEC 24<br>2021
   title: The Founding
-  home_title: The Sus Founded
-  subtitle: "ORIGINAL NAME: THE SUS"
+  home_title: The LoL Is Founded
+  subtitle: "FORMERLY: THE SUS"
   badge: ORIGIN
   about_badge: ORIGIN ERA
   badge_color: green
   tone: green
   dot: highlight
   summary: >-
-    Faiz4224, ItzDynozz & Imii Kun form the original squad in Kawaiisho. Three founders,
-    one shared vision. EhekSquad joined during this era, though their exact status as
-    citizens, allies, or residents was never formally defined — The Sus had no governance
-    structure yet.
+    On 24 December 2021 Faiz4224 opens the group "The Legend Of Legiona", with Imii Kun and
+    ItzDynozz, turning the old Neverland-era squad "The Sus" into a nation with a name.
   body: >-
-    The LoL was originally called <strong>"The Sus"</strong>, founded by <strong>Faiz4224</strong>,
-    alongside <strong>ItzDynozz</strong> and <strong>Imii Kun</strong>. During its inception, the
-    nation was small, but the collaboration between these three founders laid the groundwork for
-    future developments. EhekSquad — led by PhoenixAiman, PandaPutih, and Kagee — also joined during
-    this era, though their exact status was never formally defined as The Sus had no policy or
-    governance structure. They later departed and re-established EhekSquad independently.
+    The LoL began as a small squad called <strong>"The Sus"</strong> in the Neverland days. On
+    <strong>24 December 2021</strong> <strong>Faiz4224</strong> gave it a proper home: a group
+    named <strong>"The Legend Of Legiona"</strong>, set up with <strong>Imii Kun</strong> and
+    <strong>ItzDynozz</strong>. Imii helped write the first description that same afternoon.
+    EhekSquad — led by PhoenixAiman, PandaPutih and Kagee — lived alongside The LoL in this era,
+    though their status was never formally defined, and they later went their own way.
 
-- id: renaming
+- id: reborn
   node: Reborn
-  node_date: FEB 2023
+  node_date: FEB 22, 2023
   date: FEB 22, 2023
   year_html: FEB 22<br>2023
-  title: Renaming & Expansion
-  home_title: Renamed & Reborn
-  subtitle: THE LEGEND OF LEGIONA IS BORN
+  title: The LoL Reborn
+  home_title: Reborn on Skyxion
+  subtitle: THE LEGEND OF LEGIONA REBORN
   badge: GOLDEN ERA
   about_badge: GOLDEN ERA
   badge_color: gold
   tone: green
   dot: highlight
   summary: >-
-    Renamed "The Legend of Legiona." The nation rapidly becomes the most modern and wealthiest
-    in all of Kawaiisho. Under President Faiz4224, The LoL thrives in economy, infrastructure,
-    and innovation.
+    After a quiet 2022 the nation relaunches as "The Legend of Legiona Reborn" on Skyxion:
+    Ragnarok. New citizens arrive, ikanuwu among them, and the first farms and the TLCC go up.
   body: >-
-    As the nation grew, the founders decided to rename it <strong>"The Legend of Legiona"</strong>,
-    abbreviated as The LoL. The LoL rapidly transformed into the most modern and wealthiest nation
-    in Kawaiisho — a region known for its diverse cultures and nations. Under President Faiz4224,
-    The LoL thrived in economy, infrastructure, and innovation.
+    2022 was quiet. On <strong>22 February 2023</strong> Faiz4224 relaunched the nation as
+    <strong>"The Legend of Legiona Reborn"</strong> on the Skyxion: Ragnarok server. Imii returned,
+    <strong>ikanuwu</strong> joined on 27 February, and within days the citizens were raiding End
+    cities and planning raid and trident farms. Work on the <strong>TLCC Twin Towers</strong>
+    began in March. The "Reborn" was dropped from the name on 15 March 2023.
+
+- id: first-government
+  node: Government
+  node_date: MAR 2023
+  date: MARCH 2023
+  year_html: MAR<br>2023
+  title: The First Government
+  home_title: The First Government
+  subtitle: PRESIDENT FAIZ4224
+  badge: GOVERNMENT
+  about_badge: FIRST GOVERNMENT
+  badge_color: gold
+  tone: gold
+  dot: gold
+  summary: >-
+    Faiz4224 leads the first government, names Imii Vice President and passes the first law, the
+    Heritage Act 2023. On 16 March he addresses the nation as President.
+  body: >-
+    On <strong>7 March 2023</strong> Faiz4224 named <strong>Imii</strong> Vice President and took
+    the works portfolio himself, with ikanuwu looking after the money. Two days later came the first
+    law, the <strong>Heritage Act 2023</strong>: anyone who took or damaged a heritage site paid a
+    fine of 2 netherite ingots. On <strong>16 March</strong> Faiz4224 addressed the people as
+    President, promising a stronger economy, schooling, health care and infrastructure. In April
+    the nation tried on new names — Republic of Socialist TheLoL, Republic TheLoL, United TheLoL —
+    before settling on <strong>"The LoL"</strong> on 29 April 2023.
 
 - id: election
   node: Election
-  node_date: MAY 6, 2023
-  date: MAY 6, 2023
-  year_html: MAY 6<br>2023
-  title: The First Presidential Election
-  home_title: First Presidential Election
-  subtitle: ELECTION ANNOUNCEMENT
+  node_date: MAY 6–7, 2023
+  date: MAY 6–7, 2023
+  year_html: MAY 6–7<br>2023
+  title: The First General Election
+  home_title: First General Election
+  subtitle: ELECTION RESULT · 7 MAY 2023
   badge: DEMOCRACY
   about_badge: DEMOCRATIC MILESTONE
   badge_color: white
   tone: green
   dot: gold
   summary: >-
-    The LoL holds its first democratic election. UltraX2020 and the Parti Harapan Rakyat The LoL
-    (PHRTL) win, becoming the 2nd President — a significant milestone and turning point in
-    national governance.
+    The LoL's first general election runs on 6–7 May 2023. UltraX2020 of the Pakatan Harapan
+    Rakyat The LoL party (PHRTL) wins and becomes the 2nd President.
   body: >-
-    On May 6, 2023, The LoL held its first democratic election — marking a significant turning
-    point in its governance. Despite Faiz4224's strong leadership, <strong>UltraX2020</strong> and
-    the <strong>PHRTL party</strong> won the election, making UltraX2020 the 2nd President of The LoL.
+    Voting in the <strong>first General Election</strong> ran by online form from 6 to 7 May 2023,
+    with Faiz4224, ikanuwu, UltraX2020 and Imii on the ballot and campaign slogans filling the
+    chat. The official result came on <strong>7 May</strong>: <strong>UltraX2020</strong>, standing
+    for the <strong>Parti Pakatan Harapan Rakyat The LoL (PHRTL)</strong>, won and became the 2nd
+    President, with Faiz4224 as Vice President and Minister of Defence.
 
 - id: chaos
   node: Chaos
-  node_date: 2023 CRISIS
-  date: 2023 // CRISIS
-  year_html: 2023<br>CRISIS
+  node_date: MAY 10–13, 2023
+  date: MAY 10–13, 2023
+  year_html: MAY 10–13<br>2023
   title: UltraX2020's Presidency
   home_title: Chaos & Conflict
   subtitle: DIVISION AND CHAOS
@@ -96,41 +124,44 @@
   tone: chaos
   dot: red
   summary: >-
-    Internal strife erupts under UltraX2020. The LoL City sign is bombed. TLCC is attacked by
-    drones. Political chaos grips the nation — the darkest and most turbulent chapter in the
-    history of The LoL.
+    UltraX2020 orders the TLCC scrapped and starts a Presidential Palace. The palace site is
+    destroyed, The LoL City sign is bombed and the TLCC passes to Paiz Corp. The darkest days.
   body: >-
-    Under UltraX2020's rule, internal strife and divisions surfaced. The iconic <strong>The LoL City
-    sign was bombed</strong>, <strong>TLCC was bombed by TNT</strong>, and political conflicts gripped
-    the city. The nation's stability was tested like never before — the darkest chapter in The
-    LoL's history.
+    Within days the new President declared the <strong>TLCC</strong> a failed project and wanted it
+    pulled down for a "green city". The <strong>Legiona Presidential Palace</strong> was started on
+    11 May and its site was destroyed the same day. <strong>The LoL City sign was bombed</strong>,
+    TNT hit the TLCC, and on 12 May Faiz4224 moved the TLCC into <strong>Paiz™ Corp</strong>
+    property to keep it standing. On 10 May a secret faction, the
+    <strong>Persatuan Pengkhianat TheLoL (PPTL)</strong>, had formed to remove the President — the
+    group that would later become TLIO and then ISC.
 
 - id: resignation
   node: Resignation
-  node_date: LATE 2023
-  date: 2023 // LATE
-  year_html: 2023<br>LATE
-  title: The Resignation of UltraX2020
+  node_date: MAY 15, 2023
+  date: MAY 15, 2023
+  year_html: MAY 15<br>2023
+  title: The Government Is Dissolved
   home_title: Resignation & Restoration
-  subtitle: LEADERSHIP CRISIS AND RESIGNATION
+  subtitle: POWER RETURNS TO THE PEOPLE
   badge: RESTORATION
   about_badge: RESTORATION
   badge_color: white
   tone: green
   dot: plain
   summary: >-
-    UltraX2020 resigns from the presidency following the chaos and returns full power to
-    Faiz4224, restoring peace to The LoL.
+    After polls call for him to go, UltraX2020 dissolves the government on 15 May 2023 and hands
+    power back to the people. Faiz4224, as founder, leads the rebuilding.
   body: >-
-    UltraX2020 resigned from the presidency following the chaos. He returned full power back to
-    <strong>Faiz4224</strong>, restoring peace to The LoL. Faiz4224 continued to lead with a renewed
-    vision of progress and unity.
+    On 13 May polls in the group backed removing the President and returning to playing together
+    as one team. On <strong>15 May 2023</strong> UltraX2020 announced that the government was
+    dissolved with immediate effect and that full power was returned to the people — making him the
+    last president of that era. <strong>Faiz4224</strong>, as founder, led The LoL from there.
 
 - id: recovery
   node: Recovery
-  node_date: NOV 8, 2023
-  date: NOV 8, 2023
-  year_html: NOV 8<br>2023
+  node_date: NOV–DEC 2023
+  date: NOV–DEC 2023
+  year_html: NOV–DEC<br>2023
   title: Post-Chaos Recovery
   home_title: Resistance & Recovery
   subtitle: REBUILDING AND MOVING FORWARD
@@ -140,14 +171,61 @@
   tone: green
   dot: highlight
   summary: >-
-    Faiz4224's government launches infrastructure projects and reinforces security. The
-    intelligence body TLIO — predecessor to ISC — is established to defend The LoL from future
-    threats.
+    PPTL becomes TLIO on 8 November 2023. Faiz4224 links The LoL to Spawn through the Nether
+    (finished 17 December), farms become national property and TL News starts.
   body: >-
-    After the political turmoil, The LoL began a rebuilding phase. Faiz4224's government initiated
-    several infrastructure projects, improved security with the founding of <strong>TLIO</strong>
-    (later reborn as ISC), and focused on uniting the nation under one banner once again. The Black
-    House — The LoL's presidential office — was established as the seat of executive governance.
+    On <strong>8 November 2023</strong> the PPTL was renamed <strong>TLIO</strong>, The LoL's
+    intelligence body (today's ISC). On the new realm Faiz4224 built a
+    <strong>Nether link from The LoL to Spawn</strong> between 6 and 17 December 2023. On 9 December
+    every farm inside The LoL's territory, except crop farms, became national property, and on
+    25 December <strong>TL News</strong> began reporting. The Black House became the seat of
+    executive governance.
+
+- id: tlsrl
+  node: TLSRL
+  node_date: JAN–FEB 2024
+  date: JAN 5 – FEB 20, 2024
+  year_html: JAN–FEB<br>2024
+  title: The Railway to Spawn
+  home_title: The TLSRL Is Built
+  subtitle: THE LOL–SPAWN RAILWAY LINK
+  badge: MEGAPROJECT
+  about_badge: MEGAPROJECT-01
+  badge_color: gold
+  tone: gold
+  dot: gold
+  summary: >-
+    Faiz4224 starts laying track to Spawn on 5 January 2024. TL Railways is named operator and the
+    TLSRL is finished on 20 February: The LoL to Spawn in 10 minutes.
+  body: >-
+    On <strong>5 January 2024</strong> Faiz4224 began a railway from The LoL to Spawn, laying about
+    500 blocks a day; it passed 1,000 blocks by 13 January. An iron-factory shutdown on 19 January
+    briefly stopped the rails. On 21 January <strong>TL Railways</strong> was named the operator,
+    and on <strong>20 February 2024</strong> the <strong>TLSRL</strong> was finished: The LoL to
+    Spawn in 10 minutes, 7 from Floptropica station.
+
+- id: republic
+  node: Republic
+  node_date: JUN 2024
+  date: JUNE 2024
+  year_html: JUN<br>2024
+  title: The Republic
+  home_title: The Republic
+  subtitle: A NEW REALM, A NEW SYSTEM
+  badge: REPUBLIC
+  about_badge: REPUBLIC
+  badge_color: green
+  tone: green
+  dot: highlight
+  summary: >-
+    On 9 June 2024 The LoL becomes a Republic. Citizens vote to move to a new realm, rebuild the
+    Twin Towers, and bring in a 1% service tax and a double-track railway plan.
+  body: >-
+    On <strong>9 June 2024</strong> The LoL adopted a <strong>Republic</strong> system. When the
+    realm reset, citizens voted to move and build a new base; a Twin Tower replica was finished on
+    19 June. On 23 June came the <strong>The LoL Service Tax</strong> (1% on computer
+    transactions, not charged to citizens buying) and a plan for a double-track railway from Spawn
+    to the city centre. Paiz Shop opened online in August 2024.
 
 - id: modern
   node: Modern
@@ -163,18 +241,18 @@
   tone: gold
   dot: gold
   summary: >-
-    TLIO is reborn as the Internal Security Control (ISC) on 2 March 2026. The LoL continues to
-    operate with full sovereignty, the Landen Accord, and an active egalitarian governance model.
+    TLIO is reborn as the Internal Security Control (ISC) on 2 March 2026, and The LoL gets its
+    first full website. The nation keeps its sovereignty and the Landen Accord.
   body: >-
-    TLIO is reborn as <strong>ISC (Internal Security Control)</strong> on 2 March 2026. The LoL
-    continues to operate with full sovereignty, the Landen Accord, and an active egalitarian
-    governance model — rebuilding into one of the most modern and successful nations of its time.
+    TLIO is reborn as <strong>ISC (Internal Security Control)</strong> on 2 March 2026, and days
+    later Faiz4224 publishes The LoL's first full website. The LoL continues to operate with full
+    sovereignty, the Landen Accord, and an active egalitarian governance model.
 
 - id: kawaiisho
   node: Kawaiisho
-  node_date: 2026–NOW
-  date: 2026–PRESENT
-  year_html: 2026–<br>PRESENT
+  node_date: AUG 2026–NOW
+  date: AUG 2026–PRESENT
+  year_html: AUG 2026–<br>PRESENT
   title: The Kawaiisho Era
   home_title: The Kawaiisho Era
   subtitle: A NEW HOME, THE SAME NATION
@@ -184,11 +262,12 @@
   tone: gold
   dot: gold
   summary: >-
-    The server The LoL calls home rebrands to Kawaiisho, hosted at kawaiisho.com — formerly
-    Skyxion, and before that Neverland. The nation carries on unchanged; only the world around it
-    has a new name. The greatest chapter is still being written.
+    The LoL settles on Kawaiisho in August 2026, picks a site for TL City and on 26 August signs the
+    Neverland Town development agreement. The greatest chapter is still being written.
   body: >-
-    The server The LoL calls home rebrands to <strong>Kawaiisho</strong>, hosted at kawaiisho.com —
-    formerly known as Skyxion, and before that Neverland. The nation, its governance, and its people
-    carry on unchanged; only the world around them has a new name. The LoL is poised to continue its
-    legacy as one of the most modern and successful nations in Kawaiisho.
+    The server The LoL calls home is now <strong>Kawaiisho</strong> (kawaiisho.com) — formerly
+    Skyxion, and before that Neverland. In <strong>August 2026</strong> the citizens rejoined, chose
+    a site for <strong>TL City</strong> on 19 August and launched the new website the same day. On
+    <strong>26 August 2026</strong> The LoL, represented abroad by Dyno, signed the
+    <strong>Neverland Town Development Agreement</strong> (NT/DEV/2026/001) to plan at least 15
+    resident lots for Neverland Town.

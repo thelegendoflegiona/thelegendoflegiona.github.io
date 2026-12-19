@@ -94,3 +94,19 @@
     .donate-block { flex-direction: column; align-items: stretch; }
     .ph-chapter-track { flex-wrap: wrap; }
 }
+
+/* From the national log (data: _data/records.yml) */
+.records { padding-top: 3rem; padding-bottom: 1rem; }
+.records-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 1.4rem; }
+.record-card { border: 1px solid var(--border-dark); background: rgba(255,255,255,0.02); padding: 1.6rem 1.6rem 1.2rem; }
+.record-card h3 { font-family: var(--font-display, 'Playfair Display', serif); font-size: 1.3rem; margin: 0 0 1rem; color: #fff; }
+.record-list { list-style: none; margin: 0; padding: 0; }
+.record-list li { display: grid; grid-template-columns: 92px 1fr; gap: 14px; padding: 0.7rem 0; border-top: 1px solid var(--border-dark); }
+.record-list li:first-child { border-top: none; }
+.rl-date { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1px; color: rgba(255,255,255,0.45); padding-top: 0.2rem; }
+.rl-main strong { display: block; color: #fff; font-weight: 600; }
+.rl-main small { display: block; color: rgba(255,255,255,0.6); font-size: 0.85rem; line-height: 1.5; margin-top: 0.15rem; }
+.record-note { font-size: 0.85rem; color: rgba(255,255,255,0.55); margin: 1rem 0 0; }
+.record-note a { color: var(--gold, #c8962a); }
+.record-mgmt { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 1.5px; color: rgba(255,255,255,0.5); margin-top: 1.6rem; text-transform: uppercase; }
+@media (max-width: 520px) { .record-list li { grid-template-columns: 1fr; gap: 4px; } }
