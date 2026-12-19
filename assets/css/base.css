@@ -162,7 +162,7 @@ body::before {
 .netbar.hidden { transform: translateY(-100%); }
 .netbar-inner { display: flex; align-items: stretch; height: var(--netbar-h); padding: 0 16px; min-width: max-content; }
 .netbar-inner a {
-    font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 1.5px;
+    font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 1.5px; text-transform: uppercase;
     color: rgba(255,255,255,0.4); text-decoration: none;
     padding: 0 12px; display: flex; align-items: center;
     border-right: 1px solid rgba(255,255,255,0.05);

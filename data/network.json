@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /data/network.json
+---
+{{ site.data.network | jsonify }}

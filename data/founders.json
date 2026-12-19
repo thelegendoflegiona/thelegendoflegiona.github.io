@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /data/founders.json
+---
+{{ site.data.founders | jsonify }}

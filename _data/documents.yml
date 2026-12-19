@@ -1,0 +1,110 @@
+# ─────────────────────────────────────────────────────────────
+#  Document register — every official document, once.
+#  Published at /data/documents.json. The gov Legal Archive,
+#  ISC search and other pages should read links from here
+#  instead of keeping their own lists of Drive IDs.
+#
+#  doc:      the consolidated edition (Google Doc, 19 Dec 2026),
+#            in "The Legend of Legiona — National Records" in Drive
+#  original: the original signed file (PDF/DOCX), kept unchanged
+#  Master copy of this list: the "00 Document Register" Google Sheet.
+# ─────────────────────────────────────────────────────────────
+- ref: THELOL-FOUNDING-0001
+  former_ref: null
+  title: Proclamation of Sovereignty and Founding of The Legend of Legiona
+  type: Founding Proclamation
+  issuer: The Founders
+  date: 2021-12-24
+  status: In force
+  doc: 13Ta2NuEzM7ud55BLOLu-iQ7_XO9F_IrTbPVxZm9HxLo
+  original: 1yzijC8JZ6EztSOtOHyiTrRJEo7obxBPH
+- ref: BH-2026-0001
+  former_ref: BH-30-03-2026-0001
+  title: "Presidential Proclamation: Opening of The LoL Citizenship Programme"
+  type: Presidential Proclamation
+  issuer: The Black House
+  date: 2026-03-30
+  status: In force
+  doc: 1C3eAlbyTtxETGJP2psf5BquD3fHS8crWD2pV-l6oTgY
+  original: 1rjQXBMweG3WvYTgKFzQv7T7bS7-JnO_l
+- ref: THELOLGOV-2026-0001
+  former_ref: THELOLGOV-29-03-2026-0001
+  title: The LoL Citizenship Act 2026
+  type: Act
+  issuer: Office of the Government
+  date: 2026-03-29
+  status: In force
+  doc: 1F1G9046OlixAhlnH7XBUbR8PFWi2xA7WfDYpxkk1ol8
+  original: 1Wm2S_fShn2nM1zVSt51FC5neLia5VxOK
+- ref: THELOLGOV-2026-0002
+  former_ref: THELOLGOV-29-03-2026-0002
+  title: Citizenship Revocation & Suspension Ordinance 2026
+  type: Ordinance
+  issuer: Office of the Government
+  date: 2026-03-29
+  status: In force
+  doc: 1YKcvh3KaE5SNUTzzstY351S5Kxi6Tru_tYr59ZkQOm0
+  original: 1lQoYuyexc5gcOgYhUsQ7N6rU3wEJxX7_
+- ref: THELOLGOV-2026-0003
+  former_ref: THELOLGOV-29-03-2026-0003
+  title: Citizen Rights & Responsibilities Charter 2026
+  type: Charter
+  issuer: Office of the Government
+  date: 2026-03-29
+  status: In force
+  doc: 13iGk_HxUWHOR8_fkWV7ux2XL8vxtYdSeCbT-6oJnkrA
+  original: 15_uhF4AtnEgzm6EBqear4qNtDO0_CgUZ
+- ref: THELOLGOV-2026-0004
+  former_ref: LOLGOV-2026-0004
+  title: Government Policy Framework of The Legend of Legiona
+  type: Policy
+  issuer: Office of the Government
+  date: 2026-03-31
+  status: In force
+  doc: 1KRw7yL_sw_qPcpTWLzy5nZ3tB8K4L4PGmKQjYf5wcPs
+  original: 1csjE7ptfQfGiueJVecn8rGOgd60_Djk5
+- ref: THELOLGOV-2026-0005
+  former_ref: THELOLGOV-NIS-2026
+  title: National Identification System Ordinance
+  type: Ordinance
+  issuer: The Black House
+  date: 2026
+  status: In force
+  doc: 1vfFb4PLfEoI4Fv4IIDuhkwu4TxayWJsZMDvAtm168Lc
+  original: 1FWhszOQK_HYUcogRL8qlrnHm0DRcGDkm
+- ref: THELOLGOV-2026-0006
+  former_ref: THELOLGOV-02-09-2026-0001
+  title: The LoL Dollar Act 2026
+  type: Act
+  issuer: Office of the Government
+  date: 2026-09-02
+  status: In force
+  doc: 1mwIjF5Bowk7rtnqcfcAM3tvvheXjyquN7OZlteHgLFQ
+  original: 1xB7xc6ru7ff-XTxjmIqQfQHx0wJ4Wz5zSwZKTTOekMY
+- ref: BH-2026-0002
+  former_ref: null
+  title: 'Official Naming and Style Directive: "The Legend of Legiona"'
+  type: Directive
+  issuer: The Black House
+  date: 2026-04-02
+  status: In force
+  doc: 1jlPkNpQbzFdTmwlpZWWUuyZSqT4gbb2W9yczW32Rb8U
+  original: 1mw-Mzgnq3h0ZgdO2jyUSAf-VgXtl96OL
+- ref: ISC-2023-0001
+  former_ref: null
+  title: "Declaration of Establishment: The LoL Intelligence Organization (T.L.I.O)"
+  type: Declaration
+  issuer: ISC / TLIO
+  date: 2023-11-08
+  status: Historical
+  doc: 1hD8OB7sJ-wx6Cu3gggXaCrwhjJ1SBOhu3K68bS3wQ6k
+  original: 13Vh0GT8TQECPdc80TUfAY7e5NtC7BYVP
+- ref: NT/DEV/2026/001
+  former_ref: null
+  title: Neverland bilateral agreement (Malay)
+  type: International agreement
+  issuer: The LoL and Neverland
+  date: 2026-08-26
+  status: In force
+  doc: null
+  original: 1_m_KDoQHdXtijlSMoJB2w5htVRgN7NBT
