@@ -20,7 +20,9 @@ laws:
   - { date: "23 Apr 2023", title: "Respect for office", text: "Insulting the President or a minister carries a 1,500 Skycoin fine." }
   - { date: "12 May 2023", title: "Road standard", text: "Lanes 3 blocks wide, street lamps at least 3 blocks tall, roads at least 1 block from any building." }
   - { date: "9 Dec 2023", title: "National farms", text: "Every farm inside The LoL's territory belongs to the nation, except potato, wheat, carrot, pumpkin, melon and beetroot farms." }
+  - { date: "27 Dec 2023", title: "Recognised currencies", text: "Emerald, diamond, netherite ingot, gold ingot and The LoL Dollar (TL$) are legal tender in The LoL." }
   - { date: "23 Jun 2024", title: "The LoL Service Tax", text: "1% on every transaction made through a computer. Citizens buying are not charged." }
+  - { date: "2 Jul 2024", title: "Transaction Log", text: "Every sale in The LoL must be reported with buyer, delivery method, items, price and tax." }
 
 leadership:
   slogan: "THE LOL : GO BEYOND"
