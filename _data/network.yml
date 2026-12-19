@@ -24,7 +24,7 @@
   layout: grid-4
   accent: green
   items:
-    - { tag: "TRANSPORT // NATIONAL", name: TL Railways, desc: "National rail network. Routes, timetables, and 4,800+ blocks of track.", cta: "VIEW ROUTES →", url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
+    - { tag: "TRANSPORT // NATIONAL", name: TL Railways, desc: "National rail network. Routes, timetables, and a 4,800+-block TLSRL route.", cta: "VIEW ROUTES →", url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
     - { tag: "DOCUMENTS // LEGAL", name: Legal Archive, desc: "Proclamations, citizenship acts, decrees and sovereign legal records. Searchable.", cta: "BROWSE DOCS →", url: /gov/systems/archives/ }
     - { tag: "ARCHIVE // PUBLIC ACCESS", name: ISC National Archive, desc: "Declassified ISC records and national transparency portal.", cta: "OPEN ARCHIVE →", url: /isc/national/ }
     - { tag: "PHOTOS // 2020–2024", name: The LoL Gallery, desc: "The complete visual history of the nation, era by era.", cta: "VIEW GALLERY →", url: /gallery/ }

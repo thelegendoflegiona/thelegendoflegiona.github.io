@@ -31,9 +31,12 @@ tlsrl:
   operator: TL Railways (Paiz® Corp)
   network_established: 2023
   route: East Start to Spawn
-  length_display: 4,800+ blocks
-  built_display: 3,066 blocks          # Phases 1 and 2, East Start to The LoL Valley
-  confirmed: false                     # Waiting for the President to confirm which figure pages show
+  # Confirmed by the President, 20 Dec 2026. Pages show BOTH figures:
+  # the full route (headline) and what is built so far.
+  length_display: 4,800+ blocks        # full route, East Start to Spawn (Phase 3 included)
+  built_display: 3,066 blocks          # built: Phase 1 (1,892) + Phase 2 (1,174), East Start to The LoL Valley
+  short_display: "4,800+ block route, 3,066 built"
+  confirmed: true
   stations_source: /data/tlsrl.json
 documents_register: /data/documents.json
 national_records_drive: https://drive.google.com/drive/folders/1EfC3eSp4HS8qiLpZt0XvUPDEO172F27q

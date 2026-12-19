@@ -41,15 +41,15 @@
   photo_alt: Riding the TLSRL through an autumn forest valley, fenced track stretching into the distance
   photo_note: Riding the line · Jan 13, 2024 · by Faiz4224
   summary: >-
-    The crown jewel of The LoL's infrastructure — 4,800+ blocks of track through The LoL to Spawn,
+    The crown jewel of The LoL's infrastructure — a 4,800+-block route through The LoL to Spawn, 3,066 blocks built so far,
     about ten minutes end to end.
   body: >-
-    The longest and most complex rail project in The LoL's history: 4,800+ blocks of enclosed track
+    The longest and most complex rail project in The LoL's history: a 4,800+-block route of enclosed track
     with 11 bridges and 2 tunnels across 7 biomes, operated by TL Railways. Choose Regular (every
     station), Express (main hubs only) or Cargo. It's the easiest way for a visitor to reach The LoL
     Valley from Spawn.
   facts:
-    - [Length, "4,800+ blocks"]
+    - [Length, "4,800+ blocks (3,066 built)"]
     - [End to end, "~10 minutes"]
     - [Services, "Regular · Express · Cargo"]
   link: { label: "TLSRL ROUTE DOCUMENTATION", url: "https://faizzzlol.github.io/paizcorp/tlrailways/tlsrl" }
