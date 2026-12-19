@@ -16,7 +16,8 @@ layout: null
 
    Put the script tag first inside <body>, without defer, so the bar
    is drawn before the page paints (no jump). Options on the tag:
-     data-fixed       keep the bar pinned to the top of the window
+     data-fixed       keep the bar pinned to the top of the window (adds
+                      .lol-has-fixed-netbar to <html>, which pads <body>)
      data-site="gov"  force which site is highlighted (normally automatic)
 
    Footer strip: put <div data-lol-footer></div> where it should go.
@@ -60,8 +61,13 @@ layout: null
 
     function buildBar() {
         var active = currentSiteId();
-        var nav = el('nav', { 'class': 'lol-netbar', 'aria-label': 'The Legend of Legiona network' });
-        if (script && script.hasAttribute('data-fixed')) nav.setAttribute('data-fixed', '');
+        // A <div role="navigation">, not a <nav>: sites often style every <nav>
+        // (position, padding, display), and those rules must not reach this bar.
+        var nav = el('div', { 'class': 'lol-netbar', role: 'navigation', 'aria-label': 'The Legend of Legiona network' });
+        if (script && script.hasAttribute('data-fixed')) {
+            nav.setAttribute('data-fixed', '');
+            document.documentElement.classList.add('lol-has-fixed-netbar');
+        }
         var ul = el('ul', { 'class': 'lol-netbar-inner' });
         for (var i = 0; i < SITES.length; i++) {
             var s = SITES[i];
@@ -83,7 +89,7 @@ layout: null
         id.appendChild(el('img', { src: HOME + '/assets/images/favicon-32.png', alt: '', width: '22', height: '22' }));
         id.appendChild(document.createTextNode('The Legend of Legiona'));
         wrap.appendChild(id);
-        var nav = el('nav', { 'aria-label': 'The Legend of Legiona' });
+        var nav = el('div', { 'class': 'lol-footer-strip-links', role: 'navigation', 'aria-label': 'The Legend of Legiona' });
         for (var i = 0; i < FOOTER_LINKS.length; i++) {
             var a = el('a', { href: FOOTER_LINKS[i].url }, FOOTER_LINKS[i].label);
             if (FOOTER_LINKS[i].url.indexOf(HOME) !== 0) a.setAttribute('rel', 'noopener');

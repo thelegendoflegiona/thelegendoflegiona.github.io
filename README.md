@@ -87,3 +87,9 @@ those requests 404 locally; that's expected.
 - **`/data/*.json`**: facts, documents, history, founders, network and TLSRL, built from `_data/*.yml`. Change a fact in `_data/`, never in a page.
 
 `v1` is frozen once sites use it. A change that could break a page goes in `/brand/v2/`.
+
+## Gallery (`/gallery/`)
+
+The photo gallery moved here from the old `gallery` repo. Photos are listed in `_data/gallery.yml`, the page is `gallery/index.html`, and the code is `assets/js/gallery.js` and `assets/css/gallery.css`.
+
+While GitHub Pages is still switched on for the old `thelegendoflegiona/gallery` repo, that repo keeps serving `/gallery/`. Turn Pages off there (Settings → Pages) and this version takes over at the same address.

@@ -1,0 +1,87 @@
+---
+title: Gallery
+description: "The complete visual history of The Legend of Legiona, from 2020 to August 2024, era by era."
+slug_class: gallery
+netbar: gallery
+styles: [gallery]
+scripts: [gallery]
+image: /assets/images/logo.png
+---
+{%- comment -%}
+  Photos live in _data/gallery.yml. This page and assets/js/gallery.js only
+  draw them. Moved here from the old thelegendoflegiona/gallery repo.
+{%- endcomment -%}
+    <div class="page-header">
+        <div class="ph-inner">
+            <div class="ph-eyebrow">THE LEGEND OF LEGIONA // OFFICIAL PHOTO ARCHIVE</div>
+            <h1>A Nation in<br><em>Pictures.</em></h1>
+            <p class="ph-lead">Every screenshot, every build, every moment — captured by Faiz, Dyno, Ikan, and the people of The LoL and Skyxion. The complete visual history from 2020 to 24 August 2024.</p>
+            <div class="ph-stats">
+                <div class="ph-stat"><span class="sv" id="totalCount">-</span><span class="sl">TOTAL PHOTOS</span></div>
+                <div class="ph-stat"><span class="sv">8</span><span class="sl">ERAS</span></div>
+                <div class="ph-stat"><span class="sv">~5</span><span class="sl">YRS OF HISTORY</span></div>
+                <div class="ph-stat"><span class="sv">AUG 2024</span><span class="sl">LAST ACTIVE SERVER</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="filter-bar" id="filterBar">
+        <div class="filter-row" id="eraFilterRow">
+            <span class="filter-row-label">ERA</span>
+            <button class="filt active" data-era="all">ALL <span class="fc" id="cnt-all"></span></button>
+            <button class="filt" data-era="0">PRE-ERA <span class="fc" id="cnt-0"></span></button>
+            <button class="filt" data-era="1">THE SUS <span class="fc" id="cnt-1"></span></button>
+            <button class="filt" data-era="2">GOLDEN ERA <span class="fc" id="cnt-2"></span></button>
+            <button class="filt" data-era="3">ELECTION <span class="fc" id="cnt-3"></span></button>
+            <button class="filt" data-era="4">CHAOS <span class="fc" id="cnt-4"></span></button>
+            <button class="filt" data-era="5">RESTORATION <span class="fc" id="cnt-5"></span></button>
+            <button class="filt" data-era="6">REBUILDING <span class="fc" id="cnt-6"></span></button>
+            <button class="filt" data-era="7">FINAL ERA <span class="fc" id="cnt-7"></span></button>
+        </div>
+        <div class="filter-row" id="byFilterRow">
+            <span class="filter-row-label">BY</span>
+            <button class="filt active" data-by="all">EVERYONE</button>
+        </div>
+        <div class="search-row">
+            <input type="text" class="search-input" id="searchInput" placeholder="SEARCH PHOTOS..." autocomplete="on" spellcheck="true">
+            <button class="search-clear" id="searchClear">✕ CLEAR</button>
+            <span class="result-count">SHOWING <span id="visibleCount">0</span> PHOTOS</span>
+        </div>
+    </div>
+
+    <div class="gallery-main">
+        <div class="gallery-wrap" id="galleryWrap"></div>
+        <div id="noResults">
+            <div class="nri">🔍</div>
+            <h3>No photos found.</h3>
+            <p>TRY A DIFFERENT FILTER OR SEARCH TERM</p>
+        </div>
+    </div>
+
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <div class="lb-inner">
+            <button class="lb-close" id="lbClose">✕ CLOSE</button>
+            <div class="lb-img-wrap">
+                <button class="lb-prev" id="lbPrev" aria-label="Previous">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <img id="lbImg" src="" alt="">
+                <button class="lb-next" id="lbNext" aria-label="Next">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+            <div class="lb-panel">
+                <div class="lb-era-tag" id="lbEraTag"></div>
+                <div class="lb-title" id="lbTitle"></div>
+                <div class="lb-date" id="lbDate"></div>
+                <p class="lb-desc" id="lbDesc"></p>
+                <div class="lb-div"></div>
+                <div class="lb-by" id="lbBy"></div>
+                <div class="lb-counter" id="lbCounter"></div>
+                <div class="lb-chapter" id="lbChapter"></div>
+            </div>
+            <div class="lb-hint">← → ARROW KEYS TO NAVIGATE · ESC TO CLOSE · SWIPE ON MOBILE</div>
+        </div>
+    </div>
+
+    <script>window.GALLERY_DATA = {{ site.data.gallery | jsonify }};</script>
