@@ -7,12 +7,16 @@
 
 # Thin bar across the very top: every site in the network.
 netbar:
-  - { label: THE LOL,     url: "/" }
-  - { label: GOVERNMENT,  url: "/gov/" }
-  - { label: ISC,         url: "/isc/" }
-  - { label: GALLERY,     url: "/gallery/" }
-  - { label: TL RAILWAYS, url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
-  - { label: PAIZ® CORP,  url: "https://faizzzlol.github.io/paizcorp/" }
+  # Also drawn on every other site by /brand/v1/network-bar.js.
+  # `id` names the site, `match` is the host+path prefix that marks it
+  # as the current site. Labels are written in normal case on purpose
+  # (Directive BH-2026-0002); CSS shows them in capitals.
+  - { id: home,       label: The LoL,      url: "/",          match: "thelegendoflegiona.github.io/" }
+  - { id: gov,        label: Government,   url: "/gov/",      match: "thelegendoflegiona.github.io/gov/" }
+  - { id: isc,        label: ISC,          url: "/isc/",      match: "thelegendoflegiona.github.io/isc/" }
+  - { id: gallery,    label: Gallery,      url: "/gallery/",  match: "thelegendoflegiona.github.io/gallery/" }
+  - { id: tlrailways, label: TL Railways,  url: "https://faizzzlol.github.io/paizcorp/tlrailways/", match: "faizzzlol.github.io/paizcorp/tlrailways/" }
+  - { id: paizcorp,   label: "Paiz® Corp", url: "https://faizzzlol.github.io/paizcorp/",            match: "faizzzlol.github.io/paizcorp/" }
 
 # Main site nav (desktop) — the last item is styled as the CTA.
 main:

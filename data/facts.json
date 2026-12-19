@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /data/facts.json
+---
+{{ site.data.facts | jsonify }}

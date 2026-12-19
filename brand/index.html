@@ -1,0 +1,129 @@
+---
+title: Design kit
+description: "The shared design kit for every site of The Legend of Legiona: colours, type, buttons, cards, the network bar and the footer strip."
+slug_class: brand
+brand: true
+noindex: true
+---
+<style>
+  .bk { max-width: var(--lol-page-max); margin: 0 auto; padding: 0 5% var(--lol-space-8); }
+  .bk section { padding: var(--lol-space-7) 0; border-bottom: 1px solid var(--lol-border); }
+  .bk h2.lol-h3 { margin: var(--lol-space-3) 0 var(--lol-space-5); }
+  .bk p.note { color: var(--lol-text-dim); max-width: 70ch; font-weight: 300; margin-bottom: var(--lol-space-5); }
+  .bk-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--lol-space-3); }
+  .bk-swatch { border: 1px solid var(--lol-border); border-radius: var(--lol-radius); overflow: hidden; }
+  .bk-swatch div { height: 64px; }
+  .bk-swatch p { padding: 8px 10px; font-family: var(--lol-font-mono); font-size: 0.6rem; letter-spacing: 1px; color: var(--lol-text-dim); }
+  .bk-swatch strong { display: block; color: #fff; font-weight: 500; }
+  .bk-row { display: flex; flex-wrap: wrap; gap: var(--lol-space-3); align-items: center; }
+  .bk-registers { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--lol-space-4); }
+  .bk-registers > div { background: var(--lol-bg); border: 1px solid var(--lol-border); padding: var(--lol-space-5); border-radius: var(--lol-radius); }
+  .bk-registers .lol-card { margin-top: var(--lol-space-4); }
+  .bk pre { background: var(--lol-black); border: 1px solid var(--lol-border); padding: var(--lol-space-4); overflow-x: auto; font-family: var(--lol-font-mono); font-size: 0.72rem; line-height: 1.7; color: var(--lol-text); border-radius: var(--lol-radius); }
+  .bk-type p { margin-bottom: var(--lol-space-3); }
+  .bk table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  .bk th, .bk td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--lol-border); vertical-align: top; }
+  .bk th { font-family: var(--lol-font-mono); font-size: 0.6rem; letter-spacing: 1.5px; color: var(--lol-text-muted); font-weight: 400; text-transform: uppercase; }
+  .bk td code { font-family: var(--lol-font-mono); font-size: 0.75rem; color: var(--lol-gold-light); }
+</style>
+
+<header class="lol-page-header" data-lol-register="visitor">
+  <nav class="lol-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">The LoL</a></li><li aria-current="page">Design kit</li></ol></nav>
+  <span class="lol-eyebrow">Version 1</span>
+  <h1 class="lol-h1">One nation, <em>one look</em></h1>
+  <p>Every site in The Legend of Legiona network loads its colours, type and network bar from here, so a change happens once. This page shows each part and how to use it.</p>
+</header>
+
+<div class="bk">
+  <section>
+    <span class="lol-eyebrow">1. Use it</span>
+    <h2 class="lol-h3">Two lines in every page</h2>
+    <p class="note">Load the stylesheet before the site's own CSS, set the register on <code>&lt;body&gt;</code>, and put the network bar script first inside <code>&lt;body&gt;</code> (no <code>defer</code>, so it draws before the page paints).</p>
+<pre>&lt;link rel="stylesheet" href="https://thelegendoflegiona.github.io/brand/v1/lol.css"&gt;
+&lt;!-- your site's own CSS after it --&gt;
+
+&lt;body data-lol-register="state"&gt;
+  &lt;script src="https://thelegendoflegiona.github.io/brand/v1/network-bar.js"&gt;&lt;/script&gt;
+  ...
+  &lt;div data-lol-footer&gt;&lt;/div&gt;   &lt;!-- the shared last line of the footer --&gt;
+&lt;/body&gt;</pre>
+  </section>
+
+  <section>
+    <span class="lol-eyebrow">2. Network bar</span>
+    <h2 class="lol-h3">The way home, on every site</h2>
+    <p class="note">One bar, drawn by one script, on every page of every site, Paiz Corp included. The current site is highlighted automatically. The links come from <code>_data/navigation.yml</code> in this repo.</p>
+    <div data-lol-netbar></div>
+  </section>
+
+  <section>
+    <span class="lol-eyebrow">3. Colour</span>
+    <h2 class="lol-h3">One gold, one green</h2>
+    <div class="bk-swatches">
+      <div class="bk-swatch"><div style="background:var(--lol-gold)"></div><p><strong>Gold</strong>#c8962a · --lol-gold</p></div>
+      <div class="bk-swatch"><div style="background:var(--lol-gold-light)"></div><p><strong>Gold light</strong>#e0b045 · --lol-gold-light</p></div>
+      <div class="bk-swatch"><div style="background:var(--lol-green)"></div><p><strong>Green</strong>#1d5c3c · --lol-green</p></div>
+      <div class="bk-swatch"><div style="background:var(--lol-emerald)"></div><p><strong>Emerald</strong>#34a06a · --lol-emerald</p></div>
+      <div class="bk-swatch"><div style="background:var(--lol-red)"></div><p><strong>Red</strong>#c0392b · --lol-red</p></div>
+      <div class="bk-swatch"><div style="background:var(--lol-charcoal)"></div><p><strong>Charcoal</strong>#0f110e · --lol-charcoal</p></div>
+      <div class="bk-swatch"><div style="background:var(--lol-black)"></div><p><strong>Black</strong>#08080d · --lol-black</p></div>
+      <div class="bk-swatch"><div style="background:var(--lol-text)"></div><p><strong>Text</strong>#f5f2eb · --lol-text</p></div>
+    </div>
+  </section>
+
+  <section class="bk-type">
+    <span class="lol-eyebrow">4. Type</span>
+    <h2 class="lol-h3">Three faces</h2>
+    <p style="font-family:var(--lol-font-display);font-size:1.8rem;color:#fff">Playfair Display, for headings</p>
+    <p style="font-family:var(--lol-font-body);font-size:1.1rem">Outfit, for body text and paragraphs.</p>
+    <p style="font-family:var(--lol-font-mono);font-size:0.8rem;letter-spacing:2px;text-transform:uppercase">DM Mono, for labels and data</p>
+    <p class="note">ISC keeps Teko and Fira Code as its agency face, on top of these tokens. Write "The Legend of Legiona" and "The LoL" in normal case in the HTML and let CSS make capitals (Directive BH-2026-0002).</p>
+  </section>
+
+  <section>
+    <span class="lol-eyebrow">5. Registers</span>
+    <h2 class="lol-h3">Same base, three moods</h2>
+    <div class="bk-registers">
+      <div data-lol-register="visitor">
+        <span class="lol-eyebrow">Visitor · root, gallery, pack</span>
+        <div class="lol-card"><div class="lol-card-tag">Destination</div><div class="lol-card-title">The LoL Valley</div><div class="lol-card-body">Warm, tourism, photography first.</div></div>
+        <div class="bk-row" style="margin-top:16px"><a class="lol-btn lol-btn-primary" href="#">Primary</a><a class="lol-btn lol-btn-outline" href="#">Outline</a></div>
+      </div>
+      <div data-lol-register="state">
+        <span class="lol-eyebrow">State · /gov/</span>
+        <div class="lol-card"><div class="lol-card-tag">THELOLGOV-2026-0001</div><div class="lol-card-title">The LoL Citizenship Act 2026</div><div class="lol-card-body">Formal, official, document-like.</div></div>
+        <div class="bk-row" style="margin-top:16px"><a class="lol-btn lol-btn-primary" href="#">Primary</a><a class="lol-btn lol-btn-outline" href="#">Outline</a></div>
+      </div>
+      <div data-lol-register="agency">
+        <span class="lol-eyebrow">Agency · /isc/</span>
+        <div class="lol-card"><div class="lol-card-tag">ISC-2023-0001</div><div class="lol-card-title">Declaration of Establishment</div><div class="lol-card-body">Classified terminal.</div></div>
+        <div class="bk-row" style="margin-top:16px"><a class="lol-btn lol-btn-primary" href="#">Primary</a><a class="lol-btn lol-btn-ghost" href="#">Ghost</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <span class="lol-eyebrow">6. Shared facts</span>
+    <h2 class="lol-h3">Write a fact once</h2>
+    <p class="note">Dates, numbers, founders, the network and the document register are kept in this repo's <code>_data/</code> folder and published as JSON. Other sites read these files instead of typing their own copies.</p>
+    <table>
+      <thead><tr><th>File</th><th>Holds</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/data/facts.json"><code>/data/facts.json</code></a></td><td>Founding date, names, currency, server, TLSRL figures, Discord</td></tr>
+        <tr><td><a href="/data/documents.json"><code>/data/documents.json</code></a></td><td>Every official document: reference, title, status and Drive file IDs</td></tr>
+        <tr><td><a href="/data/history.json"><code>/data/history.json</code></a></td><td>The national history chapters</td></tr>
+        <tr><td><a href="/data/founders.json"><code>/data/founders.json</code></a></td><td>The three founders</td></tr>
+        <tr><td><a href="/data/network.json"><code>/data/network.json</code></a></td><td>Every site and company in the network</td></tr>
+        <tr><td><a href="/data/tlsrl.json"><code>/data/tlsrl.json</code></a></td><td>TLSRL stations and distances</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <span class="lol-eyebrow">7. Footer strip</span>
+    <h2 class="lol-h3">The same last line everywhere</h2>
+    <div data-lol-footer></div>
+  </section>
+</div>
+
+<script src="/brand/v1/network-bar.js"></script>

@@ -78,3 +78,12 @@ those requests 404 locally; that's expected.
 - Analytics + announcement banner come from `/gov/assets/js/stats.js` (gov repo).
 - Photos are archive shots hotlinked from `i.ibb.co`, the same host the gallery
   uses. If a photo fails to load, a styled placeholder is shown instead.
+
+## Shared design kit and facts (used by every site)
+
+- **`/brand/v1/lol.css`**: colours, type, buttons, cards, breadcrumbs. Classes start with `lol-`, variables with `--lol-`.
+- **`/brand/v1/network-bar.js`**: draws the network bar and the footer strip on any site. Its links come from `netbar` in `_data/navigation.yml`.
+- **`/brand/`**: the design kit page with usage instructions.
+- **`/data/*.json`**: facts, documents, history, founders, network and TLSRL, built from `_data/*.yml`. Change a fact in `_data/`, never in a page.
+
+`v1` is frozen once sites use it. A change that could break a page goes in `/brand/v2/`.

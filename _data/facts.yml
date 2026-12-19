@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────────────
+#  National facts — the ONE place a number or date the sites
+#  repeat is written. Published at /data/facts.json for gov, ISC,
+#  Paiz Corp and TL Railways to read.
+#  Change a fact here, never in a page.
+# ─────────────────────────────────────────────────────────────
+name: The Legend of Legiona
+short_name: The LoL            # The only approved short form (Directive BH-2026-0002)
+former_name: The Sus
+motto: Unity. Legacy. Glory.
+founded:
+  date: 2021-12-24
+  display: 24 December 2021
+  note: Founded as "The Sus" by Faiz4224, Imii Kun and Dyno.
+renamed:
+  date: 2023-02-22
+  display: 22 February 2023
+first_president: Faiz4224
+founders: [Faiz4224, Imii Kun, Dyno]   # full profiles: /data/founders.json
+server:
+  current: Kawaiisho
+  former: [Skyxion, Neverland]
+currency:
+  name: The LoL Dollar
+  symbol: TL$
+  law: THELOLGOV-2026-0006
+id_number_format: THELOL-YYYY-#####   # National Identification System Ordinance, THELOLGOV-2026-0005
+discord: https://discord.gg/TB4T8qwN4R
+tlsrl:
+  name: TLSRL
+  operator: TL Railways (Paiz® Corp)
+  network_established: 2023
+  route: East Start to Spawn
+  length_display: 4,800+ blocks
+  built_display: 3,066 blocks          # Phases 1 and 2, East Start to The LoL Valley
+  confirmed: false                     # Waiting for the President to confirm which figure pages show
+  stations_source: /data/tlsrl.json
+documents_register: /data/documents.json
+national_records_drive: https://drive.google.com/drive/folders/1EfC3eSp4HS8qiLpZt0XvUPDEO172F27q
