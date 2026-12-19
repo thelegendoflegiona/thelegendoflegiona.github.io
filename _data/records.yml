@@ -1,0 +1,29 @@
+# Records shown on /about/ under "From the national log".
+# Every date comes from the founding WhatsApp group's own log
+# (exported 20 Dec 2026). Public facts only: no phone numbers,
+# real names, coordinates or door codes.
+
+names:
+  - { date: "24 Dec 2021", name: "The Legend Of Legiona", note: "The group is founded" }
+  - { date: "22 Feb 2022", name: "ᴛʜᴇ ʟᴇɢᴇɴᴅ ᴏꜰ ʟᴇɢɪᴏɴᴀ", note: "First restyle" }
+  - { date: "22 Feb 2023", name: "The Legend of Legiona Reborn", note: "Relaunch on Skyxion" }
+  - { date: "14 Apr 2023", name: "Republic of Socialist TheLoL", note: "Then Republic TheLoL the same night" }
+  - { date: "26 Apr 2023", name: "United TheLoL", note: "Briefly United States TheLoL" }
+  - { date: "29 Apr 2023", name: "The LoL", note: "The short name sticks" }
+  - { date: "20 Oct 2023", name: "The LoL : 2024", note: "A name for each new year" }
+  - { date: "15 Jan 2024", name: "The LoL @ Skyxion", note: "For the Skyxion realm" }
+  - { date: "15 Aug 2026", name: "The LoL", note: "Back to the short name for Kawaiisho" }
+
+laws:
+  - { date: "9 Mar 2023", title: "Heritage Act 2023", text: "Taking, stealing, damaging or moving anything from a heritage site costs 2 netherite ingots." }
+  - { date: "21 Apr 2023", title: "No mob farms in the city", text: "No iron, trident, creeper or other mob farms within 500 blocks of The LoL City." }
+  - { date: "23 Apr 2023", title: "Respect for office", text: "Insulting the President or a minister carries a 1,500 Skycoin fine." }
+  - { date: "12 May 2023", title: "Road standard", text: "Lanes 3 blocks wide, street lamps at least 3 blocks tall, roads at least 1 block from any building." }
+  - { date: "9 Dec 2023", title: "National farms", text: "Every farm inside The LoL's territory belongs to the nation, except potato, wheat, carrot, pumpkin, melon and beetroot farms." }
+  - { date: "23 Jun 2024", title: "The LoL Service Tax", text: "1% on every transaction made through a computer. Citizens buying are not charged." }
+
+leadership:
+  slogan: "THE LOL : GO BEYOND"
+  hashtags: ["#HIDUPTHELOL", "#THELOLONTOP", "#THELOL"]
+  top_management: [Faiz4224, Imii, Dyno, ikanuwu]
+  community: The LoL Universe

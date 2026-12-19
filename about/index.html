@@ -1,6 +1,6 @@
 ---
 title: Our Story
-description: The full history of The Legend of Legiona — from The Sus in 2021 to a sovereign nation in Kawaiisho, chapter by chapter.
+description: The full history of The Legend of Legiona — from its founding on 24 December 2021 to a sovereign nation in Kawaiisho, chapter by chapter.
 slug_class: about
 styles: [about]
 scripts: [about]
@@ -72,6 +72,33 @@ redirect_from:
                 </div>
                 {%- endfor %}
             </div>
+        </section>
+
+        <section class="content-wrap records reveal" aria-labelledby="recordsTitle">
+            <div class="timeline-label">
+                <h2 id="recordsTitle">From the <em>national log</em></h2>
+                <span>{{ site.data.records.leadership.slogan }}</span>
+            </div>
+            <div class="records-grid">
+                <div class="record-card">
+                    <h3>Names through the years</h3>
+                    <ol class="record-list">
+                        {%- for n in site.data.records.names %}
+                        <li><span class="rl-date">{{ n.date }}</span><span class="rl-main"><strong>{{ n.name }}</strong><small>{{ n.note }}</small></span></li>
+                        {%- endfor %}
+                    </ol>
+                </div>
+                <div class="record-card">
+                    <h3>Early laws</h3>
+                    <ol class="record-list">
+                        {%- for l in site.data.records.laws %}
+                        <li><span class="rl-date">{{ l.date }}</span><span class="rl-main"><strong>{{ l.title }}</strong><small>{{ l.text }}</small></span></li>
+                        {%- endfor %}
+                    </ol>
+                    <p class="record-note">Today's laws live in the <a href="/gov/systems/archives/">legal archive</a>.</p>
+                </div>
+            </div>
+            <p class="record-mgmt">Top management today: {{ site.data.records.leadership.top_management | join: " · " }}</p>
         </section>
 
         <div class="content-wrap after-founders">
