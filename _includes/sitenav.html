@@ -1,0 +1,28 @@
+{%- comment -%} Site nav + mobile menu. Links come from _data/navigation.yml. {%- endcomment -%}
+<header class="sitenav" id="sitenav">
+    <a href="/" class="sitenav-logo" aria-label="The LoL — home">
+        <img src="/assets/images/favicon-32.png" srcset="/assets/images/icon-192.png 2x" width="30" height="30" alt="">
+        <span>THE LOL</span>
+    </a>
+    <nav class="sitenav-links" aria-label="Main">
+        {%- for l in site.data.navigation.main %}
+        <a href="{{ l.url }}"{% if page.url == l.url %} class="active" aria-current="page"{% endif %}>{{ l.label }}</a>
+        {%- endfor %}
+        <a href="{{ site.data.navigation.cta.url }}" class="nav-cta">{{ site.data.navigation.cta.label }}</a>
+    </nav>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+    </button>
+</header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
+    <a href="/"{% if page.url == "/" %} class="active" aria-current="page"{% endif %}>HOME</a>
+    {%- for l in site.data.navigation.main %}
+    <a href="{{ l.url }}"{% if page.url == l.url %} class="active" aria-current="page"{% endif %}>{{ l.label }}</a>
+    {%- endfor %}
+    <span class="mobile-menu-label">THE NETWORK</span>
+    {%- for l in site.data.navigation.mobile_extra %}
+    {%- assign ext = l.url | slice: 0, 4 %}
+    <a href="{{ l.url }}"{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label }}</a>
+    {%- endfor %}
+</nav>

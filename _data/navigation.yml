@@ -1,0 +1,60 @@
+# ─────────────────────────────────────────────────────────────
+#  Site navigation — ONE place for the top network bar, the
+#  site nav, the mobile menu and the footer columns.
+#  Links ending in "/" are pages; the current page is marked
+#  active automatically by the layout.
+# ─────────────────────────────────────────────────────────────
+
+# Thin bar across the very top: every site in the network.
+netbar:
+  - { label: THE LOL,     url: "/" }
+  - { label: GOVERNMENT,  url: "/gov/" }
+  - { label: ISC,         url: "/isc/" }
+  - { label: GALLERY,     url: "/gallery/" }
+  - { label: TL RAILWAYS, url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
+  - { label: PAIZ® CORP,  url: "https://faizzzlol.github.io/paizcorp/" }
+
+# Main site nav (desktop) — the last item is styled as the CTA.
+main:
+  - { label: EXPLORE,  url: "/explore/" }
+  - { label: VISIT,    url: "/visit/" }
+  - { label: HISTORY,  url: "/about/" }
+  - { label: PACK,     url: "/pack/" }
+  - { label: GALLERY,  url: "/gallery/" }
+cta: { label: GOV PORTAL, url: "/gov/" }
+
+# Mobile menu adds the wider network under the same items.
+mobile_extra:
+  - { label: GOVERNMENT PORTAL, url: "/gov/" }
+  - { label: BECOME A CITIZEN,  url: "/gov/systems/citizenship/" }
+  - { label: ISC,               url: "/isc/" }
+  - { label: TL RAILWAYS,       url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
+  - { label: PAIZ® CORP,        url: "https://faizzzlol.github.io/paizcorp/" }
+
+footer:
+  - title: VISIT
+    links:
+      - { label: Explore destinations, url: "/explore/" }
+      - { label: Plan your visit,      url: "/visit/" }
+      - { label: Getting around,       url: "/visit/#getting-around" }
+      - { label: Resource pack,        url: "/pack/" }
+      - { label: Photo gallery,        url: "/gallery/" }
+  - title: NATION
+    links:
+      - { label: Our story,      url: "/about/" }
+      - { label: Founders,       url: "/#founders" }
+      - { label: Government,     url: "/gov/" }
+      - { label: Become a citizen, url: "/gov/systems/citizenship/" }
+      - { label: ISC,            url: "/isc/" }
+  - title: DOCUMENTS
+    links:
+      - { label: Legal Archive, url: "/gov/systems/archives/" }
+      - { label: ISC Archive,   url: "/isc/national/" }
+  - title: NETWORK
+    gold: true
+    links:
+      - { label: Paiz® Corp,      url: "https://faizzzlol.github.io/paizcorp/" }
+      - { label: Paiz Shop,       url: "https://faizzzlol.github.io/paizcorp/paizshop/" }
+      - { label: Paiz Chicken,    url: "https://faizzzlol.github.io/paizcorp/paizchicken/" }
+      - { label: PaizProductions, url: "https://faizzzlol.github.io/paizcorp/paizproductions/" }
+      - { label: The LoL Movie,   url: "https://faizzzlol.github.io/paizcorp/paizproductions/thelolmovie" }

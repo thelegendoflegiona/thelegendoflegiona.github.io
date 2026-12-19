@@ -1,0 +1,171 @@
+---
+title: Plan Your Visit
+description: How to visit The Legend of Legiona — join the Kawaiisho Bedrock server, ride the TLSRL from Spawn, local currency, the resource pack and answers to first-timer questions.
+slug_class: visit
+styles: [visit]
+scripts: [visit]
+---
+        <header class="page-header">
+            <div class="ph-inner">
+                <div class="ph-eyebrow">VISITOR GUIDE // PLAN YOUR VISIT</div>
+                <h1>Plan your<br><em>visit.</em></h1>
+                <p class="ph-lead">Everything a first-time visitor needs: getting on the server, riding in from Spawn, the local money, and where to go when you want to stay for good.</p>
+                <div class="ph-actions">
+                    <a href="https://neverland.kawaiisho.com" class="btn-primary" target="_blank" rel="noopener">GET WHITELISTED ↗</a>
+                    <a href="#getting-around" class="btn-secondary">TLSRL ROUTE MAP ↓</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ── 1. JOIN ─────────────────────────────────────────── -->
+        <section class="section" id="join" aria-labelledby="joinTitle">
+            <div class="section-inner">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow">STEP BY STEP</div>
+                        <h2 id="joinTitle">Getting on<br>the <em>server.</em></h2>
+                    </div>
+                    <p>The LoL operates on <strong>Kawaiisho</strong>, a whitelisted <strong>Minecraft Bedrock</strong> survival server. No application and no waiting on staff.</p>
+                </div>
+                <ol class="checklist reveal" data-checklist="visit-join">
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Create your account.</strong> Sign up with an email and password on the Kawaiisho site — one account works across the whole community.</span></label></li>
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Link your Xbox.</strong> Connect Xbox from your dashboard. Your gamertag is pulled straight from Xbox Live, so it's always correct.</span></label></li>
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Join the server.</strong> Hit Join Server on your dashboard — you're whitelisted on the spot and can connect right away at <code>mc.kawaiisho.com</code>.</span></label></li>
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Optional: install The LoL Pack.</strong> Our resource pack adds custom textures for the full experience. <a href="/pack/">Get the pack →</a></span></label></li>
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Ride in.</strong> From Spawn, board the TLSRL to The LoL Valley — Express trains stop at the main hubs only. The whole line takes about ten minutes end to end.</span></label></li>
+                </ol>
+                <p class="fine-print reveal">Your ticks are saved on this device only. Server details courtesy of the Kawaiisho team — visit neverland.kawaiisho.com for the latest.</p>
+            </div>
+        </section>
+
+        <!-- ── 2. GETTING AROUND ───────────────────────────────── -->
+        <section class="section alt" id="getting-around" aria-labelledby="routeTitle">
+            <div class="section-inner wide">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow">GETTING AROUND</div>
+                        <h2 id="routeTitle">Ride the<br><em>TLSRL.</em></h2>
+                    </div>
+                    <p>The LoL–Spawn Railway Link is run by TL Railways: 4,800+ blocks of enclosed track, 11 bridges and 2 tunnels.</p>
+                </div>
+
+                <div class="route reveal" role="list" aria-label="TLSRL stations, East Start to Spawn">
+                    {%- for s in site.data.tlsrl %}
+                    <div class="route-stop {{ s.kind | downcase }}" role="listitem">
+                        <span class="rs-dot" aria-hidden="true"></span>
+                        <span class="rs-code">{{ s.code }}</span>
+                        <span class="rs-name">{{ s.name }}</span>
+                        <span class="rs-kind">{{ s.kind }}</span>
+                        <span class="rs-gap">{{ s.at }} blocks from East Start</span>
+                    </div>
+                    {%- endfor %}
+                </div>
+
+                <div class="hub-grid-3 services reveal">
+                    <div class="hub-mini green"><span class="hm-tag">REGULAR</span><span class="hm-name">Every station</span><p class="hm-desc">East Start to Spawn, stopping everywhere. Best for everyday trips and exploring along the line.</p></div>
+                    <div class="hub-mini"><span class="hm-tag">EXPRESS</span><span class="hm-name">Main hubs only</span><p class="hm-desc">The fast way between Malacca, The LoL and Spawn — the pick for most visitors.</p></div>
+                    <div class="hub-mini community"><span class="hm-tag">CARGO</span><span class="hm-name">Freight sidings</span><p class="hm-desc">Moves resources and building materials, with ender-chest storage for goods.</p></div>
+                </div>
+
+                <h3 class="hub-sublabel lines-label reveal">OTHER WAYS AROUND — TL RAILWAYS NETWORK</h3>
+                <div class="hub-grid-4 lines reveal">
+                    {%- for l in site.data.lines %}
+                    <div class="hub-mini{% if forloop.first %} green{% endif %}"><span class="hm-tag">{{ l.code }}</span><span class="hm-name">{{ l.name }}</span><p class="hm-desc">{{ l.desc }}</p><span class="line-stops">{{ l.stops }}</span></div>
+                    {%- endfor %}
+                </div>
+                <p class="route-links reveal">
+                    <a class="text-link" href="https://faizzzlol.github.io/paizcorp/tlrailways/tlsrl" rel="noopener">TLSRL ROUTE DOCUMENTATION →</a>
+                    <a class="text-link" href="https://faizzzlol.github.io/paizcorp/tlrailways/" rel="noopener">TL RAILWAYS HOME →</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ── 3. ESSENTIALS ───────────────────────────────────── -->
+        <section class="section" id="essentials" aria-labelledby="essTitle">
+            <div class="section-inner wide">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow gold">GOOD TO KNOW</div>
+                        <h2 id="essTitle">Visitor<br><em>essentials.</em></h2>
+                    </div>
+                </div>
+                <div class="hub-grid-4 essentials reveal">
+                    <div class="hub-mini">
+                        <span class="hm-tag">MONEY // TL$</span>
+                        <span class="hm-name">The TL Dollar</span>
+                        <p class="hm-desc">The LoL's own currency. The official exchange board read <strong>1 TL$ = 10 Emerald = 32 Iron Block = 5 Gold Ingot</strong> (posted Dec 2023). Paiz® Corp shops price in diamonds.</p>
+                    </div>
+                    <div class="hub-mini green">
+                        <span class="hm-tag">STAY CONNECTED</span>
+                        <span class="hm-name">Discord</span>
+                        <p class="hm-desc">Announcements, events and help from the community happen on the official Discord server.</p>
+                        <a class="hm-arrow" href="{{ site.discord }}" target="_blank" rel="noopener">JOIN SERVER ↗</a>
+                    </div>
+                    <div class="hub-mini green">
+                        <span class="hm-tag">LOOK THE PART</span>
+                        <span class="hm-name">The LoL Pack</span>
+                        <p class="hm-desc">Optional resource pack with custom textures — including The Black House's deepslate surfaces.</p>
+                        <a class="hm-arrow" href="/pack/">DOWNLOAD →</a>
+                    </div>
+                    <div class="hub-mini">
+                        <span class="hm-tag">KNOW THE RULES</span>
+                        <span class="hm-name">Laws &amp; documents</span>
+                        <p class="hm-desc">The Proclamation of Sovereignty, citizenship acts and decrees are public in the Legal Archive.</p>
+                        <a class="hm-arrow" href="/gov/systems/archives/">LEGAL ARCHIVE →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── 4. FAQ ──────────────────────────────────────────── -->
+        <section class="section alt" id="faq" aria-labelledby="faqTitle">
+            <div class="section-inner faq-wrap">
+                <div class="reveal">
+                    <div class="section-eyebrow">FIRST-TIMER QUESTIONS</div>
+                    <h2 id="faqTitle" class="section-title">Frequently<br><em>asked.</em></h2>
+                </div>
+                <div class="faq reveal">
+                    <details>
+                        <summary>Do I need to be a citizen to visit?</summary>
+                        <p>No. Once you're whitelisted on Kawaiisho you can travel to The LoL and look around. Citizenship is for players who want to settle down — see below.</p>
+                    </details>
+                    <details>
+                        <summary>Java or Bedrock?</summary>
+                        <p>Kawaiisho is a Minecraft <strong>Bedrock</strong> server, joined through your linked Xbox account.</p>
+                    </details>
+                    <details>
+                        <summary>How do I get from Spawn to The LoL?</summary>
+                        <p>Take the TLSRL from Spawn to The LoL Valley — Express trains run between the main hubs. The whole line, end to end, takes about ten minutes. The High-Speed Boat Link is the scenic alternative. <a href="#getting-around">See the route</a>.</p>
+                    </details>
+                    <details>
+                        <summary>Is the resource pack required?</summary>
+                        <p>No — it's optional, but recommended for the full visual experience. <a href="/pack/">Download it here</a>.</p>
+                    </details>
+                    <details>
+                        <summary>Where can I see what The LoL looks like first?</summary>
+                        <p>Browse the <a href="/explore/">destinations</a> page or the full <a href="/gallery/">photo gallery</a>, which covers the nation's history era by era.</p>
+                    </details>
+                    <details>
+                        <summary>How do I become a citizen?</summary>
+                        <p>Apply through the Government Portal's <a href="/gov/systems/citizenship/">citizenship system</a>, then track your application on the status page. You can also ask on the <a href="{{ site.discord }}" target="_blank" rel="noopener">Discord</a>.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── 5. STAY LONGER ──────────────────────────────────── -->
+        <section class="section" aria-labelledby="stayTitle">
+            <div class="section-inner wide">
+                <div class="stay-banner reveal">
+                    <div>
+                        <div class="section-eyebrow gold">STAYING FOR GOOD?</div>
+                        <h2 id="stayTitle" class="section-title">Become a <em>citizen.</em></h2>
+                        <p>The Government Portal handles citizenship, your national ID and public services.</p>
+                    </div>
+                    <div class="stay-actions">
+                        <a href="/gov/systems/citizenship/apply.html" class="btn-gold">APPLY FOR CITIZENSHIP</a>
+                        <a href="/gov/" class="btn-secondary">GOVERNMENT PORTAL →</a>
+                    </div>
+                </div>
+            </div>
+        </section>

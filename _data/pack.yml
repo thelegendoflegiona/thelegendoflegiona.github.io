@@ -1,0 +1,58 @@
+# ─────────────────────────────────────────────────────────────
+#  Resource pack releases — /pack/ renders one tab per entry.
+#  To publish a new version: upload the .mcpack to
+#  faizzzlol/thelolpack, add an entry at the TOP, and mark the
+#  old one `channel: archived` (or alpha).
+#  change kinds: new | upd | fix | del | known
+# ─────────────────────────────────────────────────────────────
+
+- id: stable
+  version: 1.1.0
+  channel: Stable
+  tone: gold
+  title: TLoL Pack v1.1.0
+  subtitle: Latest stable release. Custom textures, UI adjustments, and visual enhancements tailored for the Legiona server experience.
+  file: "The LoL Pack [1.1.0].mcpack"
+  mc: 1.20+
+  status: [[Release, Stable, green], [Server Era, ALTAËR ERA, gold], [Maintained, Active, green], [Required, Optional, dim]]
+  changelog_title: Changelog — v1.1.0
+  changes:
+    - [new, Added custom pack icon and branding assets]
+    - [upd, Updated texture mappings for Altaër Era environment]
+    - [fix, Fixed broken texture references from v1.0.0 ALPHA]
+    - [new, New cobbled deepslate surface textures for The Black House]
+    - [del, Removed deprecated placeholder textures]
+  steps:
+    - Download the <code>.mcpack</code> file
+    - Open the file — Minecraft will import it automatically <em>(Bedrock)</em>
+    - "For Java: move to <code>%appdata%\\.minecraft\\resourcepacks\\</code>"
+    - Enable in <code>Options → Resource Packs → The LoL Pack</code>
+    - Join the Kawaiisho server and enjoy the full experience
+  compat:
+    - [MC 1.21+, supported]
+    - [MC 1.20.x, supported]
+    - [MC 1.19.x, partial]
+    - [MC 1.18 & below, unsupported]
+
+- id: alpha
+  version: 1.0.0
+  channel: Alpha
+  tone: amber
+  title: TLoL Pack v1.0.0 ALPHA
+  subtitle: Early access release. May contain bugs and incomplete textures. Use for testing purposes only — not recommended for the main server experience.
+  file: "The LoL Pack [v1.0.0 ALPHA].mcpack"
+  mc: 1.20+
+  superseded_by: v1.1.0 Stable
+  status: [[Release, Alpha, amber], [Recommended, "No", red], [Maintained, Archived, dim]]
+  changelog_title: Notes — v1.0.0 ALPHA
+  changes:
+    - [new, Initial pack release — first ever TLoL resource pack build]
+    - [new, Base texture set included]
+    - [known, "Known: Some texture paths may be broken or incomplete"]
+    - [known, "Known: Pack icon placeholder — not yet finalized"]
+  steps:
+    - Download the <code>.mcpack</code> file
+    - Open the file — Minecraft will import it automatically <em>(Bedrock)</em>
+    - "For Java: move to <code>%appdata%\\.minecraft\\resourcepacks\\</code>"
+    - Enable in <code>Options → Resource Packs → TLoL Pack</code>
+  compat: []

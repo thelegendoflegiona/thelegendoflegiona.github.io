@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────────────────────
+#  The Legend of Legiona — root site (thelegendoflegiona.github.io)
+#
+#  GitHub Pages builds this repo with Jekyll automatically on every
+#  push to the default branch. There is nothing to install or run
+#  locally to publish — see README.md for the optional local preview.
+# ─────────────────────────────────────────────────────────────
+
+title: The Legend of Legiona
+short_name: The LoL
+description: >-
+  A sovereign nation forged in vision, courage, and camaraderie.
+  Welcome to The LoL.
+url: https://thelegendoflegiona.github.io
+baseurl: ""
+lang: en
+theme_color: "#c8962a"
+
+# Shared links used across layouts and data files
+discord: https://discord.gg/TB4T8qwN4R
+paizcorp: https://faizzzlol.github.io/paizcorp/
+pack_repo: https://github.com/faizzzlol/thelolpack
+
+# Old /main/... URLs are redirected with this plugin (see each page's
+# `redirect_from`). It is on GitHub Pages' supported-plugin list.
+# No GitHub Pages theme: this site ships its own layouts and CSS.
+theme: null
+
+plugins:
+  - jekyll-redirect-from
+
+# Everything below is the repo's own tooling, not part of the website.
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - node_modules
+  - tests
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

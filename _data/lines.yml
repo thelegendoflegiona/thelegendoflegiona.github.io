@@ -1,0 +1,5 @@
+# The four TL Railways lines (from the TL Railways home page).
+- { code: TLSRL, name: The LoL–Spawn Railway Link, stops: "East Start · Malacca · The LoL Valley · Spawn", desc: "The flagship main line: 11 bridges, 2 tunnels and 7 biomes. Regular, Express and Cargo trains." }
+- { code: MONO,  name: TL Monorail,               stops: "The LoL City · North Hub",                       desc: "An elevated line from The LoL City to the northern districts. Quick hops around town with a view." }
+- { code: LRT,   name: LRT / MRT,                 stops: "LoL Central · East District",                    desc: "Frequent metro trains linking the city centre with the new eastern districts." }
+- { code: HSB,   name: High-Speed Boat Link,      stops: "The LoL · Harbour · Spawn",                      desc: "Fast boats along the coast, running beside the TLSRL. The scenic way to Spawn." }

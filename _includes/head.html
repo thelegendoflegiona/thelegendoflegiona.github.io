@@ -1,0 +1,70 @@
+{%- comment -%}
+  <head> for every page. Per-page values come from front matter:
+    title, description, image, styles: [home, ...], noindex: true
+{%- endcomment -%}
+{%- assign page_title = page.title | default: site.title -%}
+{%- if page.url == "/" -%}{%- assign full_title = site.title | append: " — Official Visitor Guide" -%}
+{%- else -%}{%- assign full_title = page_title | append: " — " | append: site.title -%}{%- endif -%}
+{%- assign desc = page.description | default: site.description | strip_newlines | strip -%}
+{%- assign canonical = page.url | replace: "index.html", "" | absolute_url -%}
+{%- assign og_image = page.image | default: "/assets/images/logo.png" | absolute_url -%}
+{%- assign v = site.time | date: "%s" -%}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ full_title }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta name="theme-color" content="{{ site.theme_color }}">
+<meta name="color-scheme" content="dark">
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- endif %}
+
+<!-- Open Graph / social cards -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ og_image }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ page_title | escape }}">
+<meta name="twitter:description" content="{{ desc | escape }}">
+<meta name="twitter:image" content="{{ og_image }}">
+
+<!-- Icons -->
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Fonts: connect early, load without blocking render -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{%- assign fonts = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Outfit:wght@300;400;500;600&family=DM+Mono:wght@300;400;500&display=swap" %}
+<link rel="preload" as="style" href="{{ fonts }}" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="{{ fonts }}"></noscript>
+
+<!-- Styles: shared base + this page's own sheet(s) -->
+<link rel="stylesheet" href="/assets/css/base.css?v={{ v }}">
+{%- for s in page.styles %}
+<link rel="stylesheet" href="/assets/css/{{ s }}.css?v={{ v }}">
+{%- endfor %}
+
+<!-- Marks JS as available before first paint, so reveal-on-scroll
+     content is only hidden when the script that reveals it can run. -->
+<script>document.documentElement.classList.add('js');</script>
+
+{%- if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "{{ site.title }}",
+  "alternateName": "{{ site.short_name }}",
+  "url": "{{ site.url }}/",
+  "logo": "{{ '/assets/images/logo.png' | absolute_url }}",
+  "foundingDate": "2021",
+  "sameAs": ["{{ site.discord }}", "{{ site.paizcorp }}"]
+}
+</script>
+{%- endif %}
