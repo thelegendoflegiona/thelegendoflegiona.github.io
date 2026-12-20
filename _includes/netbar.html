@@ -1,11 +1,11 @@
 {%- assign current_site = page.netbar | default: "home" -%}
-<nav class="netbar" id="netbar" aria-label="Network">
+<nav class="netbar" id="netbar" aria-label="{% if lang == 'ms' %}Rangkaian{% else %}Network{% endif %}">
     <div class="netbar-inner">
-        {%- for l in site.data.navigation.netbar %}
-        {%- assign ext = l.url | slice: 0, 4 %}
-        <a href="{{ l.url }}"{% if l.id == current_site %} class="nb-active" aria-current="true"{% endif %}{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label }}</a>
+        {%- for item in site.data.navigation.netbar %}{% assign l = item[lang] | default: item %}{% assign l_url = l.url | default: item.url %}
+        {%- assign ext = l_url | slice: 0, 4 %}
+        <a href="{{ l_url }}"{% if item.id == current_site %} class="nb-active" aria-current="true"{% endif %}{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label | default: item.label }}</a>
         {%- endfor %}
     </div>
     {%- comment -%} Opens network search (/brand/v1/search.js); plain link to /search/ without JS. {%- endcomment %}
-    <a class="nb-search" href="/search/" data-lol-search aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K">{% include search-icon.svg %}<span>Search</span></a>
+    <a class="nb-search" href="/search/" data-lol-search aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K">{% include search-icon.svg %}<span>{{ T.search }}</span></a>
 </nav>

@@ -44,6 +44,6 @@
     window.addEventListener('hashchange', fromHash);
 
     document.querySelectorAll('[data-download]').forEach(a => a.addEventListener('click', () => {
-        if (window.LoL) window.LoL.toast('Downloading ' + a.dataset.download + '…');
+        if (window.LoL) window.LoL.toast(window.LoL.t('Downloading ', 'Memuat turun ') + a.dataset.download + '…');
     }));
 })();

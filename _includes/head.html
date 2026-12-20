@@ -1,9 +1,11 @@
 {%- comment -%}
   <head> for every page. Per-page values come from front matter:
-    title, description, image, styles: [home, ...], noindex: true
+    title, description, image, styles: [home, ...], noindex: true,
+    lang: ms (automatic under /ms/), ref: <key shared with the translation>
+  `lang` and `T` (interface text) are set by the layout.
 {%- endcomment -%}
 {%- assign page_title = page.title | default: site.title -%}
-{%- if page.url == "/" -%}{%- assign full_title = site.title | append: " — Official Visitor Guide" -%}
+{%- if page.ref == "home" -%}{%- assign full_title = site.title | append: " — " | append: T.home_suffix -%}
 {%- else -%}{%- assign full_title = page_title | append: " — " | append: site.title -%}{%- endif -%}
 {%- assign desc = page.description | default: site.description | strip_newlines | strip -%}
 {%- assign canonical = page.url | replace: "index.html", "" | absolute_url -%}
@@ -16,6 +18,19 @@
 <link rel="canonical" href="{{ canonical }}">
 <meta name="theme-color" content="{{ site.theme_color }}">
 <meta name="color-scheme" content="dark">
+{%- comment -%} Language versions of this page (ISO 639-1 codes, Google hreflang rules):
+     every version lists all versions, itself included, plus x-default = English. {%- endcomment -%}
+{%- if page.ref %}
+{%- assign versions = site.pages | where: "ref", page.ref %}
+{%- if versions.size > 1 %}
+{%- for v_page in versions %}
+<link rel="alternate" hreflang="{{ v_page.lang | default: site.lang }}" href="{{ v_page.url | replace: 'index.html', '' | absolute_url }}">
+{%- endfor %}
+{%- for v_page in versions %}{% assign v_lang = v_page.lang | default: site.lang %}{% if v_lang == site.lang %}
+<link rel="alternate" hreflang="x-default" href="{{ v_page.url | replace: 'index.html', '' | absolute_url }}">
+{%- endif %}{% endfor %}
+{%- endif %}
+{%- endif %}
 {%- if page.noindex %}
 <meta name="robots" content="noindex">
 {%- endif %}
@@ -23,6 +38,10 @@
 <!-- Open Graph / social cards -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:locale" content="{{ T.locale }}">
+{%- if page.ref %}{% assign versions = site.pages | where: "ref", page.ref %}{% for v_page in versions %}{% assign v_lang = v_page.lang | default: site.lang %}{% if v_lang != lang %}
+<meta property="og:locale:alternate" content="{{ site.data.i18n[v_lang].locale }}">
+{%- endif %}{% endfor %}{% endif %}
 <meta property="og:title" content="{{ page_title | escape }}">
 <meta property="og:description" content="{{ desc | escape }}">
 <meta property="og:url" content="{{ canonical }}">
@@ -57,14 +76,14 @@
      content is only hidden when the script that reveals it can run. -->
 <script>document.documentElement.classList.add('js');</script>
 
-{%- if page.url == "/" %}
+{%- if page.ref == "home" %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "{{ site.title }}",
   "alternateName": "{{ site.short_name }}",
-  "url": "{{ site.url }}/",
+  "url": "{{ site.url }}{{ T.home_url }}",
   "logo": "{{ '/assets/images/logo.png' | absolute_url }}",
   "foundingDate": "2021",
   "sameAs": ["{{ site.discord }}", "{{ site.paizcorp }}"]

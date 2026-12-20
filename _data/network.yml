@@ -2,9 +2,11 @@
 #  Full network directory (homepage, "Network directory").
 #  style: featured (big card) | mini
 #  accent: green | gold | community
+#  ms: Bahasa Malaysia text (and URL, where a BM page exists) for /ms/
 # ─────────────────────────────────────────────────────────────
 
 - label: THE LOL — GOVERNMENT PORTALS
+  ms: { label: THE LOL — PORTAL KERAJAAN }
   layout: featured
   items:
     - tag: PORTAL-01 // OFFICIAL GOVERNANCE
@@ -13,36 +15,52 @@
       cta: ACCESS GOVERNMENT →
       url: /gov/
       accent: green
+      ms: { tag: PORTAL-01 // PENTADBIRAN RASMI, name: Portal Kerajaan The LoL, desc: "Perundangan, jabatan, dokumen proklamasi, kewarganegaraan, sistem ID kebangsaan dan projek mega. Wajah rasmi pentadbiran The LoL (dalam permainan).", cta: MASUK PORTAL KERAJAAN →, url: /gov/ms/ }
     - tag: PORTAL-02 // INTELLIGENCE AGENCY
       name: ISC — Internal Security Control
       desc: Sovereignty through oversight. The LoL's primary intelligence and security agency. Successor to TLIO.
       cta: ENTER ISC →
       url: /isc/
       accent: gold
+      ms: { tag: PORTAL-02 // AGENSI PERISIKAN, desc: "Kedaulatan melalui pengawasan. Agensi perisikan dan keselamatan utama The LoL dalam permainan. Pengganti TLIO.", cta: MASUK ISC →, url: /isc/ms/ }
 
 - label: THE LOL — SUB-SITES & ARCHIVES
+  ms: { label: THE LOL — SUBLAMAN & ARKIB }
   layout: grid-4
   accent: green
   items:
-    - { tag: "TRANSPORT // NATIONAL", name: TL Railways, desc: "National rail network. Routes, timetables, and a 4,800+-block TLSRL route.", cta: "VIEW ROUTES →", url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
-    - { tag: "DOCUMENTS // LEGAL", name: Legal Archive, desc: "Proclamations, citizenship acts, decrees and sovereign legal records. Searchable.", cta: "BROWSE DOCS →", url: /gov/systems/archives/ }
-    - { tag: "ARCHIVE // PUBLIC ACCESS", name: ISC National Archive, desc: "Declassified ISC records and national transparency portal.", cta: "OPEN ARCHIVE →", url: /isc/national/ }
-    - { tag: "PHOTOS // 2020–2024", name: The LoL Gallery, desc: "The complete visual history of the nation, era by era.", cta: "VIEW GALLERY →", url: /gallery/ }
+    - { tag: "TRANSPORT // NATIONAL", name: TL Railways, desc: "National rail network. Routes, timetables, and a 4,800+-block TLSRL route.", cta: "VIEW ROUTES →", url: "https://faizzzlol.github.io/paizcorp/tlrailways/",
+        ms: { tag: "PENGANGKUTAN // KEBANGSAAN", desc: "Rangkaian kereta api kebangsaan. Laluan, jadual perjalanan dan laluan TLSRL lebih 4,800 blok.", cta: "LIHAT LALUAN →" } }
+    - { tag: "DOCUMENTS // LEGAL", name: Legal Archive, desc: "Proclamations, citizenship acts, decrees and sovereign legal records. Searchable.", cta: "BROWSE DOCS →", url: /gov/systems/archives/,
+        ms: { tag: "DOKUMEN // UNDANG-UNDANG", name: Arkib Perundangan, desc: "Proklamasi, akta kewarganegaraan, dekri dan rekod perundangan dalam permainan. Boleh dicari.", cta: "LIHAT DOKUMEN →" } }
+    - { tag: "ARCHIVE // PUBLIC ACCESS", name: ISC National Archive, desc: "Declassified ISC records and national transparency portal.", cta: "OPEN ARCHIVE →", url: /isc/national/,
+        ms: { tag: "ARKIB // AKSES AWAM", name: Arkib Kebangsaan ISC, desc: "Rekod ISC yang telah dinyahklasifikasi dan portal ketelusan negara.", cta: "BUKA ARKIB →", url: /isc/ms/national/ } }
+    - { tag: "PHOTOS // 2020–2024", name: The LoL Gallery, desc: "The complete visual history of the nation, era by era.", cta: "VIEW GALLERY →", url: /gallery/,
+        ms: { tag: "FOTO // 2020–2024", name: Galeri The LoL, desc: "Sejarah visual lengkap negara, era demi era.", cta: "LIHAT GALERI →", url: /ms/gallery/ } }
 
 - label: PAIZ™ CORP — FULL NETWORK
+  ms: { label: PAIZ™ CORP — RANGKAIAN PENUH }
   layout: grid-5
   accent: gold
   gold_label: true
   items:
-    - { tag: "HUB // PARENT COMPANY", name: "Paiz™ Corp", desc: "The conglomerate homepage. Explore all subsidiaries, services, and projects under one roof.", cta: "VISIT HUB →", url: "https://faizzzlol.github.io/paizcorp/" }
-    - { tag: "STOREFRONT // CORP", name: Paiz Shop, desc: "Official in-game item shop. Browse and order resources in-world. Priced in diamonds.", cta: "SHOP NOW →", url: "https://faizzzlol.github.io/paizcorp/paizshop/" }
-    - { tag: "FOOD & BEVERAGE // CORP", name: Paiz Chicken, desc: "Online food ordering across Kawaiisho. Fast, hot, and priced in diamonds.", cta: "ORDER NOW →", url: "https://faizzzlol.github.io/paizcorp/paizchicken/" }
-    - { tag: "FILM & MEDIA // CORP", name: PaizProductions, desc: "Official Paiz™ Corp film studio. Home of The LoL Movie, Chronicles, and ISC: Classified.", cta: "VIEW STUDIO →", url: "https://faizzzlol.github.io/paizcorp/paizproductions/" }
-    - { tag: "FILM // PAIZPRODUCTIONS", name: The LoL Movie, desc: "The upcoming cinematic feature. The story of The Legend of Legiona — on screen.", cta: "LEARN MORE →", url: "https://faizzzlol.github.io/paizcorp/paizproductions/thelolmovie" }
+    - { tag: "HUB // PARENT COMPANY", name: "Paiz™ Corp", desc: "The conglomerate homepage. Explore all subsidiaries, services, and projects under one roof.", cta: "VISIT HUB →", url: "https://faizzzlol.github.io/paizcorp/",
+        ms: { tag: "HAB // SYARIKAT INDUK", desc: "Laman utama konglomerat. Terokai semua anak syarikat, perkhidmatan dan projek di bawah satu bumbung.", cta: "LAWATI HAB →" } }
+    - { tag: "STOREFRONT // CORP", name: Paiz Shop, desc: "Official in-game item shop. Browse and order resources in-world. Priced in diamonds.", cta: "SHOP NOW →", url: "https://faizzzlol.github.io/paizcorp/paizshop/",
+        ms: { tag: "KEDAI // KORPORAT", desc: "Kedai item rasmi dalam permainan. Lihat dan pesan sumber di dalam dunia permainan. Harga dalam berlian.", cta: "BELI SEKARANG →" } }
+    - { tag: "FOOD & BEVERAGE // CORP", name: Paiz Chicken, desc: "Online food ordering across Kawaiisho. Fast, hot, and priced in diamonds.", cta: "ORDER NOW →", url: "https://faizzzlol.github.io/paizcorp/paizchicken/",
+        ms: { tag: "MAKANAN & MINUMAN // KORPORAT", desc: "Pesanan makanan dalam talian di seluruh Kawaiisho. Pantas, panas dan berharga dalam berlian.", cta: "PESAN SEKARANG →" } }
+    - { tag: "FILM & MEDIA // CORP", name: PaizProductions, desc: "Official Paiz™ Corp film studio. Home of The LoL Movie, Chronicles, and ISC: Classified.", cta: "VIEW STUDIO →", url: "https://faizzzlol.github.io/paizcorp/paizproductions/",
+        ms: { tag: "FILEM & MEDIA // KORPORAT", desc: "Studio filem rasmi Paiz™ Corp. Rumah kepada The LoL Movie, Chronicles dan ISC: Classified.", cta: "LIHAT STUDIO →" } }
+    - { tag: "FILM // PAIZPRODUCTIONS", name: The LoL Movie, desc: "The upcoming cinematic feature. The story of The Legend of Legiona — on screen.", cta: "LEARN MORE →", url: "https://faizzzlol.github.io/paizcorp/paizproductions/thelolmovie",
+        ms: { tag: "FILEM // PAIZPRODUCTIONS", desc: "Filem sinematik yang akan datang. Kisah The Legend of Legiona di layar.", cta: "KETAHUI LEBIH →" } }
 
 - label: COMMUNITY & RESOURCES
+  ms: { label: KOMUNITI & SUMBER }
   layout: grid-3
   accent: community
   items:
-    - { tag: "COMMUNITY // DISCORD", name: The LoL Discord, desc: "The official server. Connect, apply for citizenship, and follow announcements.", cta: "JOIN SERVER →", url: "https://discord.gg/TB4T8qwN4R", external: true }
-    - { tag: "RESOURCES // THE LOL", name: The LoL Pack, desc: "Official Minecraft resource pack for the best in-server visual experience.", cta: "DOWNLOAD →", url: /pack/ }
+    - { tag: "COMMUNITY // DISCORD", name: The LoL Discord, desc: "The official server. Connect, apply for citizenship, and follow announcements.", cta: "JOIN SERVER →", url: "https://discord.gg/TB4T8qwN4R", external: true,
+        ms: { tag: "KOMUNITI // DISCORD", name: Discord The LoL, desc: "Pelayan rasmi. Berhubung, mohon kewarganegaraan dan ikuti pengumuman.", cta: "SERTAI PELAYAN →" } }
+    - { tag: "RESOURCES // THE LOL", name: The LoL Pack, desc: "Official Minecraft resource pack for the best in-server visual experience.", cta: "DOWNLOAD →", url: /pack/,
+        ms: { tag: "SUMBER // THE LOL", desc: "Pek sumber Minecraft rasmi untuk pengalaman visual terbaik dalam pelayan.", cta: "MUAT TURUN →", url: /ms/pack/ } }

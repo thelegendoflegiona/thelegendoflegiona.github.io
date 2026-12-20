@@ -4,22 +4,31 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Network-wide sitemap for thelegendoflegiona.github.io (root site + project sites). -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>{{ site.url }}/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>{{ site.url }}/explore/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>{{ site.url }}/visit/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>{{ site.url }}/about/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>{{ site.url }}/pack/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>{{ site.url }}/gallery/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>{{ site.url }}/</loc><changefreq>monthly</changefreq><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/ms/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/"/></url>
+  <url><loc>{{ site.url }}/explore/</loc><changefreq>monthly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/explore/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/ms/explore/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/explore/"/></url>
+  <url><loc>{{ site.url }}/visit/</loc><changefreq>monthly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/visit/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/ms/visit/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/visit/"/></url>
+  <url><loc>{{ site.url }}/about/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/about/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/ms/about/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/about/"/></url>
+  <url><loc>{{ site.url }}/pack/</loc><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/pack/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/ms/pack/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/pack/"/></url>
+  <url><loc>{{ site.url }}/gallery/</loc><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gallery/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/ms/gallery/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gallery/"/></url>
   <url><loc>{{ site.url }}/legal/</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>{{ site.url }}/legal/privacy/</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>{{ site.url }}/legal/terms/</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>{{ site.url }}/legal/security/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
 
-  <url><loc>{{ site.url }}/gov/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>{{ site.url }}/gov/about/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/gov/</loc><changefreq>monthly</changefreq><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/"/></url>
+  <url><loc>{{ site.url }}/gov/about/</loc><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/about/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/about/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/about/"/></url>
   <url><loc>{{ site.url }}/gov/finance/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>{{ site.url }}/gov/systems/citizenship/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>{{ site.url }}/gov/systems/citizenship/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/systems/citizenship/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/systems/citizenship/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/systems/citizenship/"/></url>
   <url><loc>{{ site.url }}/gov/systems/citizenship/apply.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>{{ site.url }}/gov/systems/citizenship/status.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>{{ site.url }}/gov/systems/id/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -28,10 +37,26 @@ sitemap: false
   <url><loc>{{ site.url }}/gov/systems/transport/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>{{ site.url }}/gov/systems/publicworks/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 
-  <url><loc>{{ site.url }}/isc/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>{{ site.url }}/isc/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/isc/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/isc/ms/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/isc/"/></url>
   <url><loc>{{ site.url }}/isc/intel/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>{{ site.url }}/isc/national/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/isc/national/</loc><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/isc/national/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/isc/ms/national/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/isc/national/"/></url>
   <url><loc>{{ site.url }}/isc/search/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>{{ site.url }}/isc/cases/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+
+  <!-- Bahasa Malaysia editions (ISO 639-1 "ms"). Pages with a BM edition list
+       every language version (itself included) as hreflang alternates, as
+       Google's sitemap hreflang format asks; keep this list and those above in step.
+       [English path, BM path] — the gov/ and isc/ ones live in those repos. -->
+  {%- assign pairs = "/|/ms/,/explore/|/ms/explore/,/visit/|/ms/visit/,/about/|/ms/about/,/pack/|/ms/pack/,/gallery/|/ms/gallery/,/gov/|/gov/ms/,/gov/about/|/gov/ms/about/,/gov/systems/citizenship/|/gov/ms/systems/citizenship/,/isc/|/isc/ms/,/isc/national/|/isc/ms/national/" | split: "," %}
+  {%- for pair in pairs %}{% assign pr = pair | split: "|" %}
+  <url>
+    <loc>{{ site.url }}{{ pr[1] }}</loc><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}{{ pr[0] }}"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}{{ pr[1] }}"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ pr[0] }}"/>
+  </url>
+  {%- endfor %}
 
 </urlset>

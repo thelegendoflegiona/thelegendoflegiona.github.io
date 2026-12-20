@@ -195,7 +195,7 @@ body::before {
 .sitenav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
 .sitenav-logo img { width: 30px; height: 30px; opacity: 0.95; }
 .sitenav-logo span { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 3px; color: var(--emerald); }
-.sitenav-links { display: flex; align-items: center; gap: 2px; }
+.sitenav-links { display: flex; align-items: center; gap: 2px; margin-left: auto; }
 .sitenav-links a {
     position: relative; padding: 6px 12px; text-decoration: none;
     font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.5px;
@@ -213,6 +213,17 @@ body::before {
 }
 .sitenav-search svg { width: 18px; height: 18px; }
 .sitenav-search:hover { color: var(--emerald); }
+/* EN | BM language switch (only on pages that have a translation) */
+.lang-switch {
+    display: inline-flex; align-items: stretch; margin-left: 14px;
+    border: 1px solid rgba(255,255,255,0.18); border-radius: 2px;
+    font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.5px;
+}
+.lang-switch > * { display: flex; align-items: center; padding: 5px 9px; min-height: 24px; }
+.lang-switch .ls-current { color: #0f110e; background: var(--emerald); }
+.lang-switch .ls-link { color: rgba(255,255,255,0.75); text-decoration: none; transition: color 0.2s, background 0.2s; }
+.lang-switch .ls-link:hover, .lang-switch .ls-link:focus-visible { color: var(--emerald); background: rgba(52,160,106,0.1); }
+
 .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 10px 6px; }
 .hamburger span { display: block; width: 22px; height: 2px; background: rgba(255,255,255,0.7); transition: transform 0.3s, opacity 0.3s; }
 .hamburger[aria-expanded="true"] span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
@@ -428,6 +439,8 @@ a.hub-mini.community:hover .hm-arrow { color: var(--discord); }
 }
 @media (max-width: 960px) {
     .sitenav-links { display: none; }
+    .lang-switch { margin-left: auto; margin-right: 2px; }
+    .lang-switch + .sitenav-search { margin-left: 0; }
     .hamburger { display: flex; }
     .hub-featured { grid-template-columns: 1fr; }
     .hub-grid-5, .hub-grid-3 { grid-template-columns: repeat(2, 1fr); }

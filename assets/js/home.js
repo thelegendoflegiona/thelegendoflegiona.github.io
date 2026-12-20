@@ -94,7 +94,10 @@
     const panel = document.getElementById('itlPanel');
     if (!dataEl || !panel) return;
 
-    const ERAS = JSON.parse(dataEl.textContent);
+    // Each era may carry its Bahasa Malaysia text in `ms` (see _data/history.yml);
+    // on a BM page those fields replace the English ones.
+    const lang = document.documentElement.lang;
+    const ERAS = JSON.parse(dataEl.textContent).map(e => Object.assign({}, e, (e[lang] && typeof e[lang] === 'object') ? e[lang] : {}));
     const $ = id => document.getElementById(id);
     const fill = $('itlFill'), content = $('itlContent'), dateEl = $('itlDate'),
           badgeEl = $('itlBadge'), titleEl = $('itlTitle'), descEl = $('itlDesc'),

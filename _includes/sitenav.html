@@ -1,29 +1,51 @@
-{%- comment -%} Site nav + mobile menu. Links come from _data/navigation.yml. {%- endcomment -%}
+{%- comment -%}
+  Site nav + mobile menu. Links come from _data/navigation.yml; on a
+  Bahasa Malaysia page each item's `ms:` label/url is used instead.
+  The EN/BM switch links to the page with the same `ref:` in the other
+  language (see _data/i18n.yml); it is left out when there is none.
+{%- endcomment -%}
+{%- assign nav = site.data.navigation -%}
+{%- assign other_page = nil -%}
+{%- if page.ref -%}
+  {%- assign versions = site.pages | where: "ref", page.ref -%}
+  {%- for v_page in versions -%}{%- assign v_lang = v_page.lang | default: site.lang -%}{%- if v_lang != lang -%}{%- assign other_page = v_page -%}{%- assign other_lang = v_lang -%}{%- endif -%}{%- endfor -%}
+{%- endif -%}
+{%- capture lang_switch -%}
+{%- if other_page -%}
+{%- assign OT = site.data.i18n[other_lang] -%}
+<span class="lang-switch" role="group" aria-label="{{ T.lang_nav }}">
+    <span class="ls-current" lang="{{ lang }}" aria-current="true">{{ T.short }}</span>
+    <a href="{{ other_page.url | replace: 'index.html', '' }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}" class="ls-link" data-lang-switch="{{ other_lang }}">{{ OT.short }}<span class="visually-hidden"> — {{ T.lang_switch_label }}</span></a>
+</span>
+{%- endif -%}
+{%- endcapture -%}
 <header class="sitenav" id="sitenav">
-    <a href="/" class="sitenav-logo" aria-label="The LoL — home">
+    <a href="{{ T.home_url }}" class="sitenav-logo" aria-label="{{ T.logo_label }}">
         <img src="/assets/images/favicon-32.png" srcset="/assets/images/icon-192.png 2x" width="30" height="30" alt="">
         <span>THE LOL</span>
     </a>
-    <nav class="sitenav-links" aria-label="Main">
-        {%- for l in site.data.navigation.main %}
-        <a href="{{ l.url }}"{% if page.url == l.url %} class="active" aria-current="page"{% endif %}>{{ l.label }}</a>
+    <nav class="sitenav-links" aria-label="{{ T.main_nav }}">
+        {%- for item in nav.main %}{% assign l = item[lang] | default: item %}{% assign l_url = l.url | default: item.url %}
+        <a href="{{ l_url }}"{% if page.url == l_url %} class="active" aria-current="page"{% endif %}>{{ l.label | default: item.label }}</a>
         {%- endfor %}
-        <a href="{{ site.data.navigation.cta.url }}" class="nav-cta">{{ site.data.navigation.cta.label }}</a>
+        {%- assign c = nav.cta[lang] | default: nav.cta %}
+        <a href="{{ c.url | default: nav.cta.url }}" class="nav-cta">{{ c.label | default: nav.cta.label }}</a>
     </nav>
-    <a class="sitenav-search" href="/search/" data-lol-search aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="Search all LoL sites">{% include search-icon.svg %}</a>
-    <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+    {{ lang_switch }}
+    <a class="sitenav-search" href="/search/" data-lol-search aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="{{ T.search_label }}">{% include search-icon.svg %}</a>
+    <button class="hamburger" id="hamburger" type="button" aria-label="{{ T.open_menu }}" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span><span></span>
     </button>
 </header>
 
-<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
-    <a href="/"{% if page.url == "/" %} class="active" aria-current="page"{% endif %}>HOME</a>
-    {%- for l in site.data.navigation.main %}
-    <a href="{{ l.url }}"{% if page.url == l.url %} class="active" aria-current="page"{% endif %}>{{ l.label }}</a>
+<nav class="mobile-menu" id="mobileMenu" aria-label="{{ T.mobile_nav }}" hidden>
+    <a href="{{ T.home_url }}"{% if page.url == T.home_url %} class="active" aria-current="page"{% endif %}>{{ T.home }}</a>
+    {%- for item in nav.main %}{% assign l = item[lang] | default: item %}{% assign l_url = l.url | default: item.url %}
+    <a href="{{ l_url }}"{% if page.url == l_url %} class="active" aria-current="page"{% endif %}>{{ l.label | default: item.label }}</a>
     {%- endfor %}
-    <span class="mobile-menu-label">THE NETWORK</span>
-    {%- for l in site.data.navigation.mobile_extra %}
-    {%- assign ext = l.url | slice: 0, 4 %}
-    <a href="{{ l.url }}"{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label }}</a>
+    <span class="mobile-menu-label">{{ T.network }}</span>
+    {%- for item in nav.mobile_extra %}{% assign l = item[lang] | default: item %}{% assign l_url = l.url | default: item.url %}
+    {%- assign ext = l_url | slice: 0, 4 %}
+    <a href="{{ l_url }}"{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label | default: item.label }}</a>
     {%- endfor %}
 </nav>

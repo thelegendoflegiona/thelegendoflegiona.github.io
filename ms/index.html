@@ -1,0 +1,276 @@
+---
+title: The Legend of Legiona
+ref: home
+description: Panduan pelawat rasmi The Legend of Legiona (The LoL), negara main peranan dalam komuniti Minecraft di Kawaiisho. Terokai Menara Berkembar TLCC, naiki kereta api TLSRL dan rancang lawatan anda.
+slug_class: home
+styles: [home]
+scripts: [home]
+---
+{%- comment -%}
+  Bahasa Malaysia edition of / (same layout and data; BM text comes from
+  each data item's `ms:` map). Keep in step with /index.html.
+{%- endcomment -%}
+{%- assign eras = site.data.history -%}
+        <!-- ═══ HERO ═══════════════════════════════════════════════ -->
+        <section class="hero" id="home" aria-labelledby="heroTitle">
+            <div class="hero-photo" data-photo aria-hidden="true">
+                <img src="https://i.ibb.co/5hTVcQGC/2023-03-03-BY-Faiz4224-THE-LOL-CITY-VIEW-FROM-TLCC.png" alt="" data-fallback fetchpriority="high" decoding="async">
+            </div>
+            <div class="hero-shade" aria-hidden="true"></div>
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="hero-inner">
+                <div class="hero-eyebrow" id="heroEyebrow" data-text="PANDUAN PELAWAT RASMI // DITUBUHKAN 2021 // KAWAIISHO">PANDUAN PELAWAT RASMI // DITUBUHKAN 2021 // KAWAIISHO</div>
+                <h1 id="heroTitle" lang="en">
+                    The <span class="outline-text" id="scrambleTarget">Legend</span><br>
+                    of <span class="gold-text">Legiona.</span>
+                </h1>
+                <p class="hero-sub">
+                    Selamat datang, pengembara. Daripada skuad tiga orang kepada negara paling moden di Kawaiisho:
+                    naiki kereta api sepanjang 3,066 blok yang terus berkembang, nikmati pemandangan dari puncak Menara Berkembar TLCC, dan
+                    selami kisah <strong>The LoL.</strong>
+                </p>
+                <div class="hero-actions">
+                    <a href="/ms/visit/" class="btn-primary" id="ctaBtn">RANCANG LAWATAN ANDA</a>
+                    <a href="/ms/explore/" class="btn-secondary">TEROKAI DESTINASI →</a>
+                </div>
+                <p class="hero-gov">Rakyat atau pegawai? <a href="/gov/ms/">Pergi ke Portal Kerajaan →</a></p>
+            </div>
+            <a class="hero-scroll" href="#facts" aria-label="Tatal ke fakta ringkas"><span class="scroll-line"></span></a>
+        </section>
+
+        <!-- ═══ QUICK FACTS ════════════════════════════════════════ -->
+        <div class="stats-strip reveal" id="facts">
+            <h2 class="visually-hidden">Fakta ringkas</h2>
+            <div class="stats-inner" id="statsStrip">
+                <div class="stat-block"><span class="num" data-target="2021" data-from="2026">2021</span><span class="lbl">TAHUN DITUBUHKAN</span></div>
+                <div class="stat-block"><span class="num" data-target="4800" data-suffix="+">4,800+</span><span class="lbl">BLOK LALUAN KERETA API · 3,066 DIBINA</span></div>
+                <div class="stat-block"><span class="num" data-target="10" data-prefix="~" data-suffix=" MIN">~10 MIN</span><span class="lbl">TLSRL HUJUNG KE HUJUNG</span></div>
+                <div class="stat-block"><span class="num" data-target="320" data-prefix="Y=">Y=320</span><span class="lbl">PUNCAK TLCC</span></div>
+            </div>
+        </div>
+
+        <!-- ═══ TOP DESTINATIONS ═══════════════════════════════════ -->
+        <section class="section" id="destinations" aria-labelledby="destTitle">
+            <div class="section-inner wide">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow">KE MANA HENDAK PERGI</div>
+                        <h2 id="destTitle">Destinasi <em>utama.</em></h2>
+                    </div>
+                    <p>Mercu tanda yang wajib dilihat oleh setiap pelawat kali pertama, dari pemandangan bandar negara hingga ke pintu masuk di Spawn.</p>
+                </div>
+                <div class="dest-grid reveal">
+                    {%- for d in site.data.destinations %}{% if d.featured %}{% assign x = d.ms %}
+                    <a href="/ms/explore/#{{ d.id }}" class="dest-card tilt-card {{ d.tone }}">
+                        <div class="dest-photo" data-photo>
+                            <img src="{{ d.photo }}" alt="{{ x.photo_alt | default: d.photo_alt }}" loading="lazy" decoding="async" data-fallback>
+                        </div>
+                        <div class="dest-body">
+                            <span class="dest-tag">{{ x.tag | default: d.tag }}</span>
+                            <h3 class="dest-name">{{ x.name | default: d.name }}</h3>
+                            <p class="dest-desc">{{ x.summary | default: d.summary }}</p>
+                            <span class="dest-more">KETAHUI →</span>
+                        </div>
+                    </a>
+                    {%- endif %}{% endfor %}
+                </div>
+                <div class="section-cta reveal"><a href="/ms/explore/" class="text-link">LIHAT SEMUA DESTINASI &amp; PETA →</a></div>
+            </div>
+        </section>
+
+        <!-- ═══ GETTING HERE ═══════════════════════════════════════ -->
+        <section class="section alt" id="visit" aria-labelledby="visitTitle">
+            <div class="section-inner wide">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow">CARA KE SINI</div>
+                        <h2 id="visitTitle">Tiga langkah<br>ke <em>spawn.</em></h2>
+                    </div>
+                    <p>The LoL terletak di Kawaiisho, pelayan survival Bedrock bersenarai putih. Pautkan akaun Xbox anda dan anda boleh terus masuk, tanpa permohonan dan tanpa menunggu kakitangan.</p>
+                </div>
+                <ol class="steps reveal">
+                    <li class="step"><span class="step-num">01</span><span class="hm-tag">AKAUN</span><h3>Cipta akaun anda</h3><p>Daftar dengan e-mel dan kata laluan di laman Kawaiisho. Satu akaun boleh digunakan di seluruh komuniti.</p></li>
+                    <li class="step"><span class="step-num">02</span><span class="hm-tag">XBOX</span><h3>Pautkan Xbox anda</h3><p>Sambungkan Xbox dari papan pemuka anda. Gamertag anda diambil terus dari Xbox Live, jadi ia sentiasa betul.</p></li>
+                    <li class="step"><span class="step-num">03</span><span class="hm-tag">SERTAI</span><h3>Sertai &amp; naik kereta api</h3><p>Tekan Join Server dan anda terus disenarai putih. Dari Spawn, naiki TLSRL dan anda akan tiba di The LoL dalam kira-kira sepuluh minit.</p></li>
+                </ol>
+                <div class="hub-featured visit-cards reveal">
+                    <a href="https://neverland.kawaiisho.com" class="hub-card gold-card tilt-card" target="_blank" rel="noopener">
+                        <span class="hc-tag">PELAYAN // KAWAIISHO BEDROCK</span>
+                        <div class="hc-title">mc.kawaiisho.com</div>
+                        <p class="hc-desc">Maklumat penuh pelayan, kalendar acara langsung dan pendaftaran, dihoskan oleh komuniti Kawaiisho (dalam bahasa Inggeris).</p>
+                        <span class="hc-arrow">DAPATKAN SENARAI PUTIH ↗</span>
+                    </a>
+                    <a href="/ms/visit/" class="hub-card tilt-card">
+                        <span class="hc-tag">PANDUAN PELAWAT</span>
+                        <div class="hc-title">Rancang lawatan anda</div>
+                        <p class="hc-desc">Peta laluan TLSRL, mata wang tempatan, pek sumber dan jawapan kepada soalan pelawat kali pertama.</p>
+                        <span class="hc-arrow">BUKA PANDUAN →</span>
+                    </a>
+                </div>
+                <p class="fine-print">BUTIRAN &amp; STATISTIK PELAYAN IHSAN PASUKAN KAWAIISHO. LAWATI NEVERLAND.KAWAIISHO.COM UNTUK MAKLUMAT TERKINI.</p>
+            </div>
+        </section>
+
+        <!-- ═══ THINGS TO DO ═══════════════════════════════════════ -->
+        <section class="section" id="things-to-do" aria-labelledby="todoTitle">
+            <div class="section-inner wide">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow gold">SEMASA ANDA DI SINI</div>
+                        <h2 id="todoTitle">Aktiviti <em>menarik.</em></h2>
+                    </div>
+                    <p>Makan, membeli-belah, naik kereta api dan selongkar arkib. Seluruh rangkaian terbuka kepada pelawat.</p>
+                </div>
+                <div class="hub-grid-3 todo-grid reveal">
+                    <a href="/ms/explore/#tlsrl" class="hub-mini green tilt-card"><span class="hm-tag">NAIK // TLSRL</span><span class="hm-name">Naiki kereta api kebangsaan</span><p class="hm-desc">Laluan lebih 4,800 blok (3,066 dibina setakat ini), 11 jambatan dan 2 terowong dari East Start melalui The LoL ke Spawn. Pilih Biasa, Ekspres atau Kargo.</p><span class="hm-arrow">LIHAT LALUAN →</span></a>
+                    <a href="https://faizzzlol.github.io/paizcorp/paizchicken/" class="hub-mini tilt-card" rel="noopener"><span class="hm-tag">MAKAN // PAIZ CHICKEN</span><span class="hm-name">Pesan dari Paiz Chicken</span><p class="hm-desc">Pesanan makanan dalam talian di seluruh Kawaiisho. Pantas, panas dan berharga dalam berlian (item dalam permainan).</p><span class="hm-arrow">PESAN SEKARANG ↗</span></a>
+                    <a href="https://faizzzlol.github.io/paizcorp/paizshop/" class="hub-mini tilt-card" rel="noopener"><span class="hm-tag">BELI // PAIZ SHOP</span><span class="hm-name">Dapatkan bekalan di Paiz Shop</span><p class="hm-desc">Kedai item rasmi dalam permainan. Lihat dan pesan sumber di dalam dunia permainan.</p><span class="hm-arrow">BELI SEKARANG ↗</span></a>
+                    <a href="/ms/gallery/" class="hub-mini green tilt-card"><span class="hm-tag">LIHAT // GALERI</span><span class="hm-name">Jelajahi arkib foto</span><p class="hm-desc">Sejarah visual lengkap negara, dari pangkalan pertama hingga terminal agung.</p><span class="hm-arrow">LIHAT GALERI →</span></a>
+                    <a href="/gov/systems/archives/" class="hub-mini green tilt-card"><span class="hm-tag">BACA // ARKIB PERUNDANGAN</span><span class="hm-name">Baca dokumen pengasasan</span><p class="hm-desc">Proklamasi, akta kewarganegaraan dan dekri: rekod negara dalam permainan, boleh dicari.</p><span class="hm-arrow">LIHAT DOKUMEN →</span></a>
+                    <a href="/ms/pack/" class="hub-mini community tilt-card"><span class="hm-tag">PERSIAPAN // PEK SUMBER</span><span class="hm-name">Pasang The LoL Pack</span><p class="hm-desc">Pek sumber rasmi pilihan dengan tekstur tersuai untuk rupa terbaik dalam pelayan.</p><span class="hm-arrow">MUAT TURUN →</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ OUR STORY ══════════════════════════════════════════ -->
+        <section class="section alt about-section" id="about" aria-labelledby="aboutTitle">
+            <div class="about-inner section-inner">
+                <div class="about-text reveal">
+                    <div class="section-eyebrow">THE LEGEND OF LEGIONA</div>
+                    <h2 id="aboutTitle" class="section-title">Lebih daripada negara,<br>sebuah <em>legasi.</em></h2>
+                    <p>The Legend of Legiona, atau <strong>The LoL</strong>, ialah negara berdaulat dalam dunia Kawaiisho (di dalam permainan). Ditubuhkan pada 24 Disember 2021 oleh Faiz4224, ItzDynozz dan Imii Kun daripada sebuah skuad kecil bernama <strong>"The Sus"</strong>, negara ini menjadi yang paling moden dan paling kaya di seluruh Kawaiisho.</p>
+                    <p>Melalui pilihan raya demokratik, konflik politik, krisis presiden dan pemulihan sepenuhnya, The LoL telah membuktikan bahawa perpaduan dan ketekunan boleh mengatasi segalanya.</p>
+                    <p class="quote"><em lang="en">"In the Name of Unity, Legacy, and Glory."</em> ("Atas Nama Perpaduan, Legasi dan Kemuliaan.") — Proclamation of Sovereignty</p>
+                    <a href="/ms/about/" class="text-link">BACA SEJARAH PENUH →</a>
+                </div>
+                <div class="pillars reveal">
+                    <div class="pillar tilt-card"><span class="pillar-num">01</span><div><h3>Perpaduan</h3><p>Semua pemain berdiri sebagai satu, berusaha mencapai kehebatan bersama di seluruh Kawaiisho.</p></div></div>
+                    <div class="pillar tilt-card"><span class="pillar-num">02</span><div><h3>Kebebasan</h3><p>Setiap rakyat berhak meneroka, mencipta dan berkembang di dalam The LoL.</p></div></div>
+                    <div class="pillar tilt-card"><span class="pillar-num">03</span><div><h3>Inovasi</h3><p>Memanfaatkan kemungkinan Minecraft yang tiada batas untuk membina negara yang tiada tolok bandingnya.</p></div></div>
+                    <div class="pillar tilt-card"><span class="pillar-num">04</span><div><h3>Pertahanan &amp; Kehormatan</h3><p>Melindungi tanah kita sambil menjunjung keadilan dan rasa hormat kepada semua rakyat.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ TIMELINE (data: _data/history.yml) ═════════════════ -->
+        <section class="section history-section" id="history" aria-labelledby="historyTitle">
+            <div class="section-inner">
+                <div class="section-head reveal">
+                    <h2 id="historyTitle">Kisah<br><em class="green">The LoL.</em></h2>
+                    <p>Daripada permulaan yang sederhana kepada negara berdaulat: setiap bab membentuk siapa kita.</p>
+                </div>
+                <div class="itl-wrap reveal" data-count="{{ eras.size }}">
+                    <div class="itl-track-area">
+                        <div class="itl-track"><div class="itl-fill" id="itlFill"></div></div>
+                        <div class="itl-nodes" role="tablist" aria-label="Era">
+                            {%- for e in eras %}{% assign x = e.ms %}
+                            <button class="itl-node itl-{{ e.tone }}{% if forloop.first %} active{% endif %}" type="button" role="tab" data-era="{{ forloop.index0 }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="itlPanel"><span class="itl-dot"></span><span class="itl-label"><span class="itl-ldate">{{ x.node_date | default: e.node_date }}</span> <span class="itl-lname">{{ x.node | default: e.node }}</span></span></button>
+                            {%- endfor %}
+                        </div>
+                    </div>
+                    {%- assign first = eras.first %}{% assign fx = first.ms %}
+                    <div class="itl-panel" id="itlPanel" role="tabpanel">
+                        <div class="itl-content" id="itlContent" aria-live="polite" aria-atomic="true">
+                            <div class="itl-left">
+                                <span class="itl-era-date" id="itlDate">{{ fx.date | default: first.date }}</span>
+                                <span class="itl-badge" id="itlBadge">{{ fx.badge | default: first.badge }}</span>
+                                <h3 class="itl-title" id="itlTitle">{{ fx.home_title | default: first.home_title | escape }}</h3>
+                            </div>
+                            <div class="itl-right">
+                                <p class="itl-desc" id="itlDesc">{{ fx.summary | default: first.summary }}</p>
+                            </div>
+                        </div>
+                        <div class="itl-ghost" id="itlGhost" aria-hidden="true">01</div>
+                    </div>
+                    <div class="itl-nav">
+                        <button class="itl-btn" id="itlPrev" type="button" disabled>← ERA SEBELUM</button>
+                        <span class="itl-counter" id="itlCounter">01 / {{ eras.size | prepend: "0" | slice: -2, 2 }}</span>
+                        <button class="itl-btn" id="itlNext" type="button">ERA SETERUSNYA →</button>
+                    </div>
+                    <p class="itl-hint">GUNA KEKUNCI ANAK PANAH ← → ATAU LERET UNTUK MENAVIGASI</p>
+                </div>
+                <script type="application/json" id="eraData">{{ eras | jsonify }}</script>
+                <div class="section-cta reveal"><a href="/ms/about/" class="btn-secondary">BACA SEJARAH PENUH →</a></div>
+            </div>
+        </section>
+
+        <!-- ═══ FOUNDERS (data: _data/founders.yml) ════════════════ -->
+        <section class="section alt founders-section" id="founders" aria-labelledby="foundersTitle">
+            <div class="section-inner">
+                <div class="founders-header reveal">
+                    <h2 id="foundersTitle" class="section-title">Tiga<br><em class="green">Pengasas.</em></h2>
+                    <p>The Legend of Legiona dibina oleh tiga orang yang mengubah sebuah skuad biasa menjadi negara berdaulat. Nama mereka tercatat dalam Proclamation of Sovereignty, dokumen pengasasan The LoL, dan legasi mereka hidup dalam setiap blok, setiap landasan kereta api dan setiap rakyat.</p>
+                </div>
+                <div class="founders-grid reveal">
+                    {%- for f in site.data.founders %}{% assign x = f.ms %}
+                    <article class="founder-card tilt-card">
+                        <span class="founder-ghost" aria-hidden="true">0{{ forloop.index }}</span>
+                        {% include founder-avatar.html f=f %}
+                        <h3>{{ f.name }}</h3>
+                        <div class="founder-role">{{ x.role | default: f.role }}</div>
+                        <p>{{ x.bio | default: f.bio }}</p>
+                    </article>
+                    {%- endfor %}
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ STAY LONGER → GOVERNMENT ═══════════════════════════ -->
+        <section class="section gateway" id="stay" aria-labelledby="stayTitle">
+            <div class="section-inner wide">
+                <div class="gateway-box reveal">
+                    <div class="gateway-text">
+                        <div class="section-eyebrow gold">SUKA APA YANG ANDA LIHAT?</div>
+                        <h2 id="stayTitle" class="section-title">Tinggal lebih lama,<br>jadilah <em>warganegara.</em></h2>
+                        <p>Pelawat sentiasa dialu-alukan. Apabila anda bersedia untuk menetap, Portal Kerajaan menguruskan semua urusan rasmi dalam permainan: permohonan kewarganegaraan, ID kebangsaan anda, undang-undang dan perkhidmatan awam.</p>
+                        <div class="gateway-actions">
+                            <a href="/gov/ms/systems/citizenship/" class="btn-gold">JADI WARGANEGARA</a>
+                            <a href="/gov/ms/" class="btn-secondary">MASUK PORTAL KERAJAAN →</a>
+                        </div>
+                    </div>
+                    <ul class="gateway-list">
+                        <li><a href="/gov/systems/citizenship/apply.html"><span class="gl-k">MOHON</span><span class="gl-v">Permohonan kewarganegaraan</span></a></li>
+                        <li><a href="/gov/systems/citizenship/status.html"><span class="gl-k">SEMAK</span><span class="gl-v">Semak status permohonan</span></a></li>
+                        <li><a href="/gov/systems/id/"><span class="gl-k">IDENTITI</span><span class="gl-v">Sistem ID kebangsaan</span></a></li>
+                        <li><a href="{{ site.discord }}" target="_blank" rel="noopener"><span class="gl-k">KOMUNITI</span><span class="gl-v">Sertai Discord ↗</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ NETWORK DIRECTORY (data: _data/network.yml) ════════ -->
+        <section class="section alt" id="network" aria-labelledby="networkTitle">
+            <div class="section-inner wide">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow">DIREKTORI RANGKAIAN LENGKAP</div>
+                        <h2 id="networkTitle">Segala-galanya<br>dalam <em>rangkaian.</em></h2>
+                    </div>
+                    <p>Setiap portal, studio, kedai dan perkhidmatan dalam The LoL dan rangkaian Paiz™ Corp, semuanya di satu tempat.</p>
+                </div>
+                {%- for group in site.data.network %}
+                <div class="net-group reveal">
+                    <h3 class="hub-sublabel{% if group.gold_label %} gold{% endif %}">{{ group.ms.label | default: group.label }}</h3>
+                    {%- if group.layout == "featured" %}
+                    <div class="hub-featured">
+                        {%- for it in group.items %}{% assign x = it.ms %}
+                        <a href="{{ x.url | default: it.url }}" class="hub-card tilt-card{% if it.accent == 'gold' %} gold-card{% endif %}">
+                            <span class="hc-tag">{{ x.tag | default: it.tag }}</span>
+                            <span class="hc-title">{{ x.name | default: it.name }}</span>
+                            <p class="hc-desc">{{ x.desc | default: it.desc }}</p>
+                            <span class="hc-arrow">{{ x.cta | default: it.cta }}</span>
+                        </a>
+                        {%- endfor %}
+                    </div>
+                    {%- else %}
+                    <div class="hub-{{ group.layout }}">
+                        {%- for it in group.items %}{% assign x = it.ms %}{% assign it_url = x.url | default: it.url %}
+                        {%- assign ext = it_url | slice: 0, 4 %}
+                        <a href="{{ it_url }}" class="hub-mini tilt-card {{ group.accent }}"{% if it.external %} target="_blank"{% endif %}{% if ext == "http" %} rel="noopener"{% endif %}><span class="hm-tag">{{ x.tag | default: it.tag }}</span><span class="hm-name">{{ x.name | default: it.name }}</span><p class="hm-desc">{{ x.desc | default: it.desc }}</p><span class="hm-arrow">{{ x.cta | default: it.cta }}</span></a>
+                        {%- endfor %}
+                    </div>
+                    {%- endif %}
+                </div>
+                {%- endfor %}
+            </div>
+        </section>

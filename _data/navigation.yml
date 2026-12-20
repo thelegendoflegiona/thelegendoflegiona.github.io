@@ -3,6 +3,10 @@
 #  site nav, the mobile menu and the footer columns.
 #  Links ending in "/" are pages; the current page is marked
 #  active automatically by the layout.
+#
+#  Bahasa Malaysia: an item's `ms:` map holds its BM label and, where
+#  a BM page exists, its BM url. The /ms/ pages use it; anything left
+#  out falls back to the English label/url.
 # ─────────────────────────────────────────────────────────────
 
 # Thin bar across the very top: every site in the network.
@@ -11,53 +15,57 @@ netbar:
   # `id` names the site, `match` is the host+path prefix that marks it
   # as the current site. Labels are written in normal case on purpose
   # (Directive BH-2026-0002); CSS shows them in capitals.
-  - { id: home,       label: The LoL,      url: "/",          match: "thelegendoflegiona.github.io/" }
-  - { id: gov,        label: Government,   url: "/gov/",      match: "thelegendoflegiona.github.io/gov/" }
-  - { id: isc,        label: ISC,          url: "/isc/",      match: "thelegendoflegiona.github.io/isc/" }
-  - { id: gallery,    label: Gallery,      url: "/gallery/",  match: "thelegendoflegiona.github.io/gallery/" }
+  - { id: home,       label: The LoL,      url: "/",          match: "thelegendoflegiona.github.io/",         ms: { url: "/ms/" } }
+  - { id: gov,        label: Government,   url: "/gov/",      match: "thelegendoflegiona.github.io/gov/",     ms: { label: Kerajaan, url: "/gov/ms/" } }
+  - { id: isc,        label: ISC,          url: "/isc/",      match: "thelegendoflegiona.github.io/isc/",     ms: { url: "/isc/ms/" } }
+  - { id: gallery,    label: Gallery,      url: "/gallery/",  match: "thelegendoflegiona.github.io/gallery/", ms: { label: Galeri, url: "/ms/gallery/" } }
   - { id: tlrailways, label: TL Railways,  url: "https://faizzzlol.github.io/paizcorp/tlrailways/", match: "faizzzlol.github.io/paizcorp/tlrailways/" }
   - { id: paizcorp,   label: "Paiz™ Corp", url: "https://faizzzlol.github.io/paizcorp/",            match: "faizzzlol.github.io/paizcorp/" }
 
 # Main site nav (desktop) — the last item is styled as the CTA.
 main:
-  - { label: EXPLORE,  url: "/explore/" }
-  - { label: VISIT,    url: "/visit/" }
-  - { label: HISTORY,  url: "/about/" }
-  - { label: PACK,     url: "/pack/" }
-  - { label: GALLERY,  url: "/gallery/" }
-cta: { label: GOV PORTAL, url: "/gov/" }
+  - { label: EXPLORE,  url: "/explore/", ms: { label: TEROKA,  url: "/ms/explore/" } }
+  - { label: VISIT,    url: "/visit/",   ms: { label: LAWATI,  url: "/ms/visit/" } }
+  - { label: HISTORY,  url: "/about/",   ms: { label: SEJARAH, url: "/ms/about/" } }
+  - { label: PACK,     url: "/pack/",    ms: { label: PEK,     url: "/ms/pack/" } }
+  - { label: GALLERY,  url: "/gallery/", ms: { label: GALERI,  url: "/ms/gallery/" } }
+cta: { label: GOV PORTAL, url: "/gov/", ms: { label: PORTAL KERAJAAN, url: "/gov/ms/" } }
 
 # Mobile menu adds the wider network under the same items.
 mobile_extra:
-  - { label: GOVERNMENT PORTAL, url: "/gov/" }
-  - { label: BECOME A CITIZEN,  url: "/gov/systems/citizenship/" }
-  - { label: ISC,               url: "/isc/" }
+  - { label: GOVERNMENT PORTAL, url: "/gov/",                     ms: { label: PORTAL KERAJAAN,    url: "/gov/ms/" } }
+  - { label: BECOME A CITIZEN,  url: "/gov/systems/citizenship/", ms: { label: JADI WARGANEGARA,   url: "/gov/ms/systems/citizenship/" } }
+  - { label: ISC,               url: "/isc/",                     ms: { url: "/isc/ms/" } }
   - { label: TL RAILWAYS,       url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
   - { label: PAIZ™ CORP,        url: "https://faizzzlol.github.io/paizcorp/" }
 
 footer:
   - title: VISIT
+    ms: { title: LAWATI }
     links:
-      - { label: Explore destinations, url: "/explore/" }
-      - { label: Plan your visit,      url: "/visit/" }
-      - { label: Getting around,       url: "/visit/#getting-around" }
-      - { label: Resource pack,        url: "/pack/" }
-      - { label: Photo gallery,        url: "/gallery/" }
+      - { label: Explore destinations, url: "/explore/",              ms: { label: Terokai destinasi,  url: "/ms/explore/" } }
+      - { label: Plan your visit,      url: "/visit/",                ms: { label: Rancang lawatan,    url: "/ms/visit/" } }
+      - { label: Getting around,       url: "/visit/#getting-around", ms: { label: Bergerak sekitar,   url: "/ms/visit/#getting-around" } }
+      - { label: Resource pack,        url: "/pack/",                 ms: { label: Pek sumber,         url: "/ms/pack/" } }
+      - { label: Photo gallery,        url: "/gallery/",              ms: { label: Galeri foto,        url: "/ms/gallery/" } }
   - title: NATION
+    ms: { title: NEGARA }
     links:
-      - { label: Our story,      url: "/about/" }
-      - { label: Founders,       url: "/#founders" }
-      - { label: Government,     url: "/gov/" }
-      - { label: Become a citizen, url: "/gov/systems/citizenship/" }
-      - { label: ISC,            url: "/isc/" }
+      - { label: Our story,      url: "/about/",     ms: { label: Kisah kami,    url: "/ms/about/" } }
+      - { label: Founders,       url: "/#founders",  ms: { label: Pengasas,      url: "/ms/#founders" } }
+      - { label: Government,     url: "/gov/",       ms: { label: Kerajaan,      url: "/gov/ms/" } }
+      - { label: Become a citizen, url: "/gov/systems/citizenship/", ms: { label: Jadi warganegara, url: "/gov/ms/systems/citizenship/" } }
+      - { label: ISC,            url: "/isc/",       ms: { url: "/isc/ms/" } }
   - title: DOCUMENTS
+    ms: { title: DOKUMEN }
     links:
-      - { label: Legal Archive, url: "/gov/systems/archives/" }
-      - { label: ISC Archive,   url: "/isc/national/" }
-      - { label: Privacy Notice, url: "/legal/privacy/" }
-      - { label: Terms of Use,  url: "/legal/terms/" }
-      - { label: Security,      url: "/legal/security/" }
+      - { label: Legal Archive, url: "/gov/systems/archives/", ms: { label: Arkib Perundangan } }
+      - { label: ISC Archive,   url: "/isc/national/",         ms: { label: Arkib ISC,          url: "/isc/ms/national/" } }
+      - { label: Privacy Notice, url: "/legal/privacy/",       ms: { label: Notis Privasi,      url: "/legal/privacy/#ms" } }
+      - { label: Terms of Use,  url: "/legal/terms/",          ms: { label: Terma Penggunaan,   url: "/legal/terms/#ms" } }
+      - { label: Security,      url: "/legal/security/",       ms: { label: Keselamatan,        url: "/legal/security/#ms" } }
   - title: NETWORK
+    ms: { title: RANGKAIAN }
     gold: true
     links:
       - { label: Paiz™ Corp,      url: "https://faizzzlol.github.io/paizcorp/" }

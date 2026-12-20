@@ -1,0 +1,173 @@
+---
+title: Rancang Lawatan Anda
+ref: visit
+description: Cara melawat The Legend of Legiona — sertai pelayan Bedrock Kawaiisho, naiki TLSRL dari Spawn, mata wang tempatan, pek sumber dan jawapan kepada soalan pelawat kali pertama.
+slug_class: visit
+styles: [visit]
+scripts: [visit]
+---
+{%- comment -%} Bahasa Malaysia edition of /visit/. Keep in step with it. {%- endcomment -%}
+        <header class="page-header">
+            <div class="ph-inner">
+                <div class="ph-eyebrow">PANDUAN PELAWAT // RANCANG LAWATAN</div>
+                <h1>Rancang<br><em>lawatan anda.</em></h1>
+                <p class="ph-lead">Semua yang diperlukan oleh pelawat kali pertama: masuk ke pelayan, menaiki kereta api dari Spawn, wang tempatan, dan ke mana hendak pergi apabila anda mahu menetap.</p>
+                <div class="ph-actions">
+                    <a href="https://neverland.kawaiisho.com" class="btn-primary" target="_blank" rel="noopener">DAPATKAN SENARAI PUTIH ↗</a>
+                    <a href="#getting-around" class="btn-secondary">PETA LALUAN TLSRL ↓</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ── 1. JOIN ─────────────────────────────────────────── -->
+        <section class="section" id="join" aria-labelledby="joinTitle">
+            <div class="section-inner">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow">LANGKAH DEMI LANGKAH</div>
+                        <h2 id="joinTitle">Masuk ke<br><em>pelayan.</em></h2>
+                    </div>
+                    <p>The LoL beroperasi di <strong>Kawaiisho</strong>, pelayan survival <strong>Minecraft Bedrock</strong> bersenarai putih. Tiada permohonan dan tiada perlu menunggu kakitangan.</p>
+                </div>
+                <ol class="checklist reveal" data-checklist="visit-join">
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Cipta akaun anda.</strong> Daftar dengan e-mel dan kata laluan di laman Kawaiisho. Satu akaun boleh digunakan di seluruh komuniti.</span></label></li>
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Pautkan Xbox anda.</strong> Sambungkan Xbox dari papan pemuka anda. Gamertag anda diambil terus dari Xbox Live, jadi ia sentiasa betul.</span></label></li>
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Sertai pelayan.</strong> Tekan Join Server di papan pemuka anda. Anda terus disenarai putih dan boleh menyambung dengan segera di <code>mc.kawaiisho.com</code>.</span></label></li>
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Pilihan: pasang The LoL Pack.</strong> Pek sumber kami menambah tekstur tersuai untuk pengalaman penuh. <a href="/ms/pack/">Dapatkan pek →</a></span></label></li>
+                    <li><label><input type="checkbox"><span class="cl-box" aria-hidden="true"></span><span class="cl-text"><strong>Naik kereta api.</strong> Dari Spawn, naiki TLSRL ke The LoL Valley. Kereta api Ekspres berhenti di hab utama sahaja. Seluruh laluan mengambil masa kira-kira sepuluh minit dari hujung ke hujung.</span></label></li>
+                </ol>
+                <p class="fine-print reveal">Tanda semak anda disimpan pada peranti ini sahaja. Butiran pelayan ihsan pasukan Kawaiisho; lawati neverland.kawaiisho.com untuk maklumat terkini.</p>
+            </div>
+        </section>
+
+        <!-- ── 2. GETTING AROUND ───────────────────────────────── -->
+        <section class="section alt" id="getting-around" aria-labelledby="routeTitle">
+            <div class="section-inner wide">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow">BERGERAK SEKITAR</div>
+                        <h2 id="routeTitle">Naiki<br><em>TLSRL.</em></h2>
+                    </div>
+                    <p>The LoL–Spawn Railway Link dikendalikan oleh TL Railways: laluan berlandasan tertutup lebih 4,800 blok (3,066 blok telah dibina setakat ini), 11 jambatan dan 2 terowong.</p>
+                </div>
+
+                <div class="route reveal" role="list" aria-label="Stesen TLSRL, East Start ke Spawn">
+                    {%- for s in site.data.tlsrl %}
+                    <div class="route-stop {{ s.kind | downcase }}" role="listitem">
+                        <span class="rs-dot" aria-hidden="true"></span>
+                        <span class="rs-code">{{ s.code }}</span>
+                        <span class="rs-name">{{ s.name }}</span>
+                        <span class="rs-kind">{{ s.ms.kind | default: s.kind }}</span>
+                        <span class="rs-gap">{{ s.at }} blok dari East Start</span>
+                    </div>
+                    {%- endfor %}
+                </div>
+
+                <div class="hub-grid-3 services reveal">
+                    <div class="hub-mini green"><span class="hm-tag">BIASA</span><span class="hm-name">Setiap stesen</span><p class="hm-desc">East Start ke Spawn, berhenti di semua stesen. Terbaik untuk perjalanan harian dan meneroka sepanjang laluan.</p></div>
+                    <div class="hub-mini"><span class="hm-tag">EKSPRES</span><span class="hm-name">Hab utama sahaja</span><p class="hm-desc">Cara pantas antara Malacca, The LoL dan Spawn. Pilihan kebanyakan pelawat.</p></div>
+                    <div class="hub-mini community"><span class="hm-tag">KARGO</span><span class="hm-name">Landasan barangan</span><p class="hm-desc">Mengangkut sumber dan bahan binaan, dengan storan ender-chest untuk barangan.</p></div>
+                </div>
+
+                <h3 class="hub-sublabel lines-label reveal">CARA LAIN UNTUK BERGERAK — RANGKAIAN TL RAILWAYS</h3>
+                <div class="hub-grid-4 lines reveal">
+                    {%- for l in site.data.lines %}{% assign x = l.ms %}
+                    <div class="hub-mini{% if forloop.first %} green{% endif %}"><span class="hm-tag">{{ l.code }}</span><span class="hm-name">{{ x.name | default: l.name }}</span><p class="hm-desc">{{ x.desc | default: l.desc }}</p><span class="line-stops">{{ x.stops | default: l.stops }}</span></div>
+                    {%- endfor %}
+                </div>
+                <p class="route-links reveal">
+                    <a class="text-link" href="https://faizzzlol.github.io/paizcorp/tlrailways/tlsrl" rel="noopener">DOKUMENTASI LALUAN TLSRL →</a>
+                    <a class="text-link" href="https://faizzzlol.github.io/paizcorp/tlrailways/" rel="noopener">LAMAN UTAMA TL RAILWAYS →</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ── 3. ESSENTIALS ───────────────────────────────────── -->
+        <section class="section" id="essentials" aria-labelledby="essTitle">
+            <div class="section-inner wide">
+                <div class="section-head reveal">
+                    <div>
+                        <div class="section-eyebrow gold">PERLU TAHU</div>
+                        <h2 id="essTitle">Keperluan<br><em>pelawat.</em></h2>
+                    </div>
+                </div>
+                <div class="hub-grid-4 essentials reveal">
+                    <div class="hub-mini">
+                        <span class="hm-tag">WANG // TL$</span>
+                        <span class="hm-name">Dolar TL</span>
+                        <p class="hm-desc">Mata wang The LoL sendiri. Papan tukaran rasmi menunjukkan <strong>1 TL$ = 10 Zamrud = 32 Blok Besi = 5 Jongkong Emas</strong> (disiarkan Dis 2023). Sejak 2026 ia ditambat 1:1 kepada Skycoin Kawaiisho. Dalam permainan sahaja: tiada nilai sebenar. <a href="/gov/economy/" hreflang="en">Cara ekonomi TL$ berfungsi (dalam Bahasa Inggeris) →</a></p>
+                    </div>
+                    <div class="hub-mini green">
+                        <span class="hm-tag">KEKAL BERHUBUNG</span>
+                        <span class="hm-name">Discord</span>
+                        <p class="hm-desc">Pengumuman, acara dan bantuan daripada komuniti berlaku di pelayan Discord rasmi.</p>
+                        <a class="hm-arrow" href="{{ site.discord }}" target="_blank" rel="noopener">SERTAI PELAYAN ↗</a>
+                    </div>
+                    <div class="hub-mini green">
+                        <span class="hm-tag">TAMPIL MENARIK</span>
+                        <span class="hm-name">The LoL Pack</span>
+                        <p class="hm-desc">Pek sumber pilihan dengan tekstur tersuai, termasuk permukaan deepslate The Black House.</p>
+                        <a class="hm-arrow" href="/ms/pack/">MUAT TURUN →</a>
+                    </div>
+                    <div class="hub-mini">
+                        <span class="hm-tag">KETAHUI PERATURAN</span>
+                        <span class="hm-name">Undang-undang &amp; dokumen</span>
+                        <p class="hm-desc">Proclamation of Sovereignty, akta kewarganegaraan dan dekri (peraturan dalam permainan) terbuka kepada umum di Arkib Perundangan.</p>
+                        <a class="hm-arrow" href="/gov/systems/archives/">ARKIB PERUNDANGAN →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── 4. FAQ ──────────────────────────────────────────── -->
+        <section class="section alt" id="faq" aria-labelledby="faqTitle">
+            <div class="section-inner faq-wrap">
+                <div class="reveal">
+                    <div class="section-eyebrow">SOALAN PELAWAT KALI PERTAMA</div>
+                    <h2 id="faqTitle" class="section-title">Soalan<br><em>lazim.</em></h2>
+                </div>
+                <div class="faq reveal">
+                    <details>
+                        <summary>Adakah saya perlu menjadi warganegara untuk melawat?</summary>
+                        <p>Tidak. Sebaik sahaja anda disenarai putih di Kawaiisho, anda boleh pergi ke The LoL dan melihat-lihat. Kewarganegaraan adalah untuk pemain yang mahu menetap; lihat di bawah.</p>
+                    </details>
+                    <details>
+                        <summary>Java atau Bedrock?</summary>
+                        <p>Kawaiisho ialah pelayan Minecraft <strong>Bedrock</strong>, disertai melalui akaun Xbox anda yang dipautkan.</p>
+                    </details>
+                    <details>
+                        <summary>Bagaimana saya pergi dari Spawn ke The LoL?</summary>
+                        <p>Naiki TLSRL dari Spawn ke The LoL Valley. Kereta api Ekspres bergerak antara hab utama. Seluruh laluan, dari hujung ke hujung, mengambil masa kira-kira sepuluh minit. Pautan Bot Laju (HSB) ialah pilihan yang lebih indah. <a href="#getting-around">Lihat laluan</a>.</p>
+                    </details>
+                    <details>
+                        <summary>Adakah pek sumber wajib?</summary>
+                        <p>Tidak. Ia pilihan, tetapi disyorkan untuk pengalaman visual penuh. <a href="/ms/pack/">Muat turun di sini</a>.</p>
+                    </details>
+                    <details>
+                        <summary>Di mana saya boleh melihat rupa The LoL dahulu?</summary>
+                        <p>Lihat halaman <a href="/ms/explore/">destinasi</a> atau <a href="/ms/gallery/">galeri foto</a> penuh, yang merangkumi sejarah negara era demi era.</p>
+                    </details>
+                    <details>
+                        <summary>Bagaimana saya menjadi warganegara?</summary>
+                        <p>Mohon melalui <a href="/gov/ms/systems/citizenship/">sistem kewarganegaraan</a> di Portal Kerajaan, kemudian semak permohonan anda di halaman status. Anda juga boleh bertanya di <a href="{{ site.discord }}" target="_blank" rel="noopener">Discord</a>. Kewarganegaraan The LoL ialah status dalam permainan sahaja.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── 5. STAY LONGER ──────────────────────────────────── -->
+        <section class="section" aria-labelledby="stayTitle">
+            <div class="section-inner wide">
+                <div class="stay-banner reveal">
+                    <div>
+                        <div class="section-eyebrow gold">MAHU MENETAP?</div>
+                        <h2 id="stayTitle" class="section-title">Jadilah <em>warganegara.</em></h2>
+                        <p>Portal Kerajaan menguruskan kewarganegaraan, ID kebangsaan anda dan perkhidmatan awam (dalam permainan).</p>
+                    </div>
+                    <div class="stay-actions">
+                        <a href="/gov/systems/citizenship/apply.html" class="btn-gold">MOHON KEWARGANEGARAAN</a>
+                        <a href="/gov/ms/" class="btn-secondary">PORTAL KERAJAAN →</a>
+                    </div>
+                </div>
+            </div>
+        </section>

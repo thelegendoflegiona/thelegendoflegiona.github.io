@@ -12,12 +12,17 @@
      window.LoL.isDesktop       → fine pointer + hover available
      window.LoL.onScroll(fn)    → shared, rAF-throttled scroll listener
      window.LoL.toast(message)  → small confirmation toast
+     window.LoL.lang            → page language, ISO 639-1 ("en" or "ms")
+     window.LoL.t(en, ms)       → the string for the page language
    ═══════════════════════════════════════════════════════════════ */
 (function () {
     'use strict';
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    // Page language from <html lang>; Bahasa Malaysia pages live under /ms/.
+    const lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+    const t = (en, ms) => (lang === 'ms' && ms != null ? ms : en);
 
     // ── Shared scroll loop (one listener, one rAF per frame) ──────
     const scrollFns = [];
@@ -60,7 +65,7 @@
         if (!hamburger || !mobileMenu) return;
         mobileMenu.hidden = !open;
         hamburger.setAttribute('aria-expanded', String(open));
-        hamburger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        hamburger.setAttribute('aria-label', open ? t('Close menu', 'Tutup menu') : t('Open menu', 'Buka menu'));
         document.body.style.overflow = open ? 'hidden' : '';
         if (open) {
             const first = mobileMenu.querySelector('a');
@@ -204,5 +209,5 @@
         overlay.addEventListener('click', e => { if (e.target === overlay) close(); });
     }
 
-    window.LoL = { reducedMotion, isDesktop, onScroll, toast };
+    window.LoL = { reducedMotion, isDesktop, onScroll, toast, lang, t };
 })();
