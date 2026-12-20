@@ -234,6 +234,12 @@ a.lol-card:hover { border-color: var(--lol-accent-border); transform: translateY
 .lol-footer-strip-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .lol-footer-strip a { color: rgba(255,255,255,0.5); text-decoration: none; }
 .lol-footer-strip a:hover { color: var(--lol-gold-light); }
+.lol-footer-strip-notice {
+    flex-basis: 100%; margin: 0; padding: 10px 0 0; border-top: 1px solid rgba(255,255,255,0.05);
+    font-family: var(--lol-font-mono); font-size: 0.56rem; letter-spacing: 0.5px; line-height: 1.7;
+    text-transform: none; color: rgba(255,255,255,0.38);
+}
+.lol-footer-strip-notice a { text-decoration: underline; text-underline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
     .lol-btn, .lol-card, .lol-netbar a { transition: none; }
