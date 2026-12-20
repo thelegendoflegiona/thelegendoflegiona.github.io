@@ -32,5 +32,6 @@ sitemap: false
   <url><loc>{{ site.url }}/isc/intel/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>{{ site.url }}/isc/national/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>{{ site.url }}/isc/search/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/isc/cases/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 
 </urlset>
