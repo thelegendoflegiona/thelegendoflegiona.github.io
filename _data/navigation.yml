@@ -54,6 +54,8 @@ footer:
     links:
       - { label: Legal Archive, url: "/gov/systems/archives/" }
       - { label: ISC Archive,   url: "/isc/national/" }
+      - { label: Privacy Notice, url: "/legal/privacy/" }
+      - { label: Terms of Use,  url: "/legal/terms/" }
   - title: NETWORK
     gold: true
     links:

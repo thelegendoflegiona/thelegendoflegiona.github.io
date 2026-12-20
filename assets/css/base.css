@@ -381,6 +381,9 @@ a.hub-mini.community:hover .hm-arrow { color: var(--discord); }
 .footer-bottom a:hover { color: var(--gold); }
 .footer-legal { max-width: var(--page-max); margin: 0 auto; padding: 0.9rem 5% 1.4rem; border-top: 1px solid rgba(255,255,255,0.04); }
 .footer-legal p { font-family: var(--font-mono); font-size: 0.55rem; letter-spacing: 1.2px; color: rgba(255,255,255,0.3); line-height: 1.8; }
+.footer-legal p + p { margin-top: 0.5rem; }
+.footer-legal a { color: rgba(255,255,255,0.5); text-decoration: underline; text-underline-offset: 2px; }
+.footer-legal a:hover { color: var(--gold-light); }
 
 /* ── 9. MOTION ─────────────────────────────────────────────────── */
 /* Content is only hidden for reveal when JS is running (html.js). */

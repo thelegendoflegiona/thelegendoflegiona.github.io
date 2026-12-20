@@ -21,6 +21,14 @@ discord: https://discord.gg/TB4T8qwN4R
 paizcorp: https://faizzzlol.github.io/paizcorp/
 pack_repo: https://github.com/faizzzlol/thelolpack
 
+# Legal pages (/legal/, /legal/privacy/, /legal/terms/). Bump the
+# version and date whenever the Privacy Notice or Terms change.
+legal:
+  email: thelegendoflegiona@gmail.com
+  updated: 2026-12-20
+  privacy_version: "1.0"
+  terms_version: "1.0"
+
 # Old /main/... URLs are redirected with this plugin (see each page's
 # `redirect_from`). It is on GitHub Pages' supported-plugin list.
 # No GitHub Pages theme: this site ships its own layouts and CSS.

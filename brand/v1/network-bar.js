@@ -35,8 +35,16 @@ layout: null
     var FOOTER_LINKS = [
         { label: 'Government',    url: HOME + '/gov/' },
         { label: 'Legal Archive', url: HOME + '/gov/systems/archives/' },
-        { label: 'Discord',       url: {{ site.discord | jsonify }} }
+        { label: 'Discord',       url: {{ site.discord | jsonify }} },
+        { label: 'Privacy',       url: HOME + '/legal/privacy/' },
+        { label: 'Terms',         url: HOME + '/legal/terms/' },
+        { label: 'Report',        url: HOME + '/legal/#report' }
     ];
+    // One line every site shows under its footer (Malaysian law review, Dec 2026):
+    // the network is roleplay, not a real government, and not Minecraft.
+    var NOTICE = 'A fictional nation in a Minecraft community. Not a real government; ' +
+        'not affiliated with the Government of Malaysia, Mojang or Microsoft. ' +
+        'In-game titles, documents and money have no real-world effect or value.';
 
     var script = document.currentScript;
 
@@ -97,6 +105,10 @@ layout: null
         }
         wrap.appendChild(nav);
         wrap.appendChild(el('span', {}, '\u00A9 ' + new Date().getFullYear() + ' The Legend of Legiona'));
+        var notice = el('p', { 'class': 'lol-footer-strip-notice' });
+        notice.appendChild(document.createTextNode(NOTICE + ' '));
+        notice.appendChild(el('a', { href: HOME + '/legal/' }, 'Legal & Safety'));
+        wrap.appendChild(notice);
         return wrap;
     }
 
