@@ -7,8 +7,23 @@
 (function () {
 'use strict';
 const GALLERY_DATA = (window.GALLERY_DATA || []).slice();
+// Interface text follows the page language (/ms/gallery/ is Bahasa Malaysia).
+// Photo titles and captions are only written in English, so on a BM page
+// they are marked lang="en" for screen readers.
+const BM = document.documentElement.lang === 'ms';
+const t = (en, ms) => BM ? ms : en;
+const EN_ATTR = BM ? ' lang="en"' : '';
 
-const ERA_CONFIG = [
+const ERA_CONFIG = BM ? [
+    { era:0, label:"Pra-Era",              tag:"SEBELUM THE SUS",          date:"2020 – AWAL 2022"         },
+    { era:1, label:"The Sus",              tag:"ERA ASAL USUL",            date:"2022 – AWAL 2023"         },
+    { era:2, label:"Era Kegemilangan",     tag:"NAMA BAHARU & PERLUASAN",  date:"2023"                     },
+    { era:3, label:"Pilihan Raya Pertama", tag:"PENCAPAIAN DEMOKRASI",     date:"6 MEI 2023"               },
+    { era:4, label:"Era Huru-hara",        tag:"KONFLIK & KRISIS",         date:"2023"                     },
+    { era:5, label:"Pemulihan",            tag:"FAIZ4224 KEMBALI",         date:"AKHIR 2023"               },
+    { era:6, label:"Membina Semula",       tag:"PEMULIHAN & ISC",          date:"AKHIR 2023 – PERTENGAHAN 2024" },
+    { era:7, label:"Era Aktif Terakhir",   tag:"TEMPOH PELAYAN TERAKHIR",  date:"2024 — HINGGA 24 OGO"     },
+] : [
     { era:0, label:"Pre-Era",          tag:"BEFORE THE SUS",      date:"2020 – EARLY 2022"    },
     { era:1, label:"The Sus",          tag:"ORIGIN ERA",           date:"2022 – EARLY 2023"    },
     { era:2, label:"Golden Era",       tag:"RENAMING & EXPANSION", date:"2023"                 },
@@ -83,13 +98,13 @@ function renderGallery(){
                     <div class="era-title">${ec.label}</div>
                     <div class="era-date">${ec.date}</div>
                 </div>
-                <div class="era-photo-count">${photos.length} PHOTOS</div>
+                <div class="era-photo-count">${photos.length} ${t('PHOTOS','FOTO')}</div>
             </div>
             <div class="photo-grid"></div>`;
 
         const grid = section.querySelector('.photo-grid');
         if(photos.length===0){
-            grid.innerHTML='<div class="era-empty"><div class="eei">📷</div><p>NO PHOTOS YET</p></div>';
+            grid.innerHTML='<div class="era-empty"><div class="eei">📷</div><p>'+t('NO PHOTOS YET','BELUM ADA FOTO')+'</p></div>';
         } else {
             photos.forEach(photo => {
                 const card = document.createElement('div');
@@ -97,13 +112,13 @@ function renderGallery(){
                 card.dataset.gidx = GALLERY_DATA.indexOf(photo);
                 card.setAttribute('role','button');
                 card.setAttribute('tabindex','0');
-                card.setAttribute('aria-label',(photo.title||'Photo')+(photo.date?', '+photo.date:''));
+                card.setAttribute('aria-label',(photo.title||t('Photo','Foto'))+(photo.date?', '+photo.date:''));
                 const safeTitle = (photo.src||'').split('/').pop();
                 card.innerHTML = `
                     <img src="${photo.src}" alt="${photo.title||''}" loading="lazy"
-                        onerror="var c=this.closest('.photo-card');c.classList.add('ph-card');c.setAttribute('aria-label','Image unavailable ${safeTitle}');c.innerHTML='<div class=phi aria-hidden=true>🖼</div><span>Image unavailable<br><small>${safeTitle}</small></span>';">
+                        onerror="var c=this.closest('.photo-card');c.classList.add('ph-card');c.setAttribute('aria-label','${t('Image unavailable','Imej tidak tersedia')} ${safeTitle}');c.innerHTML='<div class=phi aria-hidden=true>🖼</div><span>${t('Image unavailable','Imej tidak tersedia')}<br><small>${safeTitle}</small></span>';">
                     <div class="card-ov">
-                        <div class="ov-title">${photo.title||''}</div>
+                        <div class="ov-title"${EN_ATTR}>${photo.title||''}</div>
                         <div class="ov-meta">${photo.date||''}${photo.by?' · '+photo.by:''}</div>
                     </div>
                     ${photo.by?`<div class="card-by">${photo.by}</div>`:''}
@@ -172,7 +187,7 @@ function showPhoto(){
     document.getElementById('lbTitle').textContent  = p.title||'';
     document.getElementById('lbDate').textContent   = p.date||'';
     document.getElementById('lbDesc').textContent   = p.desc||'';
-    document.getElementById('lbBy').textContent     = p.by?'PHOTO BY '+p.by.toUpperCase():'';
+    document.getElementById('lbBy').textContent     = p.by?t('PHOTO BY ','FOTO OLEH ')+p.by.toUpperCase():'';
     document.getElementById('lbCounter').textContent= `${lbIdx+1} / ${lbPool.length}`;
     document.getElementById('lbChapter').textContent= ec?ec.label.toUpperCase():'';
     document.getElementById('lbPrev').disabled = lbIdx===0;

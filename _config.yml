@@ -65,3 +65,9 @@ defaults:
       path: ""
     values:
       layout: default
+  # Everything under /ms/ is the Bahasa Malaysia edition (ISO 639-1 "ms").
+  # Interface text comes from _data/i18n.yml; see the note at its top.
+  - scope:
+      path: "ms"
+    values:
+      lang: ms

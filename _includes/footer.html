@@ -1,28 +1,30 @@
+{%- comment -%} Footer. Text comes from _data/i18n.yml (T), links from _data/navigation.yml. {%- endcomment -%}
 <footer class="site-footer">
     <div class="footer-main">
         <div>
             <div class="f-logo">The <em>LoL</em></div>
-            <p class="f-desc">The Legend of Legiona. A sovereign nation in Kawaiisho built on unity, freedom, innovation, and honour since 2021.</p>
-            <a href="{{ site.paizcorp }}" class="f-network-badge" rel="noopener"><span class="fbn-label">MADE WITH LOVE BY</span><span class="fbn-name">PAIZ™ CORP</span></a>
+            <p class="f-desc">{{ T.footer_desc }}</p>
+            <a href="{{ site.paizcorp }}" class="f-network-badge" rel="noopener"><span class="fbn-label">{{ T.made_by }}</span><span class="fbn-name">PAIZ™ CORP</span></a>
         </div>
         {%- for col in site.data.navigation.footer %}
+        {%- assign ct = col[lang] | default: col %}
         <div class="f-col{% if col.gold %} network{% endif %}">
-            <h2 class="f-title">{{ col.title }}</h2>
-            {%- for l in col.links %}
-            {%- assign ext = l.url | slice: 0, 4 %}
-            <a href="{{ l.url }}"{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label }}</a>
+            <h2 class="f-title">{{ ct.title | default: col.title }}</h2>
+            {%- for item in col.links %}{% assign l = item[lang] | default: item %}{% assign l_url = l.url | default: item.url %}
+            {%- assign ext = l_url | slice: 0, 4 %}
+            <a href="{{ l_url }}"{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label | default: item.label }}</a>
             {%- endfor %}
         </div>
         {%- endfor %}
     </div>
     <div class="footer-bottom">
         <div class="footer-bottom-inner">
-            <p>© {{ site.time | date: "%Y" }} THE LEGEND OF LEGIONA — ALL RIGHTS RESERVED</p>
-            <p>MADE WITH LOVE BY <a href="{{ site.paizcorp }}" rel="noopener">PAIZ™ CORP</a></p>
+            <p>© {{ site.time | date: "%Y" }} {{ T.rights }}</p>
+            <p>{{ T.made_by }} <a href="{{ site.paizcorp }}" rel="noopener">PAIZ™ CORP</a></p>
         </div>
     </div>
     <div class="footer-legal">
-        <p>LEGAL DISCLAIMER — The Legend of Legiona (The LoL) is a fictional roleplay nation in a Minecraft community operating on the Kawaiisho Minecraft server. It is not a real country or government and is not affiliated with the Government of Malaysia or any Malaysian authority. Its titles, laws, ID cards and currency exist only in the game. The era designation "Altaër" is an internal project term and is not an official Kawaiisho designation. This project is NOT AN OFFICIAL MINECRAFT PRODUCT. Not approved by or associated with Mojang AB or Microsoft Corporation.</p>
-        <p class="footer-legal-links"><a href="/legal/">Legal &amp; Safety</a> · <a href="/legal/privacy/">Privacy Notice</a> · <a href="/legal/terms/">Terms of Use</a> · <a href="/legal/#report">Report a problem</a></p>
+        <p>{{ T.disclaimer }}</p>
+        <p class="footer-legal-links">{% for l in T.legal_links %}<a href="{{ l.url }}">{{ l.label | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
     </div>
 </footer>

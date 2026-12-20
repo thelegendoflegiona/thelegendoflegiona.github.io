@@ -4,6 +4,8 @@
 #  faizzzlol/thelolpack, add an entry at the TOP, and mark the
 #  old one `channel: archived` (or alpha).
 #  change kinds: new | upd | fix | del | known
+#  ms: Bahasa Malaysia text for /ms/pack/ (`channel` itself stays
+#      English: the page logic reads it)
 # ─────────────────────────────────────────────────────────────
 
 - id: stable
@@ -33,6 +35,23 @@
     - [MC 1.20.x, supported]
     - [MC 1.19.x, partial]
     - [MC 1.18 & below, unsupported]
+  ms:
+    channel: Stabil
+    subtitle: Keluaran stabil terkini. Tekstur tersuai, pelarasan UI dan penambahbaikan visual khas untuk pengalaman pelayan Legiona.
+    status: [[Keluaran, Stabil, green], [Era Pelayan, ERA ALTAËR, gold], [Diselenggara, Aktif, green], [Wajib, Pilihan, dim]]
+    changelog_title: Log perubahan — v1.1.0
+    changes:
+      - [new, Ikon pek dan aset jenama tersuai ditambah]
+      - [upd, Pemetaan tekstur dikemas kini untuk persekitaran Era Altaër]
+      - [fix, Rujukan tekstur rosak dari v1.0.0 ALPHA dibaiki]
+      - [new, Tekstur permukaan cobbled deepslate baharu untuk The Black House]
+      - [del, Tekstur pemegang tempat yang lapuk dibuang]
+    steps:
+      - Muat turun fail <code>.mcpack</code>
+      - Buka fail itu. Minecraft akan mengimportnya secara automatik <em>(Bedrock)</em>
+      - "Untuk Java: pindahkan ke <code>%appdata%\\.minecraft\\resourcepacks\\</code>"
+      - Hidupkan di <code>Options → Resource Packs → The LoL Pack</code>
+      - Sertai pelayan Kawaiisho dan nikmati pengalaman penuh
 
 - id: alpha
   version: 1.0.0
@@ -56,3 +75,19 @@
     - "For Java: move to <code>%appdata%\\.minecraft\\resourcepacks\\</code>"
     - Enable in <code>Options → Resource Packs → TLoL Pack</code>
   compat: []
+  ms:
+    channel: Alfa
+    subtitle: Keluaran akses awal. Mungkin ada pepijat dan tekstur yang belum lengkap. Untuk tujuan ujian sahaja; tidak disyorkan untuk pengalaman pelayan utama.
+    superseded_by: v1.1.0 Stabil
+    status: [[Keluaran, Alfa, amber], [Disyorkan, "Tidak", red], [Diselenggara, Diarkibkan, dim]]
+    changelog_title: Nota — v1.0.0 ALPHA
+    changes:
+      - [new, Keluaran pek pertama — binaan pek sumber TLoL yang pertama]
+      - [new, Set tekstur asas disertakan]
+      - [known, "Diketahui: Sesetengah laluan tekstur mungkin rosak atau tidak lengkap"]
+      - [known, "Diketahui: Ikon pek masih pemegang tempat, belum muktamad"]
+    steps:
+      - Muat turun fail <code>.mcpack</code>
+      - Buka fail itu. Minecraft akan mengimportnya secara automatik <em>(Bedrock)</em>
+      - "Untuk Java: pindahkan ke <code>%appdata%\\.minecraft\\resourcepacks\\</code>"
+      - Hidupkan di <code>Options → Resource Packs → TLoL Pack</code>

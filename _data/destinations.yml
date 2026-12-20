@@ -6,6 +6,9 @@
 #  (/gallery/), hotlinked from i.ibb.co exactly like the gallery
 #  does. `photo_note` is printed under the photo so visitors
 #  know it is an archive shot and when it was taken.
+#
+#  `ms:` holds the Bahasa Malaysia text for /ms/ pages. Any field
+#  left out falls back to the English one above it.
 # ─────────────────────────────────────────────────────────────
 
 - id: tlcc
@@ -30,6 +33,25 @@
     - [Built, "2023"]
     - [Status, "Completed & restored"]
   link: { label: "MEGAPROJECT RECORD", url: "https://faizzzlol.github.io/paizcorp/paizconstruction/" }
+  ms:
+    name: Menara Berkembar TLCC
+    area: The LoL City
+    tag: MERCU TANDA // SENI BINA
+    photo_alt: The LoL City dilihat dari puncak menara TLCC, dengan gunung bersalji, bandar dan ladang di bawah
+    photo_note: The LoL City dari puncak TLCC · 3 Mac 2023 · oleh Faiz4224
+    summary: >-
+      Menara Berkembar The LoL Convention Centre (TLCC): mercu tanda paling ikonik di The LoL City
+      dan lambang ketabahan negara.
+    body: >-
+      Tumpuan utama pemandangan langit The LoL City, dibina sehingga Y=320, had ketinggian
+      Minecraft. Menara ini dipulihkan sepenuhnya oleh Paiz Construction selepas serangan TNT 2023.
+      Naiki lif dan nikmati pemandangan yang digelar rakyat sebagai yang paling membanggakan di negara
+      ini: gunung salji di satu sisi, bandar dan ladangnya di bawah.
+    facts:
+      - [Ketinggian, "Y=320 (had ketinggian)"]
+      - [Dibina, "2023"]
+      - [Status, "Siap & dipulihkan"]
+    link: { label: "REKOD PROJEK MEGA", url: "https://faizzzlol.github.io/paizcorp/paizconstruction/" }
 
 - id: tlsrl
   featured: true
@@ -53,6 +75,25 @@
     - [End to end, "~10 minutes"]
     - [Services, "Regular · Express · Cargo"]
   link: { label: "TLSRL ROUTE DOCUMENTATION", url: "https://faizzzlol.github.io/paizcorp/tlrailways/tlsrl" }
+  ms:
+    name: The LoL–Spawn Railway Link
+    area: East Start · Malacca · The LoL Valley · Spawn
+    tag: PENGANGKUTAN // TLSRL
+    photo_alt: Menaiki TLSRL melalui lembah hutan musim luruh, landasan berpagar memanjang jauh
+    photo_note: Menaiki laluan · 13 Jan 2024 · oleh Faiz4224
+    summary: >-
+      Permata infrastruktur The LoL: laluan lebih 4,800 blok melalui The LoL ke Spawn, 3,066 blok
+      telah dibina setakat ini, kira-kira sepuluh minit dari hujung ke hujung.
+    body: >-
+      Projek kereta api terpanjang dan paling rumit dalam sejarah The LoL: laluan berlandasan
+      tertutup lebih 4,800 blok dengan 11 jambatan dan 2 terowong merentasi 7 biom, dikendalikan oleh
+      TL Railways. Pilih Biasa (setiap stesen), Ekspres (hab utama sahaja) atau Kargo. Inilah cara
+      paling mudah untuk pelawat sampai ke The LoL Valley dari Spawn.
+    facts:
+      - [Panjang, "4,800+ blok (3,066 dibina)"]
+      - [Hujung ke hujung, "~10 minit"]
+      - [Perkhidmatan, "Biasa · Ekspres · Kargo"]
+    link: { label: "DOKUMENTASI LALUAN TLSRL", url: "https://faizzzlol.github.io/paizcorp/tlrailways/tlsrl" }
 
 - id: terminal
   featured: true
@@ -74,6 +115,22 @@
     - [Facilities, "Food court · E-Chest · Info"]
     - [Connects, "TLSRL · MRT · HSB"]
   link: null
+  ms:
+    name: Terminal Bersepadu Spawn
+    area: Spawn
+    tag: PINTU MASUK // TERMINAL BERSEPADU
+    photo_alt: Dewan besar Terminal Bersepadu Spawn dengan papan tanda arah dan karya seni di dinding
+    photo_note: Dewan besar · 5 Apr 2024 · oleh Faiz4224
+    summary: >-
+      Pintu masuk utama TLSRL, dengan platform, medan selera, storan ender-chest dan kaunter
+      maklumat.
+    body: >-
+      Hentian pertama kebanyakan pelawat. Dewan besarnya menunjukkan arah ke stesen MRT, Platform
+      1–3, platform HSB, medan selera, dewan, storan E-Chest dan kaunter maklumat: kemudahan
+      penumpang lengkap sebelum anda menaiki kereta api ke The LoL.
+    facts:
+      - [Kemudahan, "Medan selera · E-Chest · Maklumat"]
+      - [Sambungan, "TLSRL · MRT · HSB"]
 
 - id: station
   featured: false
@@ -93,6 +150,20 @@
   facts:
     - [Line, "TLSRL"]
   link: null
+  ms:
+    name: Stesen Kereta Api The LoL
+    area: The LoL
+    tag: PENGANGKUTAN // TERMINAL
+    photo_alt: Platform Stesen Kereta Api The LoL pada waktu malam, diterangi tanglung, dengan pokok sakura di seberang landasan
+    photo_note: Platform pada waktu malam · 24 Jan 2024 · oleh Faiz4224
+    summary: >-
+      Stesen kereta api sebenar yang pertama di The LoL: tanglung, alang kayu dan pokok sakura di
+      seberang platform.
+    body: >-
+      Hujung TLSRL di sebelah The LoL. Datanglah pada waktu malam untuk melihat platform diterangi
+      tanglung, alang kayu dan papan tanda, dengan pokok sakura betul-betul di seberang landasan.
+    facts:
+      - [Laluan, "TLSRL"]
 
 - id: farms
   featured: false
@@ -113,6 +184,22 @@
     - [Farms, "Iron · Totem · Gold"]
     - [Status, "Operational"]
   link: null
+  ms:
+    name: Kompleks Ladang Kebangsaan
+    area: The LoL
+    tag: EKONOMI // PROJEK MEGA
+    photo_alt: Pandangan udara ladang besi pertama The LoL, sebuah pelantar air dikelilingi buluh dan tanaman
+    photo_note: Ladang besi pertama · 20 Apr 2023 · oleh Faiz4224
+    summary: >-
+      Tiga ladang sumber automatik, iaitu Besi, Totem dan Emas, yang menggerakkan ekonomi dan
+      kebajikan rakyat The LoL.
+    body: >-
+      Tiga ladang automatik, Besi, Totem dan Emas, membekalkan ekonomi sumber dan kebajikan rakyat
+      The LoL. Ladang besi yang paling awal, dibina oleh Ikan pada 2023, ialah tempat semuanya
+      bermula.
+    facts:
+      - [Ladang, "Besi · Totem · Emas"]
+      - [Status, "Beroperasi"]
 
 - id: blackhouse
   featured: false
@@ -132,3 +219,16 @@
   facts:
     - [Role, "Office of the President"]
   link: { label: "GOVERNMENT PORTAL", url: "/gov/" }
+  ms:
+    name: The Black House
+    area: The LoL
+    tag: KERAJAAN // PEJABAT PRESIDEN
+    summary: >-
+      Pejabat presiden The LoL dan pusat pentadbiran eksekutif.
+    body: >-
+      Ditubuhkan semasa pembinaan semula selepas 2023 sebagai pusat pentadbiran eksekutif. Di The
+      Black House kerajaan mentadbir negara. Pelawat yang mahu menetap boleh memulakan perjalanan
+      kewarganegaraan mereka melalui Portal Kerajaan.
+    facts:
+      - [Peranan, "Pejabat Presiden"]
+    link: { label: "PORTAL KERAJAAN", url: "/gov/ms/" }

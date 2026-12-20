@@ -1,0 +1,89 @@
+---
+title: Galeri
+ref: gallery
+description: "Sejarah visual lengkap The Legend of Legiona, dari 2020 hingga Ogos 2024, era demi era."
+slug_class: gallery
+netbar: gallery
+styles: [gallery]
+scripts: [gallery]
+image: /assets/images/logo.png
+---
+{%- comment -%}
+  Photos live in _data/gallery.yml. This page and assets/js/gallery.js only
+  draw them. Bahasa Malaysia edition of /gallery/: interface text here and in
+  gallery.js is BM; photo titles and captions stay English (marked lang="en").
+{%- endcomment -%}
+    <div class="page-header">
+        <div class="ph-inner">
+            <div class="ph-eyebrow">THE LEGEND OF LEGIONA // ARKIB FOTO RASMI</div>
+            <h1>Negara dalam<br><em>Gambar.</em></h1>
+            <p class="ph-lead">Setiap tangkapan skrin, setiap binaan, setiap detik, dirakam oleh Faiz, Dyno, Ikan dan rakyat The LoL serta Skyxion. Sejarah visual lengkap dari 2020 hingga 24 Ogos 2024. Tajuk dan keterangan foto ditulis dalam bahasa Inggeris.</p>
+            <div class="ph-stats">
+                <div class="ph-stat"><span class="sv" id="totalCount">-</span><span class="sl">JUMLAH FOTO</span></div>
+                <div class="ph-stat"><span class="sv">8</span><span class="sl">ERA</span></div>
+                <div class="ph-stat"><span class="sv">~5</span><span class="sl">TAHUN SEJARAH</span></div>
+                <div class="ph-stat"><span class="sv">OGO 2024</span><span class="sl">PELAYAN AKTIF TERAKHIR</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="filter-bar" id="filterBar">
+        <div class="filter-row" id="eraFilterRow">
+            <span class="filter-row-label">ERA</span>
+            <button class="filt active" data-era="all">SEMUA <span class="fc" id="cnt-all"></span></button>
+            <button class="filt" data-era="0">PRA-ERA <span class="fc" id="cnt-0"></span></button>
+            <button class="filt" data-era="1">THE SUS <span class="fc" id="cnt-1"></span></button>
+            <button class="filt" data-era="2">ERA KEGEMILANGAN <span class="fc" id="cnt-2"></span></button>
+            <button class="filt" data-era="3">PILIHAN RAYA <span class="fc" id="cnt-3"></span></button>
+            <button class="filt" data-era="4">HURU-HARA <span class="fc" id="cnt-4"></span></button>
+            <button class="filt" data-era="5">PEMULIHAN <span class="fc" id="cnt-5"></span></button>
+            <button class="filt" data-era="6">MEMBINA SEMULA <span class="fc" id="cnt-6"></span></button>
+            <button class="filt" data-era="7">ERA TERAKHIR <span class="fc" id="cnt-7"></span></button>
+        </div>
+        <div class="filter-row" id="byFilterRow">
+            <span class="filter-row-label">OLEH</span>
+            <button class="filt active" data-by="all">SEMUA ORANG</button>
+        </div>
+        <div class="search-row">
+            <input type="text" class="search-input" id="searchInput" placeholder="CARI FOTO..." aria-label="Cari foto" autocomplete="on" spellcheck="true">
+            <button class="search-clear" id="searchClear">✕ KOSONGKAN</button>
+            <span class="result-count">MEMAPARKAN <span id="visibleCount">0</span> FOTO</span>
+        </div>
+    </div>
+
+    <div class="gallery-main">
+        <div class="gallery-wrap" id="galleryWrap"></div>
+        <div id="noResults">
+            <div class="nri">🔍</div>
+            <h3>Tiada foto ditemui.</h3>
+            <p>CUBA PENAPIS ATAU KATA CARIAN LAIN</p>
+        </div>
+    </div>
+
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Pemapar foto">
+        <div class="lb-inner">
+            <button class="lb-close" id="lbClose">✕ TUTUP</button>
+            <div class="lb-img-wrap">
+                <button class="lb-prev" id="lbPrev" aria-label="Sebelumnya">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                </button>
+                <img id="lbImg" src="" alt="">
+                <button class="lb-next" id="lbNext" aria-label="Seterusnya">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                </button>
+            </div>
+            <div class="lb-panel">
+                <div class="lb-era-tag" id="lbEraTag"></div>
+                <div class="lb-title" id="lbTitle" lang="en"></div>
+                <div class="lb-date" id="lbDate" lang="en"></div>
+                <p class="lb-desc" id="lbDesc" lang="en"></p>
+                <div class="lb-div"></div>
+                <div class="lb-by" id="lbBy"></div>
+                <div class="lb-counter" id="lbCounter"></div>
+                <div class="lb-chapter" id="lbChapter"></div>
+            </div>
+            <div class="lb-hint">KEKUNCI ANAK PANAH ← → UNTUK MENAVIGASI · ESC UNTUK MENUTUP · LERET PADA TELEFON</div>
+        </div>
+    </div>
+
+    <script>window.GALLERY_DATA = {{ site.data.gallery | jsonify }};</script>

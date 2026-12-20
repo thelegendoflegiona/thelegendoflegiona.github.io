@@ -1,0 +1,95 @@
+# ─────────────────────────────────────────────────────────────
+#  Interface text for the shared layout (nav, footer, head) in
+#  each language. Pages pick a language with `lang:` in front
+#  matter; everything under /ms/ is Bahasa Malaysia by default
+#  (see `defaults` in _config.yml). Language codes are ISO 639-1.
+#
+#  A page and its translation share the same `ref:` value in
+#  front matter. The layout uses it to link the two (language
+#  switch + hreflang tags), so a new page only needs a `ref:` and
+#  a copy under /ms/ with the same `ref:`.
+# ─────────────────────────────────────────────────────────────
+
+en:
+  name: English
+  short: EN
+  locale: en_MY
+  home_url: /
+  home_suffix: Official Visitor Guide
+  skip: Skip to content
+  logo_label: The LoL — home
+  home: HOME
+  network: THE NETWORK
+  main_nav: Main
+  mobile_nav: Mobile
+  open_menu: Open menu
+  search: Search
+  search_label: Search all The LoL sites
+  lang_nav: Language
+  lang_switch_label: Baca dalam Bahasa Malaysia
+  footer_desc: The Legend of Legiona. A sovereign nation in Kawaiisho built on unity, freedom, innovation, and honour since 2021.
+  made_by: MADE WITH LOVE BY
+  rights: THE LEGEND OF LEGIONA — ALL RIGHTS RESERVED
+  disclaimer: >-
+    LEGAL DISCLAIMER — The Legend of Legiona (The LoL) is a fictional roleplay nation in a Minecraft
+    community operating on the Kawaiisho Minecraft server. It is not a real country or government
+    and is not affiliated with the Government of Malaysia or any Malaysian authority. Its titles,
+    laws, ID cards and currency exist only in the game. The era designation "Altaër" is an internal
+    project term and is not an official Kawaiisho designation. This project is NOT AN OFFICIAL
+    MINECRAFT PRODUCT. Not approved by or associated with Mojang AB or Microsoft Corporation.
+  legal_links:
+    - { label: "Legal & Safety",   url: "/legal/" }
+    - { label: Privacy Notice,     url: "/legal/privacy/" }
+    - { label: Terms of Use,       url: "/legal/terms/" }
+    - { label: Report a problem,   url: "/legal/#report" }
+
+ms:
+  name: Bahasa Malaysia
+  short: BM
+  locale: ms_MY
+  home_url: /ms/
+  home_suffix: Panduan Pelawat Rasmi
+  skip: Langkau ke kandungan
+  logo_label: The LoL — laman utama
+  home: LAMAN UTAMA
+  network: RANGKAIAN
+  main_nav: Utama
+  mobile_nav: Menu mudah alih
+  open_menu: Buka menu
+  search: Cari
+  search_label: Cari di semua laman The LoL
+  lang_nav: Bahasa
+  lang_switch_label: Read in English
+  footer_desc: The Legend of Legiona. Negara berdaulat dalam permainan di Kawaiisho, dibina atas perpaduan, kebebasan, inovasi dan kehormatan sejak 2021.
+  made_by: DIBUAT DENGAN KASIH OLEH
+  rights: THE LEGEND OF LEGIONA — HAK CIPTA TERPELIHARA
+  disclaimer: >-
+    PENAFIAN — The Legend of Legiona (The LoL) ialah negara main peranan rekaan dalam sebuah
+    komuniti Minecraft di pelayan Minecraft Kawaiisho. Ia bukan negara atau kerajaan sebenar dan
+    tiada kaitan dengan Kerajaan Malaysia atau mana-mana pihak berkuasa Malaysia. Gelaran,
+    undang-undang, kad ID dan mata wangnya wujud di dalam permainan sahaja. Gelaran era "Altaër"
+    ialah istilah dalaman projek dan bukan gelaran rasmi Kawaiisho. Projek ini BUKAN PRODUK RASMI
+    MINECRAFT. Tidak diluluskan oleh atau berkaitan dengan Mojang AB atau Microsoft Corporation.
+  legal_links:
+    - { label: "Undang-undang & Keselamatan", url: "/legal/#penafian" }
+    - { label: Notis Privasi,      url: "/legal/privacy/#ms" }
+    - { label: Terma Penggunaan,   url: "/legal/terms/#ms" }
+    - { label: Laporkan masalah,   url: "/legal/#lapor" }
+
+# Bahasa Malaysia month names, for turning English dates in the data
+# files into BM ones (see _includes/ms-date.html).
+ms_months:
+  - [January, Januari]
+  - [February, Februari]
+  - [March, Mac]
+  - [May, Mei]
+  - [June, Jun]
+  - [July, Julai]
+  - [August, Ogos]
+  - [October, Oktober]
+  - [December, Disember]
+  - [Aug, Ogo]
+  - [Oct, Okt]
+  - [Dec, Dis]
+  - [Mar, Mac]
+  - [May, Mei]

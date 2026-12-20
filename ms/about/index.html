@@ -1,0 +1,116 @@
+---
+title: Kisah Kami
+ref: about
+description: Sejarah penuh The Legend of Legiona — dari penubuhannya pada 24 Disember 2021 hingga menjadi negara berdaulat di Kawaiisho, bab demi bab.
+slug_class: about
+styles: [about]
+scripts: [about]
+---
+{%- comment -%} Bahasa Malaysia edition of /about/. Keep in step with it. {%- endcomment -%}
+{%- assign chapters = site.data.history -%}
+{%- capture total %}{% if chapters.size < 10 %}0{% endif %}{{ chapters.size }}{% endcapture -%}
+        <nav id="chapter-indicator" aria-label="Bab">
+            {%- for c in chapters %}{% assign c_title = c.ms.title | default: c.title %}
+            {%- capture n %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture %}
+            <a class="ci-dot{% if forloop.first %} active{% endif %}" href="#ch-{{ forloop.index0 }}" data-type="{{ c.tone }}" data-label="BAB {{ n }} — {{ c_title | escape }}" aria-label="Bab {{ forloop.index }}: {{ c_title | escape }}"></a>
+            {%- endfor %}
+        </nav>
+
+        <header class="page-header">
+            <div class="ph-inner">
+                <div class="ph-eyebrow">THE LEGEND OF LEGIONA // SEJARAH RASMI</div>
+                <h1>Sejarah<br><em>The LoL.</em></h1>
+                <p class="ph-lead">Daripada skuad tiga orang kepada negara paling berdaulat di Kawaiisho: inilah kisah penuh The Legend of Legiona.</p>
+                <div class="ph-chapter-track" aria-hidden="true">
+                    <span id="chapterLabel">BAB 01 / {{ total }}</span>
+                    <span class="track-bar"><span class="track-fill" id="trackFill"></span></span>
+                    <span id="chapterName">{{ chapters.first.ms.title | default: chapters.first.title | upcase | escape }}</span>
+                </div>
+                <div class="ph-actions">
+                    <a href="https://drive.google.com/file/d/1yzijC8JZ6EztSOtOHyiTrRJEo7obxBPH/view?usp=drive_link" class="btn-secondary" target="_blank" rel="noopener" hreflang="en">↗ PROKLAMASI (EN)</a>
+                    <a href="/gov/systems/archives/" class="btn-secondary gold-outline">LAGI DOKUMEN →</a>
+                </div>
+            </div>
+        </header>
+
+        <div class="content-wrap">
+            <div class="timeline-label reveal">
+                <h2>Garis Masa <em>Negara</em></h2>
+                <span>{{ chapters.size }} BAB</span>
+            </div>
+
+            <ol class="timeline" id="timeline">
+                <li class="timeline-live-line" id="timelineLiveLine" aria-hidden="true"></li>
+                {%- for c in chapters %}{% assign x = c.ms %}{% assign c_title = x.title | default: c.title %}
+                {%- capture n %}{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}{% endcapture %}
+                <li class="event{% if c.tone == 'chaos' %} chaos-event{% elsif c.tone == 'gold' %} gold-event{% endif %}" id="ch-{{ forloop.index0 }}" data-chapter-name="{{ c_title | upcase | escape }}">
+                    <div class="event-year">{{ x.year_html | default: c.year_html }}</div>
+                    <div class="event-dot {{ c.dot }}" aria-hidden="true"></div>
+                    <div class="event-content">
+                        <div class="event-num">BAB {{ n }}</div>
+                        <h2>{{ c_title | escape }}</h2>
+                        <h3>{{ x.subtitle | default: c.subtitle }}</h3>
+                        <p>{{ x.body | default: c.body }}</p>
+                        <span class="event-badge {{ c.badge_color }}">{{ x.about_badge | default: c.about_badge }}</span>
+                    </div>
+                </li>
+                {%- endfor %}
+            </ol>
+            <div class="section-divider"></div>
+        </div>
+
+        <section class="founders-strip reveal" aria-label="Para pengasas">
+            <div class="fs-inner">
+                {%- for f in site.data.founders %}
+                <div class="founder-block">
+                    {% include founder-avatar.html f=f class="fb-init" %}
+                    <div>
+                        <div class="fb-name">{{ f.name }}</div>
+                        <div class="fb-role">{{ f.ms.role | default: f.role }}</div>
+                    </div>
+                </div>
+                {%- endfor %}
+            </div>
+        </section>
+
+        {%- assign rec = site.data.records %}
+        <section class="content-wrap records reveal" aria-labelledby="recordsTitle">
+            <div class="timeline-label">
+                <h2 id="recordsTitle">Daripada <em>log negara</em></h2>
+                <span lang="en">{{ rec.leadership.slogan }}</span>
+            </div>
+            <div class="records-grid">
+                <div class="record-card">
+                    <h3>Nama dari tahun ke tahun</h3>
+                    <ol class="record-list">
+                        {%- for n in rec.names %}
+                        <li><span class="rl-date">{% include ms-date.html d=n.date %}</span><span class="rl-main"><strong>{{ n.name }}</strong><small>{{ n.ms.note | default: n.note }}</small></span></li>
+                        {%- endfor %}
+                    </ol>
+                </div>
+                <div class="record-card">
+                    <h3>Undang-undang awal</h3>
+                    <ol class="record-list">
+                        {%- for l in rec.laws %}
+                        <li><span class="rl-date">{% include ms-date.html d=l.date %}</span><span class="rl-main"><strong>{{ l.ms.title | default: l.title }}</strong><small>{{ l.ms.text | default: l.text }}</small></span></li>
+                        {%- endfor %}
+                    </ol>
+                    <p class="record-note">Undang-undang hari ini (dalam permainan) disimpan di <a href="/gov/systems/archives/">arkib perundangan</a>.</p>
+                </div>
+            </div>
+            <p class="record-mgmt">{{ rec.leadership.ms.top_management_label }}: {{ rec.leadership.top_management | join: " · " }}</p>
+        </section>
+
+        <div class="content-wrap after-founders">
+            <div class="donate-block reveal">
+                <div>
+                    <h2>Sokong The LoL</h2>
+                    <p>Jika anda ingin menyokong pembangunan dan perkembangan berterusan The LoL, pertimbangkan untuk menderma.</p>
+                </div>
+                <a href="https://sociabuzz.com/lyvwiz/donate" class="btn-primary" target="_blank" rel="noopener">DERMA SEKARANG ↗</a>
+            </div>
+            <div class="about-next reveal">
+                <a href="/ms/explore/" class="text-link">LIHAT DI MANA IA BERLAKU: TEROKA →</a>
+                <a href="/ms/gallery/" class="text-link gold">ARKIB FOTO →</a>
+            </div>
+        </div>

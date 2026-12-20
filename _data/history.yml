@@ -9,6 +9,8 @@
 #  badge_color: green | gold | white | red → /about/ badge
 #  summary: short text for the homepage panel (plain text)
 #  body:    full text for /about/ (HTML allowed)
+#  ms:      the same text fields in Bahasa Malaysia for /ms/ pages
+#           (a field left out falls back to English)
 #
 #  Dates checked against the founding WhatsApp group's own log
 #  (exported 20 Dec 2026). Keep members' phone numbers, real names
@@ -41,6 +43,29 @@
     EhekSquad — led by PhoenixAiman, PandaPutih and Kagee — lived alongside The LoL in this era,
     joining in August 2021, though their status was never formally defined, and they later went
     their own way.
+  ms:
+    node: Penubuhan
+    node_date: 24 DIS 2021
+    date: 24 DIS 2021
+    year_html: 24 DIS<br>2021
+    title: Penubuhan
+    home_title: The LoL Ditubuhkan
+    subtitle: "DAHULUNYA: THE SUS"
+    badge: ASAL USUL
+    about_badge: ERA ASAL USUL
+    summary: >-
+      Pada 24 Disember 2021 Faiz4224 membuka kumpulan "The Legend Of Legiona" bersama Imii Kun dan
+      ItzDynozz, menjadikan skuad lama era Neverland, "The Sus", sebuah negara yang bernama.
+    body: >-
+      The LoL bermula sebagai skuad kecil bernama <strong>"The Sus"</strong> pada zaman Neverland.
+      Menjelang Julai 2021 skuad ini mempunyai dua pangkalan, The SuS 1.0 dan The SuS 2.0 (khas untuk
+      ahli), dan menjelang akhir Ogos 2021 skuad ini sudah menggelar dirinya The LoL. Pada
+      <strong>24 Disember 2021</strong> <strong>Faiz4224</strong> memberinya rumah sebenar: sebuah
+      kumpulan bernama <strong>"The Legend Of Legiona"</strong>, ditubuhkan bersama
+      <strong>Imii Kun</strong> dan <strong>ItzDynozz</strong>. Imii membantu menulis keterangan
+      pertamanya pada petang yang sama. EhekSquad, dipimpin oleh PhoenixAiman, PandaPutih dan Kagee,
+      hidup bersama The LoL pada era ini sejak menyertai pada Ogos 2021, walaupun status mereka
+      tidak pernah ditetapkan secara rasmi, dan kemudian mereka membawa haluan sendiri.
 
 - id: reborn
   node: Reborn
@@ -64,6 +89,26 @@
     <strong>ikanuwu</strong> joined on 27 February, and within days the citizens were raiding End
     cities and planning raid and trident farms. Work on the <strong>TLCC Twin Towers</strong>
     began in March. The "Reborn" was dropped from the name on 15 March 2023.
+  ms:
+    node: Kelahiran Semula
+    node_date: 22 FEB 2023
+    date: 22 FEB 2023
+    year_html: 22 FEB<br>2023
+    title: The LoL Lahir Semula
+    home_title: Lahir Semula di Skyxion
+    badge: ERA KEGEMILANGAN
+    about_badge: ERA KEGEMILANGAN
+    summary: >-
+      Selepas 2022 yang sepi, negara ini dilancarkan semula sebagai "The Legend of Legiona Reborn" di
+      Skyxion: Ragnarok. Rakyat baharu tiba, termasuk ikanuwu, dan ladang pertama serta TLCC mula
+      didirikan.
+    body: >-
+      Tahun 2022 sepi. Pada <strong>22 Februari 2023</strong> Faiz4224 melancarkan semula negara ini
+      sebagai <strong>"The Legend of Legiona Reborn"</strong> di pelayan Skyxion: Ragnarok. Imii
+      kembali, <strong>ikanuwu</strong> menyertai pada 27 Februari, dan dalam beberapa hari rakyat
+      sudah menyerbu kota End dan merancang ladang serbuan dan trisula. Kerja pada
+      <strong>Menara Berkembar TLCC</strong> bermula pada bulan Mac. Perkataan "Reborn" digugurkan
+      daripada nama pada 15 Mac 2023.
 
 - id: first-government
   node: Government
@@ -89,6 +134,28 @@
     President, promising a stronger economy, schooling, health care and infrastructure. In April
     the nation tried on new names — Republic of Socialist TheLoL, Republic TheLoL, United TheLoL —
     before settling on <strong>"The LoL"</strong> on 29 April 2023.
+  ms:
+    node: Kerajaan
+    node_date: MAC 2023
+    date: MAC 2023
+    year_html: MAC<br>2023
+    title: Kerajaan Pertama
+    home_title: Kerajaan Pertama
+    subtitle: PRESIDEN FAIZ4224
+    badge: KERAJAAN
+    about_badge: KERAJAAN PERTAMA
+    summary: >-
+      Faiz4224 memimpin kerajaan pertama, melantik Imii sebagai Naib Presiden dan meluluskan undang-undang
+      pertama, Akta Warisan 2023. Pada 16 Mac beliau berucap kepada negara sebagai Presiden.
+    body: >-
+      Pada <strong>7 Mac 2023</strong> Faiz4224 melantik <strong>Imii</strong> sebagai Naib Presiden
+      dan memegang portfolio kerja raya sendiri, manakala ikanuwu menjaga kewangan. Dua hari kemudian
+      lahir undang-undang pertama, <strong>Akta Warisan 2023</strong> (Heritage Act 2023): sesiapa
+      yang mengambil atau merosakkan tapak warisan didenda 2 jongkong netherite. Pada
+      <strong>16 Mac</strong> Faiz4224 berucap kepada rakyat sebagai Presiden, menjanjikan ekonomi
+      yang lebih kukuh, persekolahan, penjagaan kesihatan dan infrastruktur. Pada bulan April negara
+      ini mencuba beberapa nama baharu, iaitu Republic of Socialist TheLoL, Republic TheLoL dan United
+      TheLoL, sebelum memilih <strong>"The LoL"</strong> pada 29 April 2023.
 
 - id: election
   node: Election
@@ -112,6 +179,26 @@
     chat. The official result came on <strong>7 May</strong>: <strong>UltraX2020</strong>, standing
     for the <strong>Parti Pakatan Harapan Rakyat The LoL (PHRTL)</strong>, won and became the 2nd
     President, with Faiz4224 as Vice President and Minister of Defence.
+  ms:
+    node: Pilihan Raya
+    node_date: 6–7 MEI 2023
+    date: 6–7 MEI 2023
+    year_html: 6–7 MEI<br>2023
+    title: Pilihan Raya Umum Pertama
+    home_title: Pilihan Raya Umum Pertama
+    subtitle: KEPUTUSAN PILIHAN RAYA · 7 MEI 2023
+    badge: DEMOKRASI
+    about_badge: PENCAPAIAN DEMOKRASI
+    summary: >-
+      Pilihan raya umum pertama The LoL berlangsung pada 6–7 Mei 2023. UltraX2020 daripada parti
+      Pakatan Harapan Rakyat The LoL (PHRTL) menang dan menjadi Presiden ke-2.
+    body: >-
+      Pengundian dalam <strong>Pilihan Raya Umum pertama</strong> dijalankan melalui borang dalam
+      talian dari 6 hingga 7 Mei 2023, dengan Faiz4224, ikanuwu, UltraX2020 dan Imii dalam kertas
+      undi dan slogan kempen memenuhi sembang. Keputusan rasmi diumumkan pada <strong>7 Mei</strong>:
+      <strong>UltraX2020</strong>, yang bertanding atas tiket <strong>Parti Pakatan Harapan Rakyat
+      The LoL (PHRTL)</strong>, menang dan menjadi Presiden ke-2, dengan Faiz4224 sebagai Naib
+      Presiden dan Menteri Pertahanan. (Semua parti ialah parti dalam permainan sahaja.)
 
 - id: chaos
   node: Chaos
@@ -137,6 +224,27 @@
     property to keep it standing. On 10 May a secret faction, the
     <strong>Persatuan Pengkhianat TheLoL (PPTL)</strong>, had formed to remove the President — the
     group that would later become TLIO and then ISC.
+  ms:
+    node: Huru-hara
+    node_date: 10–13 MEI 2023
+    date: 10–13 MEI 2023
+    year_html: 10–13 MEI<br>2023
+    title: Zaman Presiden UltraX2020
+    home_title: Huru-hara & Konflik
+    subtitle: PERPECAHAN DAN HURU-HARA
+    badge: KONFLIK
+    about_badge: ERA KONFLIK
+    summary: >-
+      UltraX2020 mengarahkan TLCC dibatalkan dan memulakan Istana Presiden. Tapak istana dimusnahkan,
+      papan tanda The LoL City dibom dan TLCC diserahkan kepada Paiz Corp. Hari-hari paling gelap.
+    body: >-
+      Dalam beberapa hari Presiden baharu mengisytiharkan <strong>TLCC</strong> sebagai projek gagal
+      dan mahu ia dirobohkan demi "bandar hijau". <strong>Istana Presiden Legiona</strong> mula
+      dibina pada 11 Mei dan tapaknya dimusnahkan pada hari yang sama. <strong>Papan tanda The LoL
+      City dibom</strong>, TNT menghentam TLCC, dan pada 12 Mei Faiz4224 memindahkan TLCC menjadi hak
+      milik <strong>Paiz™ Corp</strong> supaya ia terus berdiri. Pada 10 Mei sebuah puak rahsia,
+      <strong>Persatuan Pengkhianat TheLoL (PPTL)</strong>, telah ditubuhkan untuk menyingkirkan
+      Presiden. Kumpulan inilah yang kemudiannya menjadi TLIO dan seterusnya ISC.
 
 - id: resignation
   node: Resignation
@@ -159,6 +267,25 @@
     as one team. On <strong>15 May 2023</strong> UltraX2020 announced that the government was
     dissolved with immediate effect and that full power was returned to the people — making him the
     last president of that era. <strong>Faiz4224</strong>, as founder, led The LoL from there.
+  ms:
+    node: Peletakan Jawatan
+    node_date: 15 MEI 2023
+    date: 15 MEI 2023
+    year_html: 15 MEI<br>2023
+    title: Kerajaan Dibubarkan
+    home_title: Peletakan Jawatan & Pemulihan
+    subtitle: KUASA KEMBALI KEPADA RAKYAT
+    badge: PEMULIHAN
+    about_badge: PEMULIHAN
+    summary: >-
+      Selepas undian meminta beliau berundur, UltraX2020 membubarkan kerajaan pada 15 Mei 2023 dan
+      menyerahkan kuasa kembali kepada rakyat. Faiz4224, sebagai pengasas, memimpin usaha membina
+      semula.
+    body: >-
+      Pada 13 Mei undian dalam kumpulan menyokong penyingkiran Presiden dan kembali bermain bersama
+      sebagai satu pasukan. Pada <strong>15 Mei 2023</strong> UltraX2020 mengumumkan bahawa kerajaan
+      dibubarkan serta-merta dan kuasa penuh dikembalikan kepada rakyat, menjadikannya presiden
+      terakhir era itu. <strong>Faiz4224</strong>, sebagai pengasas, memimpin The LoL sejak itu.
 
 - id: recovery
   node: Recovery
@@ -186,6 +313,29 @@
     first <strong>The LoL Dollar (TL$)</strong> — and Imii, the nation's right hand, drew up a
     territory plan with a wall around The LoL. On 28 December the TLCC was confirmed to carry on,
     with Paiz™ Property as a developer. The Black House became the seat of executive governance.
+  ms:
+    node: Pemulihan
+    node_date: NOV–DIS 2023
+    date: NOV–DIS 2023
+    year_html: NOV–DIS<br>2023
+    title: Pemulihan Selepas Huru-hara
+    home_title: Penentangan & Pemulihan
+    subtitle: MEMBINA SEMULA DAN TERUS MARA
+    badge: KELAHIRAN SEMULA
+    about_badge: KELAHIRAN SEMULA
+    summary: >-
+      PPTL menjadi TLIO pada 8 November 2023. Faiz4224 menghubungkan The LoL ke Spawn melalui Nether
+      (siap 17 Disember), ladang menjadi milik negara dan TL News bermula.
+    body: >-
+      Pada <strong>8 November 2023</strong> PPTL dinamakan semula <strong>TLIO</strong>, badan
+      perisikan The LoL (kini ISC). Di realm baharu Faiz4224 membina <strong>laluan Nether dari The
+      LoL ke Spawn</strong> antara 6 dan 17 Disember 2023. Pada 9 Disember setiap ladang dalam wilayah
+      The LoL, kecuali ladang tanaman, menjadi milik negara, dan pada 25 Disember <strong>TL
+      News</strong> mula melaporkan berita. Pada 27 Disember TL News menyenaraikan mata wang yang
+      diiktiraf di The LoL, iaitu zamrud, berlian, jongkong netherite, jongkong emas dan
+      <strong>Dolar The LoL (TL$)</strong> yang pertama, dan Imii, orang kanan negara, merangka pelan
+      wilayah dengan tembok mengelilingi The LoL. Pada 28 Disember TLCC disahkan diteruskan, dengan
+      Paiz™ Property sebagai pemaju. The Black House menjadi pusat pentadbiran eksekutif.
 
 - id: tlsrl
   node: TLSRL
@@ -213,6 +363,30 @@
     2024</strong> the <strong>TLSRL</strong> was finished, with 3 tunnels and 9 bridges: The LoL
     to Spawn in 10 minutes, 7 from Floptropica station. It opened to the public on 26 February,
     with the Spawn end to become the <em>Terminal Bersepadu Spawn</em> (TBS).
+  ms:
+    node: TLSRL
+    node_date: JAN–FEB 2024
+    date: 5 JAN – 20 FEB 2024
+    year_html: JAN–FEB<br>2024
+    title: Kereta Api ke Spawn
+    home_title: TLSRL Dibina
+    subtitle: THE LOL–SPAWN RAILWAY LINK
+    badge: PROJEK MEGA
+    about_badge: PROJEK MEGA-01
+    summary: >-
+      Faiz4224 mula memasang landasan ke Spawn pada 5 Januari 2024. TL Railways dilantik sebagai
+      pengendali dan TLSRL siap pada 20 Februari: The LoL ke Spawn dalam 10 minit.
+    body: >-
+      Pada <strong>5 Januari 2024</strong> Faiz4224 mula membina landasan kereta api dari The LoL ke
+      Spawn, kira-kira 500 blok sehari, dengan 90% bahan dihasilkan oleh mesin; landasan melepasi
+      1,000 blok menjelang 13 Januari. Penutupan kilang besi pada 19 Januari menghentikan kerja
+      seketika. Pada 21 Januari <strong>TL Railways</strong> dilantik sebagai pengendali, dan pada 2
+      Februari laluan ini menerima nama rasminya: <strong>East West Railway Line</strong> dan
+      <strong>The LoL – Spawn Railway Line</strong>. Kemajuan bergerak 30% → 45% → 69% → 85%, dan
+      pada <strong>20 Februari 2024</strong> <strong>TLSRL</strong> siap, dengan 3 terowong dan 9
+      jambatan: The LoL ke Spawn dalam 10 minit, 7 minit dari stesen Floptropica. Ia dibuka kepada
+      orang ramai pada 26 Februari, dan hujung Spawn akan menjadi <em>Terminal Bersepadu Spawn</em>
+      (TBS).
 
 - id: republic
   node: Republic
@@ -239,6 +413,30 @@
     sale (sale #001: three shulker boxes for 11 diamonds, tax included), and on 7 July Starkiss
     Corporation proposed a rail link to Kyuu, with TL Railways running the Spawn–The LoL half.
     Paiz Shop opened online in August 2024.
+  ms:
+    node: Republik
+    node_date: JUN 2024
+    date: JUN 2024
+    year_html: JUN<br>2024
+    title: Republik
+    home_title: Republik
+    subtitle: REALM BAHARU, SISTEM BAHARU
+    badge: REPUBLIK
+    about_badge: REPUBLIK
+    summary: >-
+      Pada 9 Jun 2024 The LoL menjadi Republik. Rakyat mengundi untuk berpindah ke realm baharu,
+      membina semula Menara Berkembar, dan memperkenalkan cukai perkhidmatan 1% serta pelan landasan
+      berkembar.
+    body: >-
+      Pada <strong>9 Jun 2024</strong> The LoL menerima pakai sistem <strong>Republik</strong>.
+      Apabila realm ditetapkan semula, rakyat mengundi untuk berpindah dan membina pangkalan baharu;
+      replika Menara Berkembar siap pada 19 Jun. Pada 23 Jun diperkenalkan <strong>Cukai
+      Perkhidmatan The LoL</strong> (1% bagi transaksi melalui komputer, tidak dikenakan kepada rakyat
+      yang membeli) dan pelan landasan berkembar dari Spawn ke pusat bandar. Pada 2 Julai
+      <strong>Log Transaksi</strong> mula merekod setiap jualan (jualan #001: tiga kotak shulker
+      untuk 11 berlian, termasuk cukai), dan pada 7 Julai Starkiss Corporation mencadangkan laluan
+      kereta api ke Kyuu, dengan TL Railways mengendalikan separuh Spawn–The LoL. Paiz Shop dibuka
+      dalam talian pada Ogos 2024.
 
 - id: modern
   node: Modern
@@ -260,6 +458,25 @@
     TLIO is reborn as <strong>ISC (Internal Security Control)</strong> on 2 March 2026, and days
     later Faiz4224 publishes The LoL's first full website. The LoL continues to operate with full
     sovereignty, the Landen Accord, and an active egalitarian governance model.
+  ms:
+    node: Moden
+    node_date: 2025–2026
+    date: 2025–2026
+    year_html: 2025–<br>2026
+    title: Era Moden
+    home_title: Era Moden
+    subtitle: MEMBINA SEMULA DAN MENJENAMA SEMULA
+    badge: MEMBINA SEMULA
+    about_badge: 2025–2026
+    summary: >-
+      TLIO lahir semula sebagai Internal Security Control (ISC) pada 2 Mac 2026, dan The LoL
+      mendapat laman web penuh yang pertama. Negara ini mengekalkan kedaulatannya dan Perjanjian
+      Landen.
+    body: >-
+      TLIO lahir semula sebagai <strong>ISC (Internal Security Control)</strong> pada 2 Mac 2026, dan
+      beberapa hari kemudian Faiz4224 menerbitkan laman web penuh pertama The LoL. The LoL terus
+      beroperasi dengan kedaulatan penuh, Perjanjian Landen (Landen Accord), dan model pentadbiran
+      saksama yang aktif.
 
 - id: kawaiisho
   node: Kawaiisho
@@ -287,3 +504,27 @@
     resident lots for Neverland Town, after the town's mayor offered The LoL a new state of its own
     on 24 August. Skyxion Hills, a golf and leisure area, is being developed in Neverland Town by
     Star Kiss and The LoL.
+  ms:
+    node: Kawaiisho
+    node_date: OGO 2026–KINI
+    date: OGO 2026–KINI
+    year_html: OGO 2026–<br>KINI
+    title: Era Kawaiisho
+    home_title: Era Kawaiisho
+    subtitle: RUMAH BAHARU, NEGARA YANG SAMA
+    badge: ERA SEMASA
+    about_badge: ERA SEMASA
+    summary: >-
+      The LoL menetap di Kawaiisho pada Ogos 2026, memilih tapak untuk TL City dan pada 26 Ogos
+      menandatangani perjanjian pembangunan Neverland Town. Bab paling hebat masih ditulis.
+    body: >-
+      Pelayan yang menjadi rumah The LoL kini ialah <strong>Kawaiisho</strong> (kawaiisho.com),
+      dahulunya Skyxion, dan sebelum itu Neverland. (Kawaiisho menjadi nama komuniti ini sejak 12 Jun
+      2023, apabila kawaiiUNITY menjenama semula.) Pada <strong>Ogos 2026</strong> rakyat kembali
+      menyertai, memilih tapak untuk <strong>TL City</strong> pada 19 Ogos dan melancarkan laman web
+      baharu pada hari yang sama. Pada <strong>26 Ogos 2026</strong> The LoL, diwakili di luar negara
+      oleh Dyno, menandatangani <strong>Perjanjian Pembangunan Neverland Town</strong>
+      (NT/DEV/2026/001) untuk merancang sekurang-kurangnya 15 lot kediaman bagi Neverland Town,
+      selepas datuk bandar pekan itu menawarkan The LoL sebuah negeri baharu miliknya sendiri pada 24
+      Ogos. Skyxion Hills, kawasan golf dan riadah, sedang dibangunkan di Neverland Town oleh Star
+      Kiss dan The LoL.

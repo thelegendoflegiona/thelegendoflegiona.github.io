@@ -1,5 +1,6 @@
 # The three founders — used on the homepage and /about/.
 # `username` is the Minecraft name used to fetch the avatar head.
+# `ms:` = Bahasa Malaysia text for the /ms/ pages.
 - name: Faiz
   username: Faiz4224
   initial: F
@@ -7,6 +8,11 @@
   bio: >-
     Whose unwavering resolve and ingenuity laid the foundation of this great nation. Led The LoL
     through its golden era and rebuilt it stronger after the political crisis of 2023.
+  ms:
+    role: PRESIDEN PERTAMA // PEMIMPIN PENGASAS
+    bio: >-
+      Ketabahan dan kebijaksanaannya meletakkan asas negara ini. Memimpin The LoL melalui zaman
+      kegemilangannya dan membinanya semula dengan lebih kukuh selepas krisis politik 2023.
 - name: Imii
   username: NOmoreIMII
   initial: I
@@ -14,6 +20,11 @@
   bio: >-
     The visionary who proposed renaming the nation to "The Legend of Legiona." A pillar of strength
     whose dedication forged the bonds of unity that sustain Legiona to this day.
+  ms:
+    role: PENGASAS BERSAMA // PEMBINA WAWASAN
+    bio: >-
+      Pemilik wawasan yang mencadangkan nama negara ditukar kepada "The Legend of Legiona". Tonggak
+      kekuatan yang dedikasinya menjalin ikatan perpaduan yang mengekalkan Legiona hingga hari ini.
 - name: Dyno
   username: Dynozauv
   initial: D
@@ -21,3 +32,8 @@
   bio: >-
     Whose wisdom and determination illuminated the path toward the nation's glorious future from its
     earliest days as The Sus. A strategist at heart.
+  ms:
+    role: PENGASAS BERSAMA // AHLI STRATEGI
+    bio: >-
+      Kebijaksanaan dan kegigihannya menerangi jalan negara ke arah masa depan yang gemilang sejak
+      zaman awalnya sebagai The Sus. Seorang ahli strategi sejati.

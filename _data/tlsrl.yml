@@ -1,7 +1,8 @@
 # TLSRL stations as published by TL Railways
 # (https://faizzzlol.github.io/paizcorp/tlrailways/). `at` is the distance
 # from East Start in blocks. Visitors usually board at Spawn.
-- { code: EST, name: East Start,     kind: TERMINUS, at: "0" }
-- { code: MCK, name: Malacca,        kind: HUB,      at: "1,892" }
-- { code: VLY, name: The LoL Valley, kind: HUB,      at: "3,066" }
-- { code: SPN, name: Spawn,          kind: TERMINUS, at: "4,800+" }
+# `kind` is also a CSS class (terminus/hub); `ms.kind` is only the label.
+- { code: EST, name: East Start,     kind: TERMINUS, at: "0",      ms: { kind: TERMINAL } }
+- { code: MCK, name: Malacca,        kind: HUB,      at: "1,892",  ms: { kind: HAB } }
+- { code: VLY, name: The LoL Valley, kind: HUB,      at: "3,066",  ms: { kind: HAB } }
+- { code: SPN, name: Spawn,          kind: TERMINUS, at: "4,800+", ms: { kind: TERMINAL } }

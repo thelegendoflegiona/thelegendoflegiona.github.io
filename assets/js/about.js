@@ -40,7 +40,7 @@
 
         const shown = Math.max(active, 0);
         fill.style.width = ((active + 1) / total) * 100 + '%';
-        label.textContent = `CHAPTER ${pad(shown + 1)} / ${pad(total)}`;
+        label.textContent = `${window.LoL ? window.LoL.t('CHAPTER', 'BAB') : 'CHAPTER'} ${pad(shown + 1)} / ${pad(total)}`;
         nameEl.textContent = chapters[shown].dataset.chapterName || '';
         dots.forEach((d, i) => {
             d.classList.toggle('active', i === shown);

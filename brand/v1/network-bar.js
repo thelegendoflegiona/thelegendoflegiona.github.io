@@ -27,17 +27,30 @@ layout: null
 
    Footer strip: put <div data-lol-footer></div> where it should go.
    Or put <div data-lol-netbar></div> to choose where the bar goes.
+
+   Language: on a page with <html lang="ms"> the bar and strip are in
+   Bahasa Malaysia and link to the BM editions (navigation.yml `ms:`).
    ═══════════════════════════════════════════════════════════════ */
 (function () {
     'use strict';
 
     var HOME = '{{ site.url }}';
+    // ISO 639-1 code of the page ("ms" = Bahasa Malaysia); anything else is English.
+    var BM = (document.documentElement.getAttribute('lang') || '').slice(0, 2).toLowerCase() === 'ms';
     var SITES = [
         {%- for l in site.data.navigation.netbar %}
-        { id: {{ l.id | jsonify }}, label: {{ l.label | jsonify }}, url: {{ l.url | absolute_url | jsonify }}, match: {{ l.match | jsonify }} }{% unless forloop.last %},{% endunless %}
+        {%- assign bm = l.ms | default: l %}
+        { id: {{ l.id | jsonify }}, label: BM ? {{ bm.label | default: l.label | jsonify }} : {{ l.label | jsonify }}, url: BM ? {{ bm.url | default: l.url | absolute_url | jsonify }} : {{ l.url | absolute_url | jsonify }}, match: {{ l.match | jsonify }} }{% unless forloop.last %},{% endunless %}
         {%- endfor %}
     ];
-    var FOOTER_LINKS = [
+    var FOOTER_LINKS = BM ? [
+        { label: 'Kerajaan',          url: HOME + '/gov/ms/' },
+        { label: 'Arkib Perundangan', url: HOME + '/gov/systems/archives/' },
+        { label: 'Discord',           url: {{ site.discord | jsonify }} },
+        { label: 'Privasi',           url: HOME + '/legal/privacy/#ms' },
+        { label: 'Terma',             url: HOME + '/legal/terms/#ms' },
+        { label: 'Lapor',             url: HOME + '/legal/#lapor' }
+    ] : [
         { label: 'Government',    url: HOME + '/gov/' },
         { label: 'Legal Archive', url: HOME + '/gov/systems/archives/' },
         { label: 'Discord',       url: {{ site.discord | jsonify }} },
@@ -47,9 +60,13 @@ layout: null
     ];
     // One line every site shows under its footer (Malaysian law review, Dec 2026):
     // the network is roleplay, not a real government, and not Minecraft.
-    var NOTICE = 'A fictional nation in a Minecraft community. Not a real government; ' +
-        'not affiliated with the Government of Malaysia, Mojang or Microsoft. ' +
-        'In-game titles, documents and money have no real-world effect or value.';
+    var NOTICE = BM
+        ? 'Negara rekaan dalam sebuah komuniti Minecraft. Bukan kerajaan sebenar; ' +
+          'tiada kaitan dengan Kerajaan Malaysia, Mojang atau Microsoft. ' +
+          'Gelaran, dokumen dan wang dalam permainan tiada kesan atau nilai di dunia sebenar.'
+        : 'A fictional nation in a Minecraft community. Not a real government; ' +
+          'not affiliated with the Government of Malaysia, Mojang or Microsoft. ' +
+          'In-game titles, documents and money have no real-world effect or value.';
 
     var script = document.currentScript;
 
@@ -76,7 +93,7 @@ layout: null
         var active = currentSiteId();
         // A <div role="navigation">, not a <nav>: sites often style every <nav>
         // (position, padding, display), and those rules must not reach this bar.
-        var nav = el('div', { 'class': 'lol-netbar', role: 'navigation', 'aria-label': 'The Legend of Legiona network' });
+        var nav = el('div', { 'class': 'lol-netbar', role: 'navigation', 'aria-label': BM ? 'Rangkaian The Legend of Legiona' : 'The Legend of Legiona network' });
         if (script && script.hasAttribute('data-fixed')) {
             nav.setAttribute('data-fixed', '');
             document.documentElement.classList.add('lol-has-fixed-netbar');
@@ -105,7 +122,7 @@ layout: null
             'aria-haspopup': 'dialog', 'aria-keyshortcuts': 'Control+K Meta+K'
         });
         a.innerHTML = SEARCH_ICON; // fixed markup, no user data
-        a.appendChild(el('span', {}, 'Search'));
+        a.appendChild(el('span', {}, BM ? 'Cari' : 'Search'));
         return a;
     }
 
@@ -157,7 +174,8 @@ layout: null
         wrap.appendChild(el('span', {}, '\u00A9 ' + new Date().getFullYear() + ' The Legend of Legiona'));
         var notice = el('p', { 'class': 'lol-footer-strip-notice' });
         notice.appendChild(document.createTextNode(NOTICE + ' '));
-        notice.appendChild(el('a', { href: HOME + '/legal/' }, 'Legal & Safety'));
+        notice.appendChild(BM ? el('a', { href: HOME + '/legal/#penafian' }, 'Undang-undang & Keselamatan')
+                              : el('a', { href: HOME + '/legal/' }, 'Legal & Safety'));
         wrap.appendChild(notice);
         return wrap;
     }

@@ -1,0 +1,4 @@
+{%- comment -%} English date text → Bahasa Malaysia month names. Usage: {% include ms-date.html d="24 Dec 2021" %} {%- endcomment -%}
+{%- assign _d = include.d -%}
+{%- for m in site.data.i18n.ms_months %}{% assign _d = _d | replace: m[0], m[1] %}{% endfor -%}
+{{ _d }}
