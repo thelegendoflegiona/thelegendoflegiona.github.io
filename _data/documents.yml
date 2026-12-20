@@ -4,7 +4,8 @@
 #  ISC search and other pages should read links from here
 #  instead of keeping their own lists of Drive IDs.
 #
-#  doc:      the consolidated edition (Google Doc, 19 Dec 2026),
+#  doc:      the consolidated edition (Google Doc, 19 Dec 2026;
+#            ISC records added/revised 20 Dec 2026),
 #            in "The Legend of Legiona — National Records" in Drive
 #  original: the original signed file (PDF/DOCX), kept unchanged
 #  Master copy of this list: the "00 Document Register" Google Sheet.
@@ -97,8 +98,35 @@
   issuer: ISC / TLIO
   date: 2023-11-08
   status: Historical
-  doc: 1hD8OB7sJ-wx6Cu3gggXaCrwhjJ1SBOhu3K68bS3wQ6k
+  doc: 1yKycmSFj2Wfx_JJxAMoyXzgKDs9o3twvqL3O6ZGVT6w
   original: 13Vh0GT8TQECPdc80TUfAY7e5NtC7BYVP
+- ref: ISC-2023-0002
+  former_ref: null
+  title: "Case File: Thefts inside The LoL, December 2023"
+  type: Case File
+  issuer: TLIO
+  date: 2023-12-24
+  status: Closed
+  doc: 1O8CCnIvqe7PG1Dqxga4o4OtF-GWf58j7engm8gCXNtI
+  original: null
+- ref: ISC-2023-0003
+  former_ref: null
+  title: "Declassified Report: PPTL Operations, 10–15 May 2023"
+  type: Declassified Report
+  issuer: PPTL (forerunner of TLIO and ISC)
+  date: 2023-05-15
+  status: Declassified
+  doc: 1pjzazNpbiNwAmRNjwkkZCPiRg3mdpgvz3spn99V3f88
+  original: null
+- ref: ISC-2026-0001
+  former_ref: null
+  title: "Notice of Reconstitution: TLIO becomes the Internal Security Control"
+  type: Notice
+  issuer: Internal Security Control
+  date: 2026-03-02
+  status: In force
+  doc: 1jnfMHUQhTyX-gATUtbZ4IpmYOy-KdOtPF8-fD8zwrls
+  original: null
 - ref: NT/DEV/2026/001
   former_ref: null
   title: Neverland bilateral agreement (Malay)
