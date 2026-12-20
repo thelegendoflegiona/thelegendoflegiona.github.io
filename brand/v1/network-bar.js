@@ -20,6 +20,11 @@ layout: null
                       .lol-has-fixed-netbar to <html>, which pads <body>)
      data-site="gov"  force which site is highlighted (normally automatic)
 
+   Search: the bar ends with a Search link. It opens network-wide search
+   (/brand/v1/search.js, loaded only when first used) as a dialog; Ctrl+K
+   or ⌘K opens it too. Without JavaScript it goes to /search/. Add
+   data-lol-search to any other link or button to make it open search.
+
    Footer strip: put <div data-lol-footer></div> where it should go.
    Or put <div data-lol-netbar></div> to choose where the bar goes.
    ═══════════════════════════════════════════════════════════════ */
@@ -88,7 +93,52 @@ layout: null
             ul.appendChild(li);
         }
         nav.appendChild(ul);
+        nav.appendChild(buildSearchLink());
         return nav;
+    }
+
+    // ── Search: a real link to /search/, upgraded to a dialog ──
+    var SEARCH_ICON = '<svg aria-hidden="true" focusable="false" width="13" height="13" viewBox="0 0 16 16"><circle cx="6.5" cy="6.5" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.4 10.4 15 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+    function buildSearchLink() {
+        var a = el('a', {
+            'class': 'lol-netbar-search', href: HOME + '/search/', 'data-lol-search': '',
+            'aria-haspopup': 'dialog', 'aria-keyshortcuts': 'Control+K Meta+K'
+        });
+        a.innerHTML = SEARCH_ICON; // fixed markup, no user data
+        a.appendChild(el('span', {}, 'Search'));
+        return a;
+    }
+
+    var searchLoading = false;
+    function openSearch(trigger) {
+        if (window.LoLSearch) { window.LoLSearch.open({ returnFocus: trigger }); return; }
+        if (searchLoading) return;
+        searchLoading = true;
+        var s = document.createElement('script');
+        s.src = HOME + '/brand/v1/search.js';
+        s.onload = function () {
+            searchLoading = false;
+            if (window.LoLSearch) window.LoLSearch.open({ returnFocus: trigger });
+        };
+        s.onerror = function () { searchLoading = false; location.assign(HOME + '/search/'); };
+        document.head.appendChild(s);
+    }
+
+    function bindSearch() {
+        if (window.__lolSearchBound) return;
+        window.__lolSearchBound = true;
+        document.addEventListener('click', function (e) {
+            var t = e.target.closest && e.target.closest('[data-lol-search]');
+            if (!t || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+            e.preventDefault();
+            openSearch(t);
+        });
+        document.addEventListener('keydown', function (e) {
+            if ((e.ctrlKey || e.metaKey) && !e.altKey && !e.shiftKey && (e.key === 'k' || e.key === 'K')) {
+                e.preventDefault();
+                openSearch(document.activeElement);
+            }
+        });
     }
 
     function buildFooter() {
@@ -129,6 +179,7 @@ layout: null
 
     // Draw the bar now if <body> exists (script placed at the top of body),
     // otherwise as soon as the document is parsed.
+    bindSearch();
     if (document.body) drawBar();
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', function () { drawBar(); drawFooters(); });

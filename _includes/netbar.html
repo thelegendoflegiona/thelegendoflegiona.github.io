@@ -6,4 +6,6 @@
         <a href="{{ l.url }}"{% if l.id == current_site %} class="nb-active" aria-current="true"{% endif %}{% if ext == "http" %} rel="noopener"{% endif %}>{{ l.label }}</a>
         {%- endfor %}
     </div>
+    {%- comment -%} Opens network search (/brand/v1/search.js); plain link to /search/ without JS. {%- endcomment %}
+    <a class="nb-search" href="/search/" data-lol-search aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K">{% include search-icon.svg %}<span>Search</span></a>
 </nav>

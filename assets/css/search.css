@@ -1,0 +1,25 @@
+/* /search/ — full results page. Result cards are styled by /brand/v1/search.js. */
+.search-wrap { max-width: 820px; margin: 0 auto; }
+.search-form label {
+    display: block; margin-bottom: 8px;
+    font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold-light);
+}
+.search-row { display: flex; gap: 8px; }
+.search-row input {
+    flex: 1; min-width: 0; padding: 14px 16px; font: inherit; font-size: 1.05rem;
+    color: #fff; background: #08080d; border: 1px solid rgba(255,255,255,0.22); border-radius: var(--radius);
+}
+.search-row input::placeholder { color: rgba(255,255,255,0.6); }
+.search-row input:focus { outline: 2px solid var(--gold-light); outline-offset: 1px; border-color: var(--gold-light); }
+.search-row button {
+    flex: none; min-height: 44px; padding: 0 22px; cursor: pointer;
+    font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--ink, #0b0b0b); background: var(--gold-light); border: 1px solid var(--gold-light); border-radius: var(--radius);
+}
+.search-row button:hover { filter: brightness(1.1); }
+.search-status { margin-top: 18px; color: rgba(255,255,255,0.78); }
+.search-status a { color: var(--gold-light); }
+.page-search kbd {
+    font-family: var(--font-mono); font-size: 0.8em; padding: 1px 6px;
+    border: 1px solid rgba(255,255,255,0.3); border-radius: 3px; background: rgba(255,255,255,0.05);
+}

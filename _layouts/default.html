@@ -20,6 +20,8 @@
     <!-- Network-wide analytics + announcement banner (shared with /gov/ and /isc/) -->
     <script type="module" src="/gov/assets/js/stats.js"></script>
     <script src="/assets/js/core.js?v={{ v }}" defer></script>
+    <!-- Network search (Ctrl+K, the Search links, /search/) -->
+    <script src="/brand/v1/search.js?v={{ v }}" defer></script>
     {%- for s in page.scripts %}
     <script src="/assets/js/{{ s }}.js?v={{ v }}" defer></script>
     {%- endfor %}

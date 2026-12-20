@@ -63,6 +63,29 @@ main/assets/images/logo.png  legacy copy for sites that hotlink the old path
 Pages pick their extra CSS/JS in front matter: `styles: [home]`, `scripts: [home]`.
 CSS/JS URLs get `?v=<build time>` so visitors never see a stale cached file.
 
+## Network search
+
+Every LoL site has a **Search** link at the end of the network bar (and
+Ctrl+K / ⌘K). It searches all sites — this one, `/gov/`, `/isc/`,
+`/gallery/`, TL Railways, Paiz Corp — plus every document in
+`_data/documents.yml`.
+
+```
+brand/v1/search.js             the search dialog + ranking (loaded on first use)
+search/index.html              full results page, /search/?q=… (also the no-JS fallback)
+data/search.json               the index — GENERATED, don't edit by hand
+tools/build_search_index.py    builds the index by crawling the live sites
+.github/workflows/search-index.yml   runs it hourly, after each Pages build, and on demand
+```
+
+New pages in **any** repo are indexed automatically within the hour, as long
+as some page links to them (or they're in `sitemap.xml`). Pages with
+`<meta name="robots" content="noindex">` (admin, login, ISC intel, 404) are
+never indexed; add `data-nosearch` to an element to leave just that part
+out. To refresh now: Actions tab → **Search index** → *Run workflow*.
+Pages in Bahasa Melayu (`<html lang="ms">`) get a **BM** tag in results, and
+the search box speaks BM on BM pages.
+
 ## Preview locally (optional)
 
 ```bash
