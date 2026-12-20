@@ -34,11 +34,14 @@ currency:
   name: The LoL Dollar
   symbol: TL$
   law: THELOLGOV-2026-0006
+  first_recognised: 2023-12-27        # TL News list of recognised currencies
 id_number_format: THELOL-YYYY-#####   # National Identification System Ordinance, THELOLGOV-2026-0005
 discord: https://discord.gg/TB4T8qwN4R
 tlsrl:
   name: TLSRL
   operator: TL Railways (Paiz® Corp)
+  official_names: [East West Railway Line, The LoL – Spawn Railway Line]   # TL News, 2 Feb 2024
+  first_built: 2024-01-05 to 2024-02-20   # opened to the public 26 Feb 2024 (3 tunnels, 9 bridges then)
   network_established: 2023
   route: East Start to Spawn
   # Confirmed by the President, 20 Dec 2026. Pages show BOTH figures:
