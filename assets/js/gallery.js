@@ -101,7 +101,7 @@ function renderGallery(){
                 const safeTitle = (photo.src||'').split('/').pop();
                 card.innerHTML = `
                     <img src="${photo.src}" alt="${photo.title||''}" loading="lazy"
-                        onerror="var c=this.closest('.photo-card');c.classList.add('ph-card');c.innerHTML='<div class=phi>🖼</div><span>NOT FOUND<br><small style=opacity:.5>${safeTitle}</small></span>';">
+                        onerror="var c=this.closest('.photo-card');c.classList.add('ph-card');c.setAttribute('aria-label','Image unavailable ${safeTitle}');c.innerHTML='<div class=phi aria-hidden=true>🖼</div><span>Image unavailable<br><small>${safeTitle}</small></span>';">
                     <div class="card-ov">
                         <div class="ov-title">${photo.title||''}</div>
                         <div class="ov-meta">${photo.date||''}${photo.by?' · '+photo.by:''}</div>

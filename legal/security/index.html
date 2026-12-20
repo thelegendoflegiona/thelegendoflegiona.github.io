@@ -1,0 +1,158 @@
+---
+title: Security & Vulnerability Disclosure
+description: How to report a security problem on The Legend of Legiona's websites, what we do with your report and the rules for good-faith testing. Follows ISO/IEC 29147 and ISO/IEC 30111. Dasar pendedahan kelemahan dalam Bahasa Malaysia dan English.
+slug_class: legal
+styles: [legal]
+---
+{%- assign c = site.legal -%}
+        <header class="page-header">
+            <div class="ph-inner">
+                <div class="ph-eyebrow">LEGAL // SECURITY · KESELAMATAN</div>
+                <h1>Security &amp; <em>disclosure.</em></h1>
+                <p class="ph-lead">Found a security hole in one of our sites? Tell us privately and we will fix it. This policy says how to report, what we promise in return and how to test without hurting anyone. It follows ISO/IEC 29147 (vulnerability disclosure) and ISO/IEC 30111 (vulnerability handling).</p>
+                <p class="legal-meta" style="margin-top:1.4rem;">Effective <time datetime="{{ c.security_updated | date: '%Y-%m-%d' }}">{{ c.security_updated | date: "%-d %B %Y" }}</time> · Version {{ c.security_version }} · Machine-readable contact: <a href="/.well-known/security.txt">/.well-known/security.txt</a></p>
+                <nav class="legal-lang" aria-label="Language">
+                    <a href="#en" lang="en">English</a>
+                    <a href="#ms" lang="ms">Bahasa Malaysia</a>
+                </nav>
+            </div>
+        </header>
+
+        <div class="legal-wrap">
+            <aside class="legal-toc" aria-labelledby="toc-h">
+                <h2 id="toc-h">Contents</h2>
+                <ol>
+                    <li><a href="#en-report">1. How to report</a></li>
+                    <li><a href="#en-scope">2. What is in scope</a></li>
+                    <li><a href="#en-rules">3. Rules for testing</a></li>
+                    <li><a href="#en-promise">4. What we promise</a></li>
+                    <li><a href="#en-handling">5. How we handle a report</a></li>
+                    <li><a href="#en-breach">6. If personal data is exposed</a></li>
+                    <li><a href="#en-law">7. The law</a></li>
+                    <li><a href="#ms" lang="ms">Bahasa Malaysia ↓</a></li>
+                </ol>
+            </aside>
+
+            <div class="legal-body">
+<!-- ═══════════════════════════ ENGLISH ═══════════════════════════ -->
+<section id="en" lang="en">
+    <div class="legal-callout">
+        <p><strong>Short version:</strong> e-mail <a href="mailto:{{ c.email }}?subject=Security%20report">{{ c.email }}</a> with the subject "Security report". Do not post the problem in public chats until we have fixed it. Only test with your own account, never touch other people's data, and stop as soon as you have shown the problem.</p>
+    </div>
+
+    <h2 id="en-report">1. How to report</h2>
+    <ul>
+        <li><strong>E-mail</strong> <a href="mailto:{{ c.email }}?subject=Security%20report">{{ c.email }}</a>, subject "Security report". This is the preferred channel.</li>
+        <li><strong>Discord:</strong> if e-mail is not possible, send a <em>private</em> message to a Government administrator on the <a href="{{ site.discord }}" rel="noopener">The LoL Discord</a> and say you have a security report. Do not paste the details in a public channel.</li>
+    </ul>
+    <p>Please include:</p>
+    <ul>
+        <li>the page or address affected (for example <code>/gov/systems/citizenship/apply.html</code>);</li>
+        <li>what an attacker could do, step by step, so we can repeat it;</li>
+        <li>screenshots or a short video if they help, with other people's personal data blurred out;</li>
+        <li>how you would like to be credited, if at all (your in-game name is enough).</li>
+    </ul>
+    <p>You can write in English or Bahasa Malaysia.</p>
+
+    <h2 id="en-scope">2. What is in scope</h2>
+    <h3 id="en-in-scope">In scope</h3>
+    <ul>
+        <li><code>thelegendoflegiona.github.io</code>, including <code>/gov/</code>, <code>/isc/</code>, <code>/gallery/</code> and <code>/legal/</code></li>
+        <li><code>faizzzlol.github.io/paizcorp/</code> (Paiz™ Corp, Paiz Shop, Paiz Chicken, pAIz)</li>
+        <li>How these sites use our Firebase project (sign-in, Firestore security rules) and our order relay</li>
+        <li>The source code in our public GitHub repositories</li>
+    </ul>
+    <h3 id="en-out-scope">Out of scope</h3>
+    <ul>
+        <li>The Minecraft servers we play on (Kawaiisho, Skyxion) and Discord itself</li>
+        <li>Google, Firebase, GitHub, Discord, Formspree, Cloudflare and other services we use: report those to the company that runs them</li>
+        <li>Denial-of-service, spam, or anything that needs many automated requests</li>
+        <li>Tricking our members (phishing, social engineering) or getting into their accounts</li>
+        <li>Headers GitHub Pages does not let us set, and the public Firebase web key (it is meant to be public; our security rules do the protecting)</li>
+    </ul>
+
+    <h2 id="en-rules">3. Rules for testing</h2>
+    <ul>
+        <li>Use only your own account, or test accounts you made yourself.</li>
+        <li>Never read, change or delete another person's data. If you see someone else's personal data by accident, stop, do not save or share it, and tell us what you saw.</li>
+        <li>Do the least you need to show the problem. No backdoors, no lasting changes, no attempts to move deeper once you are in.</li>
+        <li>Do not slow the sites down or fill them with junk.</li>
+        <li>Keep the details private until we have fixed the problem, or 90 days after your report, whichever comes first. If we need longer, we will explain why and agree a date with you.</li>
+        <li>No money is involved: we are a volunteer community and do not pay bug bounties. We will thank you publicly if you want.</li>
+    </ul>
+
+    <h2 id="en-promise">4. What we promise</h2>
+    <ul>
+        <li>We reply to say we got your report within <strong>7 days</strong>.</li>
+        <li>We tell you whether we can repeat the problem, and what we plan to do, within <strong>21 days</strong>.</li>
+        <li>We aim to fix confirmed problems within <strong>90 days</strong>, and much faster when personal data is at risk.</li>
+        <li>We tell you when it is fixed, and credit you in the change notes if you wish.</li>
+        <li>If you follow this policy in good faith, we will treat your work as helpful research. We will not complain about you to anyone, and we will say so if anyone asks.</li>
+    </ul>
+
+    <h2 id="en-handling">5. How we handle a report</h2>
+    <p>We follow the steps in ISO/IEC 30111:</p>
+    <ol>
+        <li><strong>Receive</strong>: log the report privately and reply.</li>
+        <li><strong>Check</strong>: repeat the problem and decide how serious it is: high if personal data or admin access is at risk, medium if a page can be changed or misused, low for everything else.</li>
+        <li><strong>Fix</strong>: change the code or security rules, and test the fix.</li>
+        <li><strong>Release</strong>: publish the fix, then tell the reporter.</li>
+        <li><strong>Learn</strong>: note what went wrong, so the same mistake is not made again.</li>
+    </ol>
+
+    <h2 id="en-breach">6. If personal data is exposed</h2>
+    <p>If a problem has exposed personal data, we treat it as a data breach under the Personal Data Protection Act 2010. Where the law requires it, we notify the Personal Data Protection Commissioner within 72 hours of finding out, and tell the people affected without unnecessary delay. Our <a href="/legal/privacy/#en-safe">Privacy Notice</a> explains this further.</p>
+
+    <h2 id="en-law">7. The law</h2>
+    <p>This policy cannot give permission that only the law or another company can give. It covers our own sites only. It does not authorise you to break Malaysian law, such as the Computer Crimes Act 1997, or the terms of the services we use. If you are unsure whether something is allowed, ask us first.</p>
+</section>
+
+<!-- ═══════════════════════════ BAHASA MALAYSIA ═══════════════════════════ -->
+<section id="ms" lang="ms">
+    <p class="legal-meta">Versi Bahasa Malaysia · Berkuat kuasa <time datetime="{{ c.security_updated | date: '%Y-%m-%d' }}">{{ c.security_updated | date: "%-d/%-m/%Y" }}</time> · Versi {{ c.security_version }}</p>
+    <div class="legal-callout">
+        <p><strong>Ringkasnya:</strong> hantar e-mel ke <a href="mailto:{{ c.email }}?subject=Laporan%20keselamatan">{{ c.email }}</a> dengan subjek "Laporan keselamatan". Jangan siarkan masalah itu dalam sembang awam sehingga kami membaikinya. Uji dengan akaun anda sendiri sahaja, jangan sentuh data orang lain, dan berhenti sebaik sahaja masalah itu terbukti.</p>
+    </div>
+
+    <h2 id="ms-report">1. Cara melapor</h2>
+    <ul>
+        <li><strong>E-mel</strong> <a href="mailto:{{ c.email }}?subject=Laporan%20keselamatan">{{ c.email }}</a>, subjek "Laporan keselamatan". Ini saluran yang diutamakan.</li>
+        <li><strong>Discord:</strong> jika e-mel tidak dapat digunakan, hantar mesej <em>peribadi</em> kepada pentadbir Kerajaan di <a href="{{ site.discord }}" rel="noopener">Discord The LoL</a> dan nyatakan anda ada laporan keselamatan. Jangan tampal butirannya dalam saluran awam.</li>
+    </ul>
+    <p>Sila sertakan halaman atau alamat yang terjejas, langkah demi langkah apa yang boleh dilakukan oleh penyerang, tangkapan skrin jika membantu (kaburkan data peribadi orang lain), dan cara anda mahu dikreditkan, jika mahu (nama dalam permainan sudah memadai).</p>
+
+    <h2 id="ms-scope">2. Skop</h2>
+    <p><strong>Dalam skop:</strong> <code>thelegendoflegiona.github.io</code> (termasuk <code>/gov/</code>, <code>/isc/</code>, <code>/gallery/</code>, <code>/legal/</code>), <code>faizzzlol.github.io/paizcorp/</code>, cara laman ini menggunakan projek Firebase kami (log masuk, peraturan keselamatan Firestore) dan geganti pesanan kami, serta kod sumber dalam repositori GitHub awam kami.</p>
+    <p><strong>Luar skop:</strong> pelayan Minecraft (Kawaiisho, Skyxion) dan Discord; perkhidmatan pihak ketiga seperti Google, Firebase, GitHub, Discord, Formspree dan Cloudflare (laporkan kepada syarikat berkenaan); serangan penafian perkhidmatan, spam atau permintaan automatik yang banyak; menipu ahli kami (pancingan data, kejuruteraan sosial); pengepala yang tidak boleh ditetapkan di GitHub Pages; dan kunci web Firebase awam (memang awam; peraturan keselamatan kami yang melindungi data).</p>
+
+    <h2 id="ms-rules">3. Peraturan ujian</h2>
+    <ul>
+        <li>Gunakan akaun anda sendiri, atau akaun ujian yang anda cipta sendiri, sahaja.</li>
+        <li>Jangan baca, ubah atau padam data orang lain. Jika anda terlihat data peribadi orang lain secara tidak sengaja, berhenti, jangan simpan atau kongsi, dan beritahu kami apa yang anda lihat.</li>
+        <li>Buat setakat yang perlu untuk membuktikan masalah. Tiada pintu belakang, tiada perubahan kekal.</li>
+        <li>Jangan perlahankan laman atau isikan dengan sampah.</li>
+        <li>Rahsiakan butiran sehingga kami membaikinya, atau 90 hari selepas laporan anda, yang mana lebih awal. Jika kami perlukan masa lebih, kami akan jelaskan dan bersetuju tentang tarikh dengan anda.</li>
+        <li>Tiada bayaran: kami komuniti sukarela dan tidak membayar ganjaran pepijat. Kami akan berterima kasih secara terbuka jika anda mahu.</li>
+    </ul>
+
+    <h2 id="ms-promise">4. Janji kami</h2>
+    <ul>
+        <li>Kami mengesahkan penerimaan laporan dalam <strong>7 hari</strong>.</li>
+        <li>Kami memaklumkan sama ada masalah dapat diulang, dan pelan kami, dalam <strong>21 hari</strong>.</li>
+        <li>Kami menyasarkan pembaikan dalam <strong>90 hari</strong>, dan lebih cepat jika data peribadi berisiko.</li>
+        <li>Kami memaklumkan anda apabila selesai dan mengkreditkan anda jika anda mahu.</li>
+        <li>Jika anda mengikut dasar ini dengan niat baik, kami menganggap kerja anda sebagai penyelidikan yang membantu. Kami tidak akan membuat aduan tentang anda kepada sesiapa, dan akan menyatakannya jika ditanya.</li>
+    </ul>
+
+    <h2 id="ms-handling">5. Cara kami mengendalikan laporan</h2>
+    <p>Mengikut ISO/IEC 30111: <strong>terima</strong> (rekod secara peribadi dan balas), <strong>semak</strong> (ulang masalah dan nilai tahapnya: tinggi jika data peribadi atau akses pentadbir berisiko), <strong>baiki</strong> (ubah kod atau peraturan keselamatan dan uji), <strong>terbit</strong> (siarkan pembaikan dan maklumkan pelapor), dan <strong>belajar</strong> (catat punca supaya tidak berulang).</p>
+
+    <h2 id="ms-breach">6. Jika data peribadi terdedah</h2>
+    <p>Jika sesuatu masalah telah mendedahkan data peribadi, kami menganggapnya sebagai pelanggaran data di bawah Akta Perlindungan Data Peribadi 2010. Jika undang-undang memerlukan, kami memaklumkan Pesuruhjaya Perlindungan Data Peribadi dalam masa 72 jam selepas mengetahuinya, dan memaklumkan individu yang terjejas tanpa kelewatan yang tidak wajar. Lihat <a href="/legal/privacy/#ms-safe">Notis Privasi</a> kami.</p>
+
+    <h2 id="ms-law">7. Undang-undang</h2>
+    <p>Dasar ini tidak boleh memberi kebenaran yang hanya boleh diberi oleh undang-undang atau syarikat lain. Ia meliputi laman kami sendiri sahaja dan tidak membenarkan anda melanggar undang-undang Malaysia, seperti Akta Jenayah Komputer 1997, atau terma perkhidmatan yang kami gunakan. Jika ragu-ragu, tanya kami dahulu.</p>
+    <p>Versi English dan Bahasa Malaysia membawa maksud yang sama.</p>
+</section>
+            </div>
+        </div>

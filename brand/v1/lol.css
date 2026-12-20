@@ -42,8 +42,8 @@
 
     /* Text */
     --lol-text:          #f5f2eb;
-    --lol-text-dim:      rgba(255,255,255,0.55);
-    --lol-text-muted:    rgba(255,255,255,0.38);
+    --lol-text-dim:      rgba(255,255,255,0.68);
+    --lol-text-muted:    rgba(255,255,255,0.6);
 
     /* Lines */
     --lol-border:        rgba(255,255,255,0.07);
@@ -175,14 +175,14 @@
     color: inherit; text-decoration: none; transition: border-color 0.25s, transform 0.25s;
 }
 a.lol-card:hover { border-color: var(--lol-accent-border); transform: translateY(-2px); }
-.lol-card-tag { font-family: var(--lol-font-mono); font-size: 0.56rem; letter-spacing: 2px; color: var(--lol-accent); text-transform: uppercase; margin-bottom: var(--lol-space-3); }
+.lol-card-tag { font-family: var(--lol-font-mono); font-size: 0.6rem; letter-spacing: 2px; color: var(--lol-accent); text-transform: uppercase; margin-bottom: var(--lol-space-3); }
 .lol-card-title { font-family: var(--lol-font-display); font-size: var(--lol-text-lg); font-weight: 700; color: #fff; margin-bottom: var(--lol-space-2); }
 .lol-card-body { color: var(--lol-text-dim); font-size: 0.92rem; line-height: 1.75; font-weight: 300; }
 
 /* Badge */
 .lol-badge {
     display: inline-block; padding: 3px 10px; border: 1px solid var(--lol-accent-border);
-    font-family: var(--lol-font-mono); font-size: 0.54rem; letter-spacing: 2px; text-transform: uppercase;
+    font-family: var(--lol-font-mono); font-size: 0.6rem; letter-spacing: 2px; text-transform: uppercase;
     color: var(--lol-accent);
 }
 
@@ -212,8 +212,8 @@ a.lol-card:hover { border-color: var(--lol-accent-border); transform: translateY
 .lol-netbar a {
     margin: 0; line-height: normal; font-family: var(--lol-font-mono); font-weight: 400; background: none; border-top: 0; border-bottom: 0; border-left: 0; height: auto;
     display: flex; align-items: center; padding: 0 12px;
-    font-size: 0.56rem; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none;
-    color: rgba(255,255,255,0.45);
+    font-size: 0.62rem; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none;
+    color: rgba(255,255,255,0.62);
     border-right: 1px solid rgba(255,255,255,0.05);
     transition: color 0.2s, background 0.2s;
 }
@@ -226,18 +226,18 @@ a.lol-card:hover { border-color: var(--lol-accent-border); transform: translateY
 .lol-footer-strip {
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px;
     padding: 18px 5%; background: var(--lol-black); border-top: 1px solid rgba(200,150,42,0.14);
-    font-family: var(--lol-font-mono); font-size: 0.58rem; letter-spacing: 1.5px; text-transform: uppercase;
-    color: rgba(255,255,255,0.4);
+    font-family: var(--lol-font-mono); font-size: 0.64rem; letter-spacing: 1.5px; text-transform: uppercase;
+    color: rgba(255,255,255,0.68);
 }
 .lol-footer-strip-id { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,0.65); }
 .lol-footer-strip-id img { width: 22px; height: 22px; }
 .lol-footer-strip-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
-.lol-footer-strip a { color: rgba(255,255,255,0.5); text-decoration: none; }
+.lol-footer-strip a { color: rgba(255,255,255,0.72); text-decoration: none; }
 .lol-footer-strip a:hover { color: var(--lol-gold-light); }
 .lol-footer-strip-notice {
     flex-basis: 100%; margin: 0; padding: 10px 0 0; border-top: 1px solid rgba(255,255,255,0.05);
-    font-family: var(--lol-font-mono); font-size: 0.56rem; letter-spacing: 0.5px; line-height: 1.7;
-    text-transform: none; color: rgba(255,255,255,0.38);
+    font-family: var(--lol-font-mono); font-size: 0.7rem; letter-spacing: 0.3px; line-height: 1.7;
+    text-transform: none; color: rgba(255,255,255,0.68);
 }
 .lol-footer-strip-notice a { text-decoration: underline; text-underline-offset: 2px; }
 

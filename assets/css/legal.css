@@ -5,7 +5,7 @@
    ═══════════════════════════════════════════════════════════════ */
 .legal-wrap { max-width: var(--page-max); margin: 0 auto; padding: 3.5rem 5% 5rem; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 3.5rem; align-items: start; }
 .legal-toc { position: sticky; top: calc(var(--nav-h) + 24px); font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.2px; text-transform: uppercase; }
-.legal-toc h2 { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 2.5px; color: var(--emerald); font-weight: 400; margin-bottom: 1rem; }
+.legal-toc h2 { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 2.5px; color: var(--emerald); font-weight: 400; margin-bottom: 1rem; }
 .legal-toc ol { list-style: none; display: grid; gap: 0.15rem; border-left: 1px solid var(--border-light); }
 .legal-toc a { display: block; padding: 0.35rem 0 0.35rem 1rem; color: var(--text-muted); text-decoration: none; line-height: 1.5; margin-left: -1px; border-left: 1px solid transparent; }
 .legal-toc a:hover, .legal-toc a:focus-visible { color: var(--gold-light); border-left-color: var(--gold); }
@@ -41,7 +41,7 @@
 .legal-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 1.4rem 0; }
 .legal-card { display: block; padding: 1.3rem 1.3rem 1.2rem; border: 1px solid var(--border-light); border-radius: var(--radius-lg); background: var(--charcoal2); text-decoration: none; transition: border-color 0.2s, transform 0.2s; }
 .legal-card:hover, .legal-card:focus-visible { border-color: var(--gold); transform: translateY(-2px); }
-.legal-card .k { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 2px; text-transform: uppercase; color: var(--emerald); }
+.legal-card .k { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 2px; text-transform: uppercase; color: var(--emerald); }
 .legal-card .t { display: block; font-family: var(--font-display); font-size: 1.15rem; color: #fff; margin: 0.35rem 0 0.4rem; }
 .legal-card .d { display: block; font-size: 0.86rem; color: var(--text-dim); font-weight: 300; line-height: 1.6; }
 

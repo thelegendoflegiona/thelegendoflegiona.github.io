@@ -10,7 +10,7 @@ styles: [legal]
                 <div class="ph-eyebrow">LEGAL // PRIVACY NOTICE · NOTIS PRIVASI</div>
                 <h1>Privacy <em>Notice.</em></h1>
                 <p class="ph-lead">What personal data our websites collect, why, who sees it, and how to see, fix or delete yours. Written for the Personal Data Protection Act 2010 (Malaysia), in English and Bahasa Malaysia.</p>
-                <p class="legal-meta" style="margin-top:1.4rem;">Effective {{ c.updated | date: "%-d %B %Y" }} · Version {{ c.privacy_version }}</p>
+                <p class="legal-meta" style="margin-top:1.4rem;">Effective <time datetime="{{ c.updated | date: '%Y-%m-%d' }}">{{ c.updated | date: "%-d %B %Y" }}</time> · Version {{ c.privacy_version }}</p>
                 <nav class="legal-lang" aria-label="Language">
                     <a href="#en" lang="en">English</a>
                     <a href="#ms" lang="ms">Bahasa Malaysia</a>
@@ -152,7 +152,7 @@ styles: [legal]
 <!-- ═══════════════════════ BAHASA MALAYSIA ════════════════════════ -->
 <section id="ms" lang="ms">
     <h2>Notis Privasi</h2>
-    <p class="legal-meta">Versi Bahasa Malaysia · Berkuat kuasa {{ c.updated | date: "%-d/%-m/%Y" }} · Versi {{ c.privacy_version }}</p>
+    <p class="legal-meta">Versi Bahasa Malaysia · Berkuat kuasa <time datetime="{{ c.updated | date: '%Y-%m-%d' }}">{{ c.updated | date: "%-d/%-m/%Y" }}</time> · Versi {{ c.privacy_version }}</p>
 
     <div class="legal-callout">
         <p><strong>Ringkasnya:</strong> kami mengumpul data sesedikit mungkin. Kebanyakan pelawat tidak memberi kami apa-apa; kami hanya mengira jumlah lawatan halaman. Jika anda memohon kewarganegaraan, membuat pesanan di kedai Paiz Corp atau log masuk, kami menyimpan nama pengguna Minecraft anda dan maklumat hubungan yang anda berikan (nama pengguna Discord atau nombor WhatsApp) supaya kami boleh menghubungi anda. Kami tidak sekali-kali menjual data, tidak meminta nama sebenar, nombor IC, alamat atau sekolah anda, dan anda boleh meminta kami menunjukkan, membetulkan atau memadam data anda pada bila-bila masa.</p>

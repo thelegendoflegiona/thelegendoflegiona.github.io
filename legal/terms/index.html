@@ -10,7 +10,7 @@ styles: [legal]
                 <div class="ph-eyebrow">LEGAL // TERMS OF USE · TERMA PENGGUNAAN</div>
                 <h1>Terms of Use &amp;<br><em>Community Rules.</em></h1>
                 <p class="ph-lead">The ground rules for our websites and community: what The LoL is (and is not), what you may post, and how we handle reports. In English and Bahasa Malaysia.</p>
-                <p class="legal-meta" style="margin-top:1.4rem;">Effective {{ c.updated | date: "%-d %B %Y" }} · Version {{ c.terms_version }}</p>
+                <p class="legal-meta" style="margin-top:1.4rem;">Effective <time datetime="{{ c.updated | date: '%Y-%m-%d' }}">{{ c.updated | date: "%-d %B %Y" }}</time> · Version {{ c.terms_version }}</p>
                 <nav class="legal-lang" aria-label="Language">
                     <a href="#en" lang="en">English</a>
                     <a href="#ms" lang="ms">Bahasa Malaysia</a>
@@ -99,7 +99,7 @@ styles: [legal]
 <!-- ═══════════════════════ BAHASA MALAYSIA ════════════════════════ -->
 <section id="ms" lang="ms">
     <h2>Terma Penggunaan &amp; Peraturan Komuniti</h2>
-    <p class="legal-meta">Versi Bahasa Malaysia · Berkuat kuasa {{ c.updated | date: "%-d/%-m/%Y" }} · Versi {{ c.terms_version }}</p>
+    <p class="legal-meta">Versi Bahasa Malaysia · Berkuat kuasa <time datetime="{{ c.updated | date: '%Y-%m-%d' }}">{{ c.updated | date: "%-d/%-m/%Y" }}</time> · Versi {{ c.terms_version }}</p>
 
     <h3 id="ms-about">1. Tentang terma ini</h3>
     <p>Terma ini terpakai kepada semua laman web dalam rangkaian The Legend of Legiona (panduan pelawat, Galeri, portal Kerajaan, portal ISC dan laman Paiz Corp) serta ruang komuniti yang kami kendalikan (kumpulan Discord dan WhatsApp kami). Dengan menggunakannya, anda bersetuju dengan terma ini dan <a href="/legal/privacy/#ms">Notis Privasi</a> kami. Jika anda berumur bawah 18 tahun, sila baca bersama ibu bapa atau penjaga.</p>

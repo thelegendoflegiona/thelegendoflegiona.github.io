@@ -23,9 +23,13 @@ styles: [legal]
                 <ol>
                     <li><a href="#disclaimer">Disclaimer</a></li>
                     <li><a href="#documents">Privacy &amp; terms</a></li>
+                    <li><a href="#standards">Standards we follow</a></li>
+                    <li><a href="#accessibility">Accessibility</a></li>
                     <li><a href="#report">Report a problem</a></li>
                     <li><a href="#penafian" lang="ms">Penafian</a></li>
                     <li><a href="#dokumen" lang="ms">Privasi &amp; terma</a></li>
+                    <li><a href="#piawaian" lang="ms">Piawaian kami</a></li>
+                    <li><a href="#kebolehcapaian" lang="ms">Kebolehcapaian</a></li>
                     <li><a href="#lapor" lang="ms">Laporkan masalah</a></li>
                 </ol>
             </aside>
@@ -48,7 +52,28 @@ styles: [legal]
     <div class="legal-cards">
         <a class="legal-card" href="/legal/privacy/"><span class="k">PDPA 2010</span><span class="t">Privacy Notice</span><span class="d">What we collect, why, who sees it, and how to access, correct or delete your data.</span></a>
         <a class="legal-card" href="/legal/terms/"><span class="k">CMA 1998 · Content Code</span><span class="t">Terms &amp; Community Rules</span><span class="d">What The LoL is, what you may post, in-game money, and how we handle reports.</span></a>
+        <a class="legal-card" href="/legal/security/"><span class="k">ISO/IEC 29147 · 30111</span><span class="t">Security &amp; Disclosure</span><span class="d">How to report a security hole privately, the rules for testing, and what we promise in return.</span></a>
     </div>
+
+    <h3 id="standards">Standards we follow</h3>
+    <p>We are a volunteer community, so we use international standards as a guide for doing things properly. Where Malaysia has adopted a standard as a Malaysian Standard (MS), we use that version.</p>
+    <table class="legal-table">
+        <thead><tr><th scope="col">Standard</th><th scope="col">What it covers</th><th scope="col">How we use it</th></tr></thead>
+        <tbody>
+            <tr><td><strong>MS ISO/IEC 27001 and MS ISO/IEC 27002</strong></td><td>Information security management</td><td data-label="How we use it">Our security checklist: admin roles, least access, database rules, keeping secrets out of public code, backups, and a written plan for incidents.</td></tr>
+            <tr><td><strong>ISO/IEC 29100</strong></td><td>Privacy principles</td><td data-label="How we use it">Collect the minimum, use it only for the stated purpose, keep it private, delete it on time. Together with the PDPA 2010 in our <a href="/legal/privacy/">Privacy Notice</a>.</td></tr>
+            <tr><td><strong>ISO/IEC 29147 and ISO/IEC 30111</strong></td><td>Vulnerability disclosure and handling</td><td data-label="How we use it">Our <a href="/legal/security/">security policy</a> and the <a href="/.well-known/security.txt">security.txt</a> contact file (RFC 9116).</td></tr>
+            <tr><td><strong>ISO/IEC 40500 (WCAG 2.0)</strong></td><td>Web accessibility</td><td data-label="How we use it">Target level AA: readable contrast, keyboard use, labels for screen readers. See <a href="#accessibility">Accessibility</a>.</td></tr>
+            <tr><td><strong>ISO 8601, ISO 639, ISO 3166</strong></td><td>Dates, language codes, country codes</td><td data-label="How we use it">Machine-readable dates (YYYY-MM-DD), pages marked as English (<code>en</code>) or Bahasa Malaysia (<code>ms</code>), and Malaysia as <code>MY</code>.</td></tr>
+        </tbody>
+    </table>
+    <div class="legal-callout">
+        <p><strong>Not certified.</strong> The LoL and Paiz™ Corp are not certified to any ISO or Malaysian Standard. We have not been audited by SIRIM QAS International or any other certification body, and we do not use any certification mark. "Follows" on this page means we use the standard as a guide, nothing more.</p>
+    </div>
+
+    <h3 id="accessibility">Accessibility</h3>
+    <p>We want everyone to be able to use our sites, including people who use a screen reader, the keyboard only, or larger text. Our target is WCAG 2.0 level AA (ISO/IEC 40500). We check the main pages of every site with an automated tester (axe-core) for WCAG 2.0 and 2.1 level A and AA, and fix what it finds. Automated tests do not catch everything. Known gap: photos in the <a href="/gallery/">gallery</a> are described by their title only, not in full detail.</p>
+    <p>If something is hard to use, tell us through <a href="#report">Report a problem</a> and say which page and what you were trying to do.</p>
 
     <h3 id="report">Report a problem</h3>
     <p>Tell us about harmful content, someone's personal data on our sites, a fake page pretending to be us, a security hole, or anything that breaks our <a href="/legal/terms/#en-rules">community rules</a>:</p>
@@ -79,7 +104,24 @@ styles: [legal]
     <div class="legal-cards">
         <a class="legal-card" href="/legal/privacy/#ms"><span class="k">APDP 2010</span><span class="t">Notis Privasi</span><span class="d">Data yang kami kumpul, sebabnya, siapa yang melihatnya, dan cara mengakses, membetulkan atau memadam data anda.</span></a>
         <a class="legal-card" href="/legal/terms/#ms"><span class="k">AKM 1998 · Kod Kandungan</span><span class="t">Terma &amp; Peraturan Komuniti</span><span class="d">Apa itu The LoL, apa yang boleh disiarkan, wang dalam permainan, dan cara kami mengendalikan laporan.</span></a>
+        <a class="legal-card" href="/legal/security/#ms"><span class="k">ISO/IEC 29147 · 30111</span><span class="t">Keselamatan &amp; Pendedahan</span><span class="d">Cara melaporkan kelemahan keselamatan secara peribadi, peraturan ujian, dan janji kami.</span></a>
     </div>
+
+    <h3 id="piawaian">Piawaian yang kami ikut</h3>
+    <p>Kami komuniti sukarela, jadi kami menggunakan piawaian antarabangsa sebagai panduan. Jika Malaysia telah menerima pakai sesuatu piawaian sebagai Standard Malaysia (MS), kami menggunakan versi itu.</p>
+    <ul>
+        <li><strong>MS ISO/IEC 27001 dan MS ISO/IEC 27002</strong> (pengurusan keselamatan maklumat): senarai semak keselamatan kami, iaitu peranan pentadbir, akses minimum, peraturan pangkalan data, rahsia tidak disimpan dalam kod awam, sandaran, dan pelan bertulis untuk insiden.</li>
+        <li><strong>ISO/IEC 29100</strong> (prinsip privasi): kumpul yang minimum, guna untuk tujuan yang dinyatakan sahaja, rahsiakan, padam tepat pada masanya; bersama APDP 2010 dalam <a href="/legal/privacy/#ms">Notis Privasi</a> kami.</li>
+        <li><strong>ISO/IEC 29147 dan ISO/IEC 30111</strong> (pendedahan dan pengendalian kelemahan): <a href="/legal/security/#ms">dasar keselamatan</a> kami dan fail <a href="/.well-known/security.txt">security.txt</a> (RFC 9116).</li>
+        <li><strong>ISO/IEC 40500 (WCAG 2.0)</strong> (kebolehcapaian web): sasaran tahap AA.</li>
+        <li><strong>ISO 8601, ISO 639, ISO 3166</strong>: tarikh boleh dibaca mesin (TTTT-BB-HH), halaman ditanda sebagai English (<code>en</code>) atau Bahasa Malaysia (<code>ms</code>), dan Malaysia sebagai <code>MY</code>.</li>
+    </ul>
+    <div class="legal-callout">
+        <p><strong>Tidak diperakui.</strong> The LoL dan Paiz™ Corp tidak diperakui di bawah mana-mana piawaian ISO atau Standard Malaysia. Kami tidak pernah diaudit oleh SIRIM QAS International atau mana-mana badan pensijilan lain, dan kami tidak menggunakan sebarang tanda pensijilan. "Ikut" di halaman ini bermaksud kami menggunakan piawaian itu sebagai panduan sahaja.</p>
+    </div>
+
+    <h3 id="kebolehcapaian">Kebolehcapaian</h3>
+    <p>Kami mahu semua orang boleh menggunakan laman kami, termasuk pengguna pembaca skrin, papan kekunci sahaja atau teks besar. Sasaran kami ialah WCAG 2.0 tahap AA (ISO/IEC 40500). Kami menyemak halaman utama setiap laman dengan penguji automatik (axe-core) dan membaiki apa yang ditemui. Ujian automatik tidak menangkap semuanya. Jika sesuatu sukar digunakan, beritahu kami melalui <a href="#lapor">Laporkan masalah</a>.</p>
 
     <h3 id="lapor">Laporkan masalah</h3>
     <p>Beritahu kami tentang kandungan berbahaya, data peribadi seseorang di laman kami, halaman palsu yang menyamar sebagai kami, kelemahan keselamatan, atau apa-apa yang melanggar <a href="/legal/terms/#ms-rules">peraturan komuniti</a> kami:</p>
