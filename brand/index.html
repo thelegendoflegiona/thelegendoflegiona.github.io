@@ -53,6 +53,7 @@ noindex: true
     <span class="lol-eyebrow">2. Network bar</span>
     <h2 class="lol-h3">The way home, on every site</h2>
     <p class="note">One bar, drawn by one script, on every page of every site, Paiz Corp included. The current site is highlighted automatically. The links come from <code>_data/navigation.yml</code> in this repo.</p>
+    <p class="note"><strong>Search.</strong> The bar ends with a Search link that searches every site and every official document (<kbd>Ctrl</kbd>+<kbd>K</kbd> or <kbd>⌘</kbd><kbd>K</kbd> opens it too). Nothing to add to your page: <code>network-bar.js</code> loads <code>/brand/v1/search.js</code> the first time it's used. New pages are found on their own within the hour, as long as something links to them. To keep a page out, give it <code>&lt;meta name="robots" content="noindex"&gt;</code>; to keep one part of a page out, add <code>data-nosearch</code> to it. Any link or button with <code>data-lol-search</code> opens search.</p>
     <div data-lol-netbar></div>
   </section>
 
@@ -115,6 +116,7 @@ noindex: true
         <tr><td><a href="/data/founders.json"><code>/data/founders.json</code></a></td><td>The three founders</td></tr>
         <tr><td><a href="/data/network.json"><code>/data/network.json</code></a></td><td>Every site and company in the network</td></tr>
         <tr><td><a href="/data/tlsrl.json"><code>/data/tlsrl.json</code></a></td><td>TLSRL stations and distances</td></tr>
+        <tr><td><a href="/data/search.json"><code>/data/search.json</code></a></td><td>The network search index (rebuilt hourly by GitHub Actions; don't edit)</td></tr>
       </tbody>
     </table>
   </section>

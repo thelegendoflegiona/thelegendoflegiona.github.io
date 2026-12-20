@@ -58,6 +58,7 @@ exclude:
   - node_modules
   - tests
   - docs
+  - tools
 
 defaults:
   - scope:

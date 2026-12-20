@@ -190,7 +190,7 @@ a.lol-card:hover { border-color: var(--lol-accent-border); transform: translateY
 .lol-netbar, .lol-netbar *, .lol-footer-strip, .lol-footer-strip * { box-sizing: border-box; }
 .lol-netbar {
     /* Reset what a site's own CSS may put on the bar */
-    display: block; margin: 0; padding: 0; width: auto; min-width: 0; max-width: none;
+    display: flex; margin: 0; padding: 0; width: auto; min-width: 0; max-width: none;
     top: auto; left: auto; right: auto; bottom: auto;
     transform: none; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none;
     border: 0; line-height: normal; text-align: left; font-size: 16px; font-weight: 400;
@@ -205,7 +205,7 @@ a.lol-card:hover { border-color: var(--lol-accent-border); transform: translateY
 /* With data-fixed, the page keeps its content clear of the bar using this class on <html> */
 .lol-has-fixed-netbar body { padding-top: var(--lol-netbar-h); }
 .lol-netbar::-webkit-scrollbar { display: none; }
-.lol-netbar-inner { display: flex; align-items: stretch; justify-content: flex-start; gap: 0; height: 100%; padding: 0 16px; min-width: max-content; margin: 0; list-style: none; background: none; border: 0; position: static; }
+.lol-netbar-inner { display: flex; align-items: stretch; justify-content: flex-start; gap: 0; height: 100%; padding: 0 0 0 16px; min-width: max-content; margin: 0; list-style: none; background: none; border: 0; position: static; flex: 1 0 auto; }
 .lol-netbar-inner li { margin: 0; padding: 0; list-style: none; background: none; border: 0; }
 .lol-netbar-inner li::before, .lol-netbar-inner li::after { content: none; }
 .lol-netbar-inner li { display: flex; }
@@ -221,6 +221,15 @@ a.lol-card:hover { border-color: var(--lol-accent-border); transform: translateY
 .lol-netbar a:hover { color: var(--lol-gold-light); background: rgba(200,150,42,0.06); }
 .lol-netbar a[aria-current] { color: var(--lol-gold-light); background: rgba(200,150,42,0.1); }
 .lol-netbar-home { color: rgba(255,255,255,0.7) !important; }
+/* Search sits at the end of the bar; position: sticky keeps it in view
+   while the links scroll sideways on narrow screens. */
+.lol-netbar .lol-netbar-search {
+    flex: none; position: sticky; right: 0; gap: 7px; padding: 0 14px; min-width: 44px;
+    background: var(--lol-black); color: rgba(255,255,255,0.78);
+    border-left: 1px solid rgba(255,255,255,0.08); border-right: 0;
+}
+.lol-netbar .lol-netbar-search svg { flex: none; }
+@media (max-width: 480px) { .lol-netbar .lol-netbar-search span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } }
 .lol-netbar a:focus-visible { outline: 2px solid var(--lol-gold-light); outline-offset: -2px; }
 
 .lol-footer-strip {

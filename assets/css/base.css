@@ -159,6 +159,17 @@ body::before {
     transition: transform 0.3s ease;
 }
 .netbar::-webkit-scrollbar { display: none; }
+.netbar { display: flex; }
+.netbar-inner { flex: 1 0 auto; }
+/* Network search, pinned to the right while the links scroll sideways */
+.netbar .nb-search {
+    flex: none; position: sticky; right: 0; display: flex; align-items: center; gap: 7px; padding: 0 14px;
+    font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.5px; text-transform: uppercase;
+    color: rgba(255,255,255,0.78); text-decoration: none; background: #08080d;
+    border-left: 1px solid rgba(255,255,255,0.08); transition: color 0.2s;
+}
+.netbar .nb-search:hover { color: var(--emerald); }
+.netbar .nb-search:focus-visible { outline: 2px solid var(--emerald); outline-offset: -2px; }
 .netbar.hidden { transform: translateY(-100%); }
 .netbar-inner { display: flex; align-items: stretch; height: var(--netbar-h); padding: 0 16px; min-width: max-content; }
 .netbar-inner a {
@@ -196,6 +207,12 @@ body::before {
 .sitenav-links .nav-cta { margin-left: 8px; border: 1px solid rgba(52,160,106,0.4); color: var(--emerald); transition: background 0.2s; }
 .sitenav-links .nav-cta:hover { background: var(--emerald-dim); }
 
+.sitenav-search {
+    display: none; align-items: center; justify-content: center; width: 44px; height: 44px; margin-left: auto;
+    color: rgba(255,255,255,0.8); border-radius: var(--radius);
+}
+.sitenav-search svg { width: 18px; height: 18px; }
+.sitenav-search:hover { color: var(--emerald); }
 .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 10px 6px; }
 .hamburger span { display: block; width: 22px; height: 2px; background: rgba(255,255,255,0.7); transition: transform 0.3s, opacity 0.3s; }
 .hamburger[aria-expanded="true"] span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
@@ -421,6 +438,7 @@ a.hub-mini.community:hover .hm-arrow { color: var(--discord); }
     :root { --netbar-h: 0px; }
     .netbar { display: none; }
     .sitenav { top: 0 !important; }
+    .sitenav-search { display: flex; }
     .section { padding: 4.5rem 6%; }
     .page-header { padding: calc(var(--nav-h) + 3rem) 6% 3.5rem; }
     .footer-main { grid-template-columns: 1fr 1fr; gap: 28px; }

@@ -1,0 +1,29 @@
+---
+title: Search
+description: "Search every site of The Legend of Legiona: the visitor guide, Government, ISC, Gallery, TL Railways, Paiz Corp and the official documents."
+slug_class: search
+noindex: true
+styles: [search]
+scripts: [search]
+---
+        <header class="page-header">
+            <div class="ph-inner">
+                <div class="ph-eyebrow">THE WHOLE NETWORK</div>
+                <h1>Search</h1>
+                <p class="ph-lead">One search for every LoL site: the visitor guide, Government, ISC, Gallery, TL Railways, Paiz™ Corp and the official documents. Tip: press <kbd>Ctrl</kbd> + <kbd>K</kbd> (<kbd>⌘</kbd> <kbd>K</kbd> on Mac) on any LoL page.</p>
+            </div>
+        </header>
+
+        <section class="section search-wrap" id="site-search" aria-labelledby="search-label">
+            <form class="search-form" role="search" action="/search/" method="get">
+                <label id="search-label" for="search-q">Search all LoL sites</label>
+                <div class="search-row">
+                    <input id="search-q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="120" placeholder="Pages, places, laws, companies…">
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+            <p class="search-status" role="status" aria-live="polite" aria-atomic="true">
+                <noscript>Search needs JavaScript. You can still browse every site from the bar at the top, or the <a href="/gov/systems/archives/">Legal Archive</a>.</noscript>
+            </p>
+            <ol class="lol-search-results"></ol>
+        </section>
