@@ -16,7 +16,7 @@ netbar:
   - { id: isc,        label: ISC,          url: "/isc/",      match: "thelegendoflegiona.github.io/isc/" }
   - { id: gallery,    label: Gallery,      url: "/gallery/",  match: "thelegendoflegiona.github.io/gallery/" }
   - { id: tlrailways, label: TL Railways,  url: "https://faizzzlol.github.io/paizcorp/tlrailways/", match: "faizzzlol.github.io/paizcorp/tlrailways/" }
-  - { id: paizcorp,   label: "Paiz® Corp", url: "https://faizzzlol.github.io/paizcorp/",            match: "faizzzlol.github.io/paizcorp/" }
+  - { id: paizcorp,   label: "Paiz™ Corp", url: "https://faizzzlol.github.io/paizcorp/",            match: "faizzzlol.github.io/paizcorp/" }
 
 # Main site nav (desktop) — the last item is styled as the CTA.
 main:
@@ -33,7 +33,7 @@ mobile_extra:
   - { label: BECOME A CITIZEN,  url: "/gov/systems/citizenship/" }
   - { label: ISC,               url: "/isc/" }
   - { label: TL RAILWAYS,       url: "https://faizzzlol.github.io/paizcorp/tlrailways/" }
-  - { label: PAIZ® CORP,        url: "https://faizzzlol.github.io/paizcorp/" }
+  - { label: PAIZ™ CORP,        url: "https://faizzzlol.github.io/paizcorp/" }
 
 footer:
   - title: VISIT
@@ -59,7 +59,7 @@ footer:
   - title: NETWORK
     gold: true
     links:
-      - { label: Paiz® Corp,      url: "https://faizzzlol.github.io/paizcorp/" }
+      - { label: Paiz™ Corp,      url: "https://faizzzlol.github.io/paizcorp/" }
       - { label: Paiz Shop,       url: "https://faizzzlol.github.io/paizcorp/paizshop/" }
       - { label: Paiz Chicken,    url: "https://faizzzlol.github.io/paizcorp/paizchicken/" }
       - { label: PaizProductions, url: "https://faizzzlol.github.io/paizcorp/paizproductions/" }
