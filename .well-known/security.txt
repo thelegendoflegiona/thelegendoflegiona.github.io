@@ -1,0 +1,9 @@
+# Security contact for The Legend of Legiona's websites (RFC 9116).
+# Covers thelegendoflegiona.github.io (root, /gov/, /isc/, /gallery/) and
+# faizzzlol.github.io/paizcorp/. Read the policy before testing.
+Contact: mailto:thelegendoflegiona@gmail.com
+Contact: https://thelegendoflegiona.github.io/legal/security/#en-report
+Expires: 2027-12-01T00:00:00+08:00
+Preferred-Languages: en, ms
+Canonical: https://thelegendoflegiona.github.io/.well-known/security.txt
+Policy: https://thelegendoflegiona.github.io/legal/security/

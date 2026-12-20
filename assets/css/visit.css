@@ -2,7 +2,7 @@
    PLAN YOUR VISIT — /assets/css/visit.css
    ═══════════════════════════════════════════════════════════════ */
 .section-head p strong { color: #fff; font-weight: 500; }
-.fine-print { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 1px; color: rgba(255,255,255,0.35); margin-top: 1.2rem; }
+.fine-print { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 1px; color: rgba(255,255,255,0.62); margin-top: 1.2rem; }
 
 /* Join checklist (real checkboxes, progress saved in localStorage) */
 .checklist { list-style: none; display: flex; flex-direction: column; gap: 3px; counter-reset: step; }
@@ -31,11 +31,11 @@
 .rs-code { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 2px; color: var(--emerald); font-weight: 500; }
 .route-stop.terminus .rs-code { color: var(--gold-light); }
 .rs-name { font-family: var(--font-display); font-size: 1rem; color: #fff; line-height: 1.2; }
-.rs-kind { font-family: var(--font-mono); font-size: 0.5rem; letter-spacing: 2px; color: var(--text-muted); }
-.rs-gap { margin-top: 6px; font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 0.5px; color: rgba(255,255,255,0.4); }
+.rs-kind { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 2px; color: var(--text-muted); }
+.rs-gap { margin-top: 6px; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.5px; color: rgba(255,255,255,0.62); }
 .services { margin-top: 3px; }
 .lines-label { margin-top: 2.4rem; }
-.line-stops { margin-top: auto; padding-top: 10px; font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 1px; color: var(--gold-light); opacity: 0.85; }
+.line-stops { margin-top: auto; padding-top: 10px; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 1px; color: var(--gold-light); opacity: 0.85; }
 .route-links { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 1.8rem; }
 
 /* Essentials */

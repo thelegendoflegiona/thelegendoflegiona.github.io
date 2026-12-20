@@ -28,11 +28,21 @@ legal:
   updated: 2026-12-20
   privacy_version: "1.0"
   terms_version: "1.0"
+  # /legal/security/ (vulnerability disclosure policy) and
+  # /.well-known/security.txt. security.txt has an Expires date: renew it
+  # (and bump security_updated) at least once a year, before it passes.
+  security_updated: 2026-12-20
+  security_version: "1.0"
 
 # Old /main/... URLs are redirected with this plugin (see each page's
 # `redirect_from`). It is on GitHub Pages' supported-plugin list.
 # No GitHub Pages theme: this site ships its own layouts and CSS.
 theme: null
+
+# Jekyll skips dot-folders by default; /.well-known/security.txt (RFC 9116)
+# must be published.
+include:
+  - .well-known
 
 plugins:
   - jekyll-redirect-from
@@ -47,6 +57,7 @@ exclude:
   - .bundle
   - node_modules
   - tests
+  - docs
 
 defaults:
   - scope:

@@ -42,8 +42,8 @@
 
     /* Text */
     --text:         #f5f2eb;
-    --text-dim:     rgba(255,255,255,0.55);
-    --text-muted:   rgba(255,255,255,0.38);
+    --text-dim:     rgba(255,255,255,0.68);
+    --text-muted:   rgba(255,255,255,0.6);
 
     /* Status colours (pack page, badges) */
     --ok:           #4ade80;
@@ -123,11 +123,11 @@ body::before {
     position: relative; background: rgba(15,17,14,0.8);
     box-shadow: 0 0 60px rgba(52,160,106,0.08), inset 0 0 40px rgba(52,160,106,0.03);
 }
-.konami-badge { font-size: 0.55rem; letter-spacing: 4px; color: var(--emerald); margin-bottom: 28px; opacity: 0.7; }
+.konami-badge { font-size: 0.6rem; letter-spacing: 4px; color: var(--emerald); margin-bottom: 28px; opacity: 0.7; }
 .konami-title { font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.8rem); font-weight: 900; color: #fff; line-height: 1.1; margin-bottom: 8px; }
 .konami-title em { color: var(--gold-light); font-style: italic; }
-.konami-sub { font-size: 0.55rem; letter-spacing: 3px; color: var(--emerald); opacity: 0.6; margin-bottom: 32px; }
-.konami-log { border-top: 1px solid rgba(52,160,106,0.15); padding-top: 20px; font-size: 0.68rem; line-height: 2; color: rgba(52,160,106,0.75); }
+.konami-sub { font-size: 0.6rem; letter-spacing: 3px; color: var(--emerald); opacity: 0.6; margin-bottom: 32px; }
+.konami-log { border-top: 1px solid rgba(52,160,106,0.15); padding-top: 20px; font-size: 0.68rem; line-height: 2; color: rgb(52,160,106); }
 .konami-log .log-line { display: block; opacity: 0; animation: logFadeIn 0.3s forwards; }
 .konami-close {
     margin-top: 28px; background: none; border: 1px solid rgba(52,160,106,0.35);
@@ -162,8 +162,8 @@ body::before {
 .netbar.hidden { transform: translateY(-100%); }
 .netbar-inner { display: flex; align-items: stretch; height: var(--netbar-h); padding: 0 16px; min-width: max-content; }
 .netbar-inner a {
-    font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 1.5px; text-transform: uppercase;
-    color: rgba(255,255,255,0.4); text-decoration: none;
+    font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.5px; text-transform: uppercase;
+    color: rgba(255,255,255,0.62); text-decoration: none;
     padding: 0 12px; display: flex; align-items: center;
     border-right: 1px solid rgba(255,255,255,0.05);
     transition: color 0.2s, background 0.2s;
@@ -188,7 +188,7 @@ body::before {
 .sitenav-links a {
     position: relative; padding: 6px 12px; text-decoration: none;
     font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.5px;
-    color: rgba(255,255,255,0.55); transition: color 0.2s;
+    color: rgba(255,255,255,0.62); transition: color 0.2s;
 }
 .sitenav-links a:hover { color: var(--emerald); }
 .sitenav-links a.active { color: var(--emerald); }
@@ -214,7 +214,7 @@ body::before {
     color: rgba(255,255,255,0.65); text-decoration: none; border-bottom: 1px solid var(--border-dark); transition: color 0.2s;
 }
 .mobile-menu a:hover, .mobile-menu a.active { color: var(--emerald); }
-.mobile-menu-label { margin-top: 1.4rem; padding-bottom: 4px; font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 3px; color: var(--gold); opacity: 0.7; }
+.mobile-menu-label { margin-top: 1.4rem; padding-bottom: 4px; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 3px; color: var(--gold); opacity: 0.7; }
 
 /* ── 6. BUTTONS & SECTION HEADINGS ─────────────────────────────── */
 .btn-primary, .btn-secondary, .btn-gold {
@@ -280,19 +280,19 @@ body::before {
 .ph-eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--emerald); opacity: 0.6; }
 .page-header h1 { font-family: var(--font-display); font-size: clamp(2.6rem, 6vw, 5rem); font-weight: 900; color: #fff; line-height: 1.02; margin-bottom: 1.2rem; animation: fadeUp 0.6s 0.08s both; }
 .page-header h1 em { font-style: italic; color: var(--gold-light); font-weight: 400; }
-.page-header .ph-lead { font-size: 1.02rem; color: rgba(255,255,255,0.55); max-width: 560px; font-weight: 300; line-height: 1.8; animation: fadeUp 0.6s 0.16s both; }
+.page-header .ph-lead { font-size: 1.02rem; color: rgba(255,255,255,0.62); max-width: 560px; font-weight: 300; line-height: 1.8; animation: fadeUp 0.6s 0.16s both; }
 .ph-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 2.2rem; animation: fadeUp 0.6s 0.24s both; }
 
 /* ── 7. SHARED CARDS ───────────────────────────────────────────── */
 .hub-sublabel {
-    font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 3px;
-    color: rgba(255,255,255,0.32); padding: 18px 0 10px; margin-top: 24px;
+    font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 3px;
+    color: rgba(255,255,255,0.62); padding: 18px 0 10px; margin-top: 24px;
     display: flex; align-items: center; gap: 12px;
 }
 .net-group:first-of-type .hub-sublabel { margin-top: 0; padding-top: 0; }
 .net-group + .net-group { margin-top: 18px; }
 .hub-sublabel::after { content: ''; flex: 1; height: 1px; background: var(--border-dark); }
-.hub-sublabel.gold { color: rgba(200,150,42,0.6); }
+.hub-sublabel.gold { color: rgb(200,150,42); }
 .hub-sublabel.gold::after { background: rgba(200,150,42,0.12); }
 
 .hub-featured { display: grid; grid-template-columns: 2fr 1fr; gap: 3px; }
@@ -314,12 +314,12 @@ body::before {
 .hub-card.gold-card::before { background: linear-gradient(90deg, var(--gold), transparent); }
 .hub-card.gold-card:hover { background: rgba(200,150,42,0.06); }
 .hub-card.gold-card::after { background: radial-gradient(circle at var(--mx,50%) var(--my,50%), rgba(200,150,42,0.08), transparent 55%); }
-.hc-tag { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 2px; color: var(--emerald); opacity: 0.8; margin-bottom: auto; padding-bottom: 1.5rem; }
+.hc-tag { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 2px; color: var(--emerald); opacity: 0.8; margin-bottom: auto; padding-bottom: 1.5rem; }
 .gold-card .hc-tag { color: var(--gold); }
 .hc-title { font-family: var(--font-display); font-size: clamp(1.15rem, 2vw, 1.5rem); font-weight: 700; color: #fff; margin-bottom: 0.5rem; line-height: 1.2; }
 .hc-desc { font-size: 0.86rem; color: var(--text-muted); line-height: 1.65; font-weight: 300; margin-bottom: 1.4rem; }
-.hc-arrow { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.5px; color: rgba(52,160,106,0.7); transition: letter-spacing 0.2s, color 0.2s; }
-.gold-card .hc-arrow { color: rgba(200,150,42,0.7); }
+.hc-arrow { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.5px; color: rgb(52,160,106); transition: letter-spacing 0.2s, color 0.2s; }
+.gold-card .hc-arrow { color: rgb(200,150,42); }
 .hub-card:hover .hc-arrow { letter-spacing: 3px; color: var(--emerald); }
 .hub-card.gold-card:hover .hc-arrow { color: var(--gold); }
 
@@ -334,14 +334,14 @@ a.hub-mini:hover { background: rgba(52,160,106,0.06); box-shadow: 0 12px 40px rg
 a.hub-mini:hover::after { transform: scaleX(1); }
 .hub-mini.green::after { background: var(--emerald); }
 .hub-mini.community::after { background: #5865f2; }
-.hm-tag { font-family: var(--font-mono); font-size: 0.55rem; letter-spacing: 2px; color: var(--gold); opacity: 0.8; }
+.hm-tag { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 2px; color: var(--gold); }
 .hub-mini.green .hm-tag { color: var(--emerald); }
 .hub-mini.community .hm-tag { color: var(--discord); }
 .hm-name { font-family: var(--font-display); font-size: 1rem; font-weight: 700; color: #fff; line-height: 1.25; }
 .hm-desc { font-size: 0.8rem; color: var(--text-muted); line-height: 1.6; font-weight: 300; }
-.hm-arrow { font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 1.5px; color: rgba(200,150,42,0.65); transition: letter-spacing 0.2s, color 0.2s; margin-top: auto; padding-top: 8px; }
-.hub-mini.green .hm-arrow { color: rgba(52,160,106,0.7); }
-.hub-mini.community .hm-arrow { color: rgba(114,137,218,0.75); }
+.hm-arrow { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 1.5px; color: rgb(200,150,42); transition: letter-spacing 0.2s, color 0.2s; margin-top: auto; padding-top: 8px; }
+.hub-mini.green .hm-arrow { color: rgb(52,160,106); }
+.hub-mini.community .hm-arrow { color: rgb(114,137,218); }
 a.hub-mini:hover .hm-arrow { letter-spacing: 2.5px; color: var(--gold); }
 a.hub-mini.green:hover .hm-arrow { color: var(--emerald); }
 a.hub-mini.community:hover .hm-arrow { color: var(--discord); }
@@ -364,25 +364,25 @@ a.hub-mini.community:hover .hm-arrow { color: var(--discord); }
 .footer-main { max-width: var(--page-max); margin: 0 auto; padding: 4rem 5% 3rem; display: grid; grid-template-columns: 2fr repeat(4, 1fr); gap: 40px; }
 .f-logo { font-family: var(--font-display); font-size: 1.5rem; font-weight: 900; color: #fff; margin-bottom: 0.7rem; line-height: 1.2; }
 .f-logo em { font-style: italic; color: var(--emerald); font-weight: 400; }
-.f-desc { font-size: 0.88rem; color: rgba(255,255,255,0.45); line-height: 1.75; font-weight: 300; max-width: 260px; margin-bottom: 1.2rem; }
+.f-desc { font-size: 0.88rem; color: rgba(255,255,255,0.62); line-height: 1.75; font-weight: 300; max-width: 260px; margin-bottom: 1.2rem; }
 .f-network-badge { display: inline-flex; flex-direction: column; padding: 7px 14px; border: 1px solid rgba(200,150,42,0.22); background: rgba(200,150,42,0.05); text-decoration: none; transition: background 0.2s, border-color 0.2s; }
 .f-network-badge:hover { background: rgba(200,150,42,0.1); border-color: rgba(200,150,42,0.4); }
-.fbn-label { font-family: var(--font-mono); font-size: 0.52rem; letter-spacing: 1.5px; color: rgba(255,255,255,0.4); line-height: 1.4; }
+.fbn-label { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 1.5px; color: rgba(255,255,255,0.62); line-height: 1.4; }
 .fbn-name { font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 1px; color: var(--gold); font-weight: 500; }
-.f-title { font-family: var(--font-mono); font-size: 0.58rem; font-weight: 400; letter-spacing: 2.5px; color: var(--emerald); margin-bottom: 1.2rem; }
+.f-title { font-family: var(--font-mono); font-size: 0.6rem; font-weight: 400; letter-spacing: 2.5px; color: #5cc08a; margin-bottom: 1.2rem; }
 .f-col.network .f-title { color: var(--gold); }
-.f-col a { display: block; font-size: 0.88rem; color: rgba(255,255,255,0.48); text-decoration: none; margin-bottom: 0.6rem; font-weight: 300; transition: color 0.2s; }
+.f-col a { display: block; font-size: 0.88rem; color: rgba(255,255,255,0.62); text-decoration: none; margin-bottom: 0.6rem; font-weight: 300; transition: color 0.2s; }
 .f-col a:hover { color: rgba(255,255,255,0.85); }
 .f-col.network a:hover { color: var(--gold-light); }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding: 1.2rem 5%; }
 .footer-bottom-inner { max-width: var(--page-max); margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
-.footer-bottom p { font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 1.5px; color: rgba(255,255,255,0.35); }
-.footer-bottom a { color: rgba(200,150,42,0.7); text-decoration: none; transition: color 0.2s; }
-.footer-bottom a:hover { color: var(--gold); }
+.footer-bottom p { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 1.5px; color: rgba(255,255,255,0.62); }
+.footer-bottom a { color: var(--gold-light); text-decoration: underline; text-underline-offset: 2px; transition: color 0.2s; }
+.footer-bottom a:hover { color: #fff; }
 .footer-legal { max-width: var(--page-max); margin: 0 auto; padding: 0.9rem 5% 1.4rem; border-top: 1px solid rgba(255,255,255,0.04); }
-.footer-legal p { font-family: var(--font-mono); font-size: 0.55rem; letter-spacing: 1.2px; color: rgba(255,255,255,0.3); line-height: 1.8; }
+.footer-legal p { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 1.2px; color: rgba(255,255,255,0.62); line-height: 1.8; }
 .footer-legal p + p { margin-top: 0.5rem; }
-.footer-legal a { color: rgba(255,255,255,0.5); text-decoration: underline; text-underline-offset: 2px; }
+.footer-legal a { color: rgba(255,255,255,0.8); text-decoration: underline; text-underline-offset: 2px; }
 .footer-legal a:hover { color: var(--gold-light); }
 
 /* ── 9. MOTION ─────────────────────────────────────────────────── */
