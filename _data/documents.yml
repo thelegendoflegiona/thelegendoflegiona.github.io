@@ -7,7 +7,7 @@
 #  doc:      the consolidated edition (Google Doc, 19 Dec 2026;
 #            ISC records added/revised 20 Dec 2026; Landen,
 #            Neutrality, Treasury, Season 3 and Republic added
-#            21 Dec 2026),
+#            21 Dec 2026; 9 more the same day),
 #            in "The Legend of Legiona — National Records" in Drive
 #  original: the original signed file (PDF/DOCX), kept unchanged
 #  Master copy of this list: the "00 Document Register" Google Sheet.
@@ -21,6 +21,15 @@
   status: In force
   doc: 13Ta2NuEzM7ud55BLOLu-iQ7_XO9F_IrTbPVxZm9HxLo
   original: 1yzijC8JZ6EztSOtOHyiTrRJEo7obxBPH
+- ref: BH-2023-0001
+  former_ref: null
+  title: Record of the 2023 General Election and the Return of Power to the People
+  type: Official Record
+  issuer: The Black House
+  date: 2023-05-15
+  status: Historical
+  doc: 1EkWaVzgYEmRjxZD1InEQu7RmtsDDbwvkG9NLOLASC4k
+  original: null
 - ref: BH-2024-0001
   former_ref: null
   title: "Presidential Proclamation: The LoL Becomes a Republic"
@@ -47,6 +56,15 @@
   date: 2026-12-21
   status: Awaiting signature
   doc: 17k_ROAkjoeBf5vvBtY8OKqsbKxnwkKuExs2BQwsQHls
+  original: null
+- ref: BH-2026-0004
+  former_ref: null
+  title: "Presidential Order: Departments of the Government"
+  type: Presidential Order
+  issuer: The Black House
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 196EInA8081oFRGr4oPDHx3GWy5JrP7IHgundg1hQIZ4
   original: null
 - ref: THELOLGOV-2026-0001
   former_ref: THELOLGOV-29-03-2026-0001
@@ -129,6 +147,42 @@
   status: Awaiting signature
   doc: 1QgFAsOLqTd7eM3laDOaFIqrQZWJE9KDuNU8G4OSYyDU
   original: null
+- ref: THELOLGOV-2026-0010
+  former_ref: null
+  title: "Justice & Offences Ordinance 2026"
+  type: Ordinance
+  issuer: Office of the Government
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 1BkFt1fdWdmPE2ZG0L96hDR6p5YMnKoCrVhzXgQxt_nU
+  original: null
+- ref: THELOLGOV-2026-0011
+  former_ref: null
+  title: Elections Act 2026
+  type: Act
+  issuer: Office of the Government
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 1ZGvhvcPEl-UOYV5bReLu9m6VsxBAfuqlMlBY-7I_MXs
+  original: null
+- ref: THELOLGOV-2026-0012
+  former_ref: null
+  title: "TLSRL Network Record & Transport Policy"
+  type: Notice
+  issuer: Ministry of Transport
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 1hn7AAoMCeHF5pl_uXq_BsgXe0HUXvqm28KkdNr3yNlM
+  original: null
+- ref: THELOLGOV-2026-0013
+  former_ref: null
+  title: "Historic Laws Record & Continuation Order"
+  type: Order
+  issuer: Office of the Government
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 1uDv5qNGJS2fdBfROgETOaHYGuq5qigkFLO88gaPI5Kc
+  original: null
 - ref: BH-2026-0002
   former_ref: null
   title: 'Official Naming and Style Directive: "The Legend of Legiona"'
@@ -174,6 +228,24 @@
   status: In force
   doc: 1jnfMHUQhTyX-gATUtbZ4IpmYOy-KdOtPF8-fD8zwrls
   original: null
+- ref: ISC-2026-0002
+  former_ref: null
+  title: ISC Standing Orders
+  type: Standing Orders
+  issuer: Internal Security Control
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 1lit62U9UxunBi2sh6cGwmHwXobEAkibn1NsN7eGLCd0
+  original: null
+- ref: ISC-2026-0003
+  former_ref: LOG-030-EQA
+  title: "Directive: Eternal Equality"
+  type: Directive
+  issuer: Internal Security Control
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 1Ann15qN0pLQA-L4kXUGkMJ6pjRyKuJdkBBvzF5XmQ2Y
+  original: null
 - ref: NT/DEV/2026/001
   former_ref: null
   title: Neverland bilateral agreement (Malay)
@@ -183,3 +255,12 @@
   status: In force
   doc: null
   original: 1_m_KDoQHdXtijlSMoJB2w5htVRgN7NBT
+- ref: NT/DEV/2026/001-R1
+  former_ref: null
+  title: "Neverland Town Development: Progress Report"
+  type: Progress Report
+  issuer: Bureau of External Relations
+  date: 2026-12-21
+  status: Open
+  doc: 1-EnM4ZlXC3OAJOYjYPnnnquL8SGGrWXSuVWY881gcLw
+  original: null
