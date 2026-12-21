@@ -32,9 +32,9 @@
     - { tag: "TRANSPORT // NATIONAL", name: TL Railways, desc: "National rail network. Routes, timetables, and a 4,800+-block TLSRL route.", cta: "VIEW ROUTES →", url: "https://faizzzlol.github.io/paizcorp/tlrailways/",
         ms: { tag: "PENGANGKUTAN // KEBANGSAAN", desc: "Rangkaian kereta api kebangsaan. Laluan, jadual perjalanan dan laluan TLSRL lebih 4,800 blok.", cta: "LIHAT LALUAN →" } }
     - { tag: "DOCUMENTS // LEGAL", name: Legal Archive, desc: "Proclamations, citizenship acts, decrees and sovereign legal records. Searchable.", cta: "BROWSE DOCS →", url: /gov/systems/archives/,
-        ms: { tag: "DOKUMEN // UNDANG-UNDANG", name: Arkib Perundangan, desc: "Proklamasi, akta kewarganegaraan, dekri dan rekod perundangan dalam permainan. Boleh dicari.", cta: "LIHAT DOKUMEN →" } }
+        ms: { tag: "DOKUMEN // UNDANG-UNDANG", name: Arkib Perundangan, desc: "Proklamasi, akta kewarganegaraan, dekri dan rekod perundangan dalam permainan. Boleh dicari.", cta: "LIHAT DOKUMEN →", url: /gov/ms/systems/archives/ } }
     - { tag: "ARCHIVE // PUBLIC ACCESS", name: ISC National Archive, desc: "Declassified ISC records and national transparency portal.", cta: "OPEN ARCHIVE →", url: /isc/national/,
-        ms: { tag: "ARKIB // AKSES AWAM", name: Arkib Kebangsaan ISC, desc: "Rekod ISC yang telah dinyahklasifikasi dan portal ketelusan negara.", cta: "BUKA ARKIB →", url: /isc/ms/national/ } }
+        ms: { tag: "ARKIB // AKSES AWAM", name: Arkib Kebangsaan ISC, desc: "Rekod ISC yang telah dinyahklasifikasikan dan portal ketelusan negara.", cta: "BUKA ARKIB →", url: /isc/ms/national/ } }
     - { tag: "PHOTOS // 2020–2024", name: The LoL Gallery, desc: "The complete visual history of the nation, era by era.", cta: "VIEW GALLERY →", url: /gallery/,
         ms: { tag: "FOTO // 2020–2024", name: Galeri The LoL, desc: "Sejarah visual lengkap negara, era demi era.", cta: "LIHAT GALERI →", url: /ms/gallery/ } }
 

@@ -66,7 +66,7 @@ layout: null
             one: '1 hasil untuk “{q}”.',
             many: '{n} hasil untuk “{q}”.',
             seeAll: 'Lihat semua {n} hasil',
-            keys: '↑ ↓ untuk pilih · Enter untuk buka · Esc untuk tutup',
+            keys: '↑ ↓ untuk memilih · Enter untuk membuka · Esc untuk menutup',
             results: 'Hasil carian',
             doc: 'Dokumen',
             bm: 'BM'

@@ -50,7 +50,7 @@
       - Muat turun fail <code>.mcpack</code>
       - Buka fail itu. Minecraft akan mengimportnya secara automatik <em>(Bedrock)</em>
       - "Untuk Java: pindahkan ke <code>%appdata%\\.minecraft\\resourcepacks\\</code>"
-      - Hidupkan di <code>Options → Resource Packs → The LoL Pack</code>
+      - Aktifkan di <code>Options → Resource Packs → The LoL Pack</code>
       - Sertai pelayan Kawaiisho dan nikmati pengalaman penuh
 
 - id: alpha
@@ -90,4 +90,4 @@
       - Muat turun fail <code>.mcpack</code>
       - Buka fail itu. Minecraft akan mengimportnya secara automatik <em>(Bedrock)</em>
       - "Untuk Java: pindahkan ke <code>%appdata%\\.minecraft\\resourcepacks\\</code>"
-      - Hidupkan di <code>Options → Resource Packs → TLoL Pack</code>
+      - Aktifkan di <code>Options → Resource Packs → TLoL Pack</code>
