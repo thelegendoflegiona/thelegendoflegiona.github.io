@@ -93,7 +93,7 @@ scripts: [pack]
                         <h3 class="status-title">Keserasian</h3>
                         <ul class="compat-rows">
                             {%- for c in r.compat %}
-                            <li class="compat-row"><span class="compat-ver">{{ c[0] }}</span><span class="compat-badge cb-{{ c[1] }}">{% case c[1] %}{% when 'supported' %}✓ Serasi{% when 'partial' %}~ Separa{% else %}✗ Tidak disokong{% endcase %}</span></li>
+                            <li class="compat-row"><span class="compat-ver">{{ c[0] | replace: '& below', '& ke bawah' }}</span><span class="compat-badge cb-{{ c[1] }}">{% case c[1] %}{% when 'supported' %}✓ Serasi{% when 'partial' %}~ Separa{% else %}✗ Tidak disokong{% endcase %}</span></li>
                             {%- endfor %}
                         </ul>
                     </div>

@@ -45,7 +45,7 @@ layout: null
     ];
     var FOOTER_LINKS = BM ? [
         { label: 'Kerajaan',          url: HOME + '/gov/ms/' },
-        { label: 'Arkib Perundangan', url: HOME + '/gov/systems/archives/' },
+        { label: 'Arkib Perundangan', url: HOME + '/gov/ms/systems/archives/' },
         { label: 'Discord',           url: {{ site.discord | jsonify }} },
         { label: 'Privasi',           url: HOME + '/legal/privacy/#ms' },
         { label: 'Terma',             url: HOME + '/legal/terms/#ms' },

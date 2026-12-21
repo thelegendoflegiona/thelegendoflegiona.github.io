@@ -29,11 +29,20 @@ sitemap: false
   <url><loc>{{ site.url }}/gov/finance/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>{{ site.url }}/gov/systems/citizenship/</loc><changefreq>monthly</changefreq><priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/systems/citizenship/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/systems/citizenship/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/systems/citizenship/"/></url>
-  <url><loc>{{ site.url }}/gov/systems/citizenship/apply.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>{{ site.url }}/gov/systems/citizenship/status.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>{{ site.url }}/gov/systems/id/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>{{ site.url }}/gov/systems/id/registry.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>{{ site.url }}/gov/systems/archives/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/gov/economy/</loc><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/economy/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/economy/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/economy/"/></url>
+  <url><loc>{{ site.url }}/gov/systems/citizenship/apply</loc><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/systems/citizenship/apply"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/systems/citizenship/apply"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/systems/citizenship/apply"/></url>
+  <url><loc>{{ site.url }}/gov/systems/citizenship/status</loc><changefreq>monthly</changefreq><priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/systems/citizenship/status"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/systems/citizenship/status"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/systems/citizenship/status"/></url>
+  <url><loc>{{ site.url }}/gov/systems/id/</loc><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/systems/id/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/systems/id/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/systems/id/"/></url>
+  <url><loc>{{ site.url }}/gov/systems/id/registry</loc><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/systems/id/registry"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/systems/id/registry"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/systems/id/registry"/></url>
+  <url><loc>{{ site.url }}/gov/systems/id/id-card</loc><changefreq>monthly</changefreq><priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/systems/id/id-card"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/systems/id/id-card"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/systems/id/id-card"/></url>
+  <url><loc>{{ site.url }}/gov/systems/archives/</loc><changefreq>monthly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/gov/systems/archives/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/gov/ms/systems/archives/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/gov/systems/archives/"/></url>
   <url><loc>{{ site.url }}/gov/systems/transport/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>{{ site.url }}/gov/systems/publicworks/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 
@@ -43,13 +52,14 @@ sitemap: false
   <url><loc>{{ site.url }}/isc/national/</loc><changefreq>monthly</changefreq><priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/isc/national/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/isc/ms/national/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/isc/national/"/></url>
   <url><loc>{{ site.url }}/isc/search/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>{{ site.url }}/isc/cases/</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>{{ site.url }}/isc/cases/</loc><changefreq>weekly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="{{ site.url }}/isc/cases/"/><xhtml:link rel="alternate" hreflang="ms" href="{{ site.url }}/isc/ms/cases/"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ site.url }}/isc/cases/"/></url>
 
   <!-- Bahasa Malaysia editions (ISO 639-1 "ms"). Pages with a BM edition list
        every language version (itself included) as hreflang alternates, as
        Google's sitemap hreflang format asks; keep this list and those above in step.
        [English path, BM path] — the gov/ and isc/ ones live in those repos. -->
-  {%- assign pairs = "/|/ms/,/explore/|/ms/explore/,/visit/|/ms/visit/,/about/|/ms/about/,/pack/|/ms/pack/,/gallery/|/ms/gallery/,/gov/|/gov/ms/,/gov/about/|/gov/ms/about/,/gov/systems/citizenship/|/gov/ms/systems/citizenship/,/isc/|/isc/ms/,/isc/national/|/isc/ms/national/" | split: "," %}
+  {%- assign pairs = "/|/ms/,/explore/|/ms/explore/,/visit/|/ms/visit/,/about/|/ms/about/,/pack/|/ms/pack/,/gallery/|/ms/gallery/,/gov/|/gov/ms/,/gov/about/|/gov/ms/about/,/gov/systems/citizenship/|/gov/ms/systems/citizenship/,/gov/economy/|/gov/ms/economy/,/gov/systems/citizenship/apply|/gov/ms/systems/citizenship/apply,/gov/systems/citizenship/status|/gov/ms/systems/citizenship/status,/gov/systems/id/|/gov/ms/systems/id/,/gov/systems/id/registry|/gov/ms/systems/id/registry,/gov/systems/id/id-card|/gov/ms/systems/id/id-card,/gov/systems/archives/|/gov/ms/systems/archives/,/isc/|/isc/ms/,/isc/national/|/isc/ms/national/,/isc/cases/|/isc/ms/cases/" | split: "," %}
   {%- for pair in pairs %}{% assign pr = pair | split: "|" %}
   <url>
     <loc>{{ site.url }}{{ pr[1] }}</loc><changefreq>monthly</changefreq><priority>0.6</priority>

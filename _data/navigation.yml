@@ -45,7 +45,7 @@ footer:
     links:
       - { label: Explore destinations, url: "/explore/",              ms: { label: Terokai destinasi,  url: "/ms/explore/" } }
       - { label: Plan your visit,      url: "/visit/",                ms: { label: Rancang lawatan,    url: "/ms/visit/" } }
-      - { label: Getting around,       url: "/visit/#getting-around", ms: { label: Bergerak sekitar,   url: "/ms/visit/#getting-around" } }
+      - { label: Getting around,       url: "/visit/#getting-around", ms: { label: Cara bergerak,      url: "/ms/visit/#getting-around" } }
       - { label: Resource pack,        url: "/pack/",                 ms: { label: Pek sumber,         url: "/ms/pack/" } }
       - { label: Photo gallery,        url: "/gallery/",              ms: { label: Galeri foto,        url: "/ms/gallery/" } }
   - title: NATION
@@ -59,7 +59,7 @@ footer:
   - title: DOCUMENTS
     ms: { title: DOKUMEN }
     links:
-      - { label: Legal Archive, url: "/gov/systems/archives/", ms: { label: Arkib Perundangan } }
+      - { label: Legal Archive, url: "/gov/systems/archives/", ms: { label: Arkib Perundangan, url: "/gov/ms/systems/archives/" } }
       - { label: ISC Archive,   url: "/isc/national/",         ms: { label: Arkib ISC,          url: "/isc/ms/national/" } }
       - { label: Privacy Notice, url: "/legal/privacy/",       ms: { label: Notis Privasi,      url: "/legal/privacy/#ms" } }
       - { label: Terms of Use,  url: "/legal/terms/",          ms: { label: Terma Penggunaan,   url: "/legal/terms/#ms" } }
