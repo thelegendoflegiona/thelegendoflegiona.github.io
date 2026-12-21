@@ -5,7 +5,9 @@
 #  instead of keeping their own lists of Drive IDs.
 #
 #  doc:      the consolidated edition (Google Doc, 19 Dec 2026;
-#            ISC records added/revised 20 Dec 2026),
+#            ISC records added/revised 20 Dec 2026; Landen,
+#            Neutrality, Treasury, Season 3 and Republic added
+#            21 Dec 2026),
 #            in "The Legend of Legiona — National Records" in Drive
 #  original: the original signed file (PDF/DOCX), kept unchanged
 #  Master copy of this list: the "00 Document Register" Google Sheet.
@@ -19,6 +21,15 @@
   status: In force
   doc: 13Ta2NuEzM7ud55BLOLu-iQ7_XO9F_IrTbPVxZm9HxLo
   original: 1yzijC8JZ6EztSOtOHyiTrRJEo7obxBPH
+- ref: BH-2024-0001
+  former_ref: null
+  title: "Presidential Proclamation: The LoL Becomes a Republic"
+  type: Presidential Proclamation
+  issuer: The Black House
+  date: 2024-06-09
+  status: In force
+  doc: 159NtY8rya3cJI7aE49YPpewRI5M2WKH4Z8PrgG1ZeUU
+  original: null
 - ref: BH-2026-0001
   former_ref: BH-30-03-2026-0001
   title: "Presidential Proclamation: Opening of The LoL Citizenship Programme"
@@ -28,6 +39,15 @@
   status: In force
   doc: 1C3eAlbyTtxETGJP2psf5BquD3fHS8crWD2pV-l6oTgY
   original: 1rjQXBMweG3WvYTgKFzQv7T7bS7-JnO_l
+- ref: BH-2026-0003
+  former_ref: null
+  title: "Presidential Proclamation: The LoL in Kawaiisho: Season 3"
+  type: Presidential Proclamation
+  issuer: The Black House
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 17k_ROAkjoeBf5vvBtY8OKqsbKxnwkKuExs2BQwsQHls
+  original: null
 - ref: THELOLGOV-2026-0001
   former_ref: THELOLGOV-29-03-2026-0001
   title: The LoL Citizenship Act 2026
@@ -82,6 +102,33 @@
   status: In force
   doc: 1mwIjF5Bowk7rtnqcfcAM3tvvheXjyquN7OZlteHgLFQ
   original: 1xB7xc6ru7ff-XTxjmIqQfQHx0wJ4Wz5zSwZKTTOekMY
+- ref: THELOLGOV-2026-0007
+  former_ref: DOC-005
+  title: The Landen Accord
+  type: Accord
+  issuer: Office of the Government
+  date: 2026-03-31
+  status: In force
+  doc: 19BIpDOgCFQsHqgCNLIywLsjrBbo-TsZxebRe_z5OY5I
+  original: null
+- ref: THELOLGOV-2026-0008
+  former_ref: DOC-006
+  title: Doctrine of Neutrality & Diplomacy
+  type: Doctrine
+  issuer: Office of the Government
+  date: 2026-03-31
+  status: In force
+  doc: 1bSKFsamq-h8E9ylZPbgimoNEFUZVdqWQs0SYjxyGj2Q
+  original: null
+- ref: THELOLGOV-2026-0009
+  former_ref: null
+  title: Treasury Ordinance 2026
+  type: Ordinance
+  issuer: Office of the Government
+  date: 2026-12-21
+  status: Awaiting signature
+  doc: 1QgFAsOLqTd7eM3laDOaFIqrQZWJE9KDuNU8G4OSYyDU
+  original: null
 - ref: BH-2026-0002
   former_ref: null
   title: 'Official Naming and Style Directive: "The Legend of Legiona"'
